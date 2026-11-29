@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28",
+ "actualizado": "2026-11-29",
  "indicadores": [
   {
    "id": "trm",
@@ -26,7 +26,7 @@
    "nombre": "Tasa Fed",
    "valor": 3.875,
    "unidad": "rango",
-   "fecha": "2026-11-28",
+   "fecha": "2026-11-29",
    "detalle": "Rango objetivo de fondos federales",
    "fuente": "FRED (Fed de San Luis)",
    "url": "https://fred.stlouisfed.org/series/DFEDTARU",
@@ -77,13 +77,20 @@
    "nombre": "USD/COP spot",
    "valor": 3473.49,
    "unidad": "cop",
-   "fecha": "2026-11-27",
+   "fecha": "2026-11-29",
    "detalle": "Precio del dólar en el mercado (último dato); −157,40 frente a la TRM",
    "fuente": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/COP=X/"
   }
  ],
  "noticias": [
+  {
+   "titulo": "Este sería el incremento del salario mínimo para 2027; analistas argumentan que no puede ser de dos dígitos",
+   "fuente": "El País",
+   "fecha": "2026-11-29",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQRk9MRzZ3ZkVnU2Q0blU3Z2xBcFZXakFpd2M0WGVHSHlJSFU1Q0dzOHoweUloaWhFXzZaV2Y3bnk4SE5OMzk2VVhWQ1A4NzVLZnNZY3N6a2hTRkRaU0ZBaXR3MnBSaUZtaUlIM3NJaEFrX2RfUDRFNzcxOWVPMXZSMi1mUjBZXzBna0R6OE93dF9ERmdRMS1hdW51c1VvLWhFYVNDSmRsX3JZVzNuckxxTXBIVXVUZGJ6bkZsRE5xdW1XMWxaOEJ3U1gyTGMycmtUWFE5NzNOVjFvYk9hWW0xMDdjNjJEazM1Vy1MRnFEREdMMTNs0gH6AUFVX3lxTFAwTlJiM0VtOElaNkJXUFhEM0NvQVZXeWFldGUtRW1Md1pJaVVCWUh3YVppdm1MZWdOLUpjOEp1eExSUzFNWUFaaGxMTW9WdUZTNnF0VWQ2TTZSSGdKbVI5c0FJeEVaenp1NEpxNWo3ZWJMZnFUUGYxenY5WXVPb01XMGs5WEl5SWE5YlF2X0VUd08xNXR1RFVES1lZeF8zbHF1VVUxeXNyZEFUbTNic0Y0aWd0NjY3cnJDRDZqTG1uYVYxQVpCcEp4NGhSNlJvRFJOSVFTSS1XNzJPbnNnbXJZUnhTYTJrNFl0Z2tpWWFQMVU3bVhhWXc0VUE?oc=5"
+  },
   {
    "titulo": "Gobierno nacional no aplicaría IVA al internet de estratos 1, 2 y 3 en la Ley de Rescate Económico",
    "fuente": "Infobae",
@@ -120,11 +127,18 @@
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVzdZY0hQZHNXX0RJM0dNclJGVXJNY3FlS294dkp2Z3FSSGFoUWRSWHRxbzhLa3JORm9pUWRGeDhSUkpXaWdEcTVnT2ZkVDIza2h3LWJjMzdad1ZEQlZCR1kxWmd3VUEwTG10UVdIN0t6RkwzRGZwU3ZUd2VSbXNRekE1elBLSWhtWTlyLVVBT3pZandtZU9rcG5TMndDVFktSTRaSlhOS1BRM2RzUkppUnMzVXZJWlk5dGhKNjRRSGVnTC1TTmfSAeABQVVfeXFMTzR5TzZWa2pYT0RCbno0V1VtXzVmZ3U1RFlYcGpyYlU4QzVFRkUySTdQc3NBdGZRUEhRZmkyb0J0Q1JUenR1SHZ2dWxZbTFYTU8wQU52RWRnYnJxaTd0S2hMbjJQN1NlcHNfUkE2dE1xcnlBZFhYRTJaUE0zVjRmT2tudTRkVHVQejhsRjliZ1E5MnRKeGxXb3BCYWxUc1htQTBCS3liY1N5TmNBdlYtbzJSZVlpTFI2Uzk0dkV2OUR1dW94UXgwYlE3cTNXejVnX21Yb19EemNmSWJZaHJWTEw?oc=5"
   },
   {
-   "titulo": "Dólar en Colombia: ¿cómo cerraría noviembre y por qué podría acercarse a los $3.800?",
-   "fuente": "La FM",
+   "titulo": "Black Friday y Cyber Monday en Wall Street: descuentos de hasta el 37% tras el desplome del Nasdaq y el S&P 500",
+   "fuente": "El Economista",
+   "fecha": "2026-11-29",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPYkNvWWpFcnAtaGE4WC1PYTJ1ZzBQLVdGak1MMGpDSmd2ZDRieU1mTlRwZHlGQmpuYjUzZk5ud29DZEFYcld6Vk5nUmFWMDVRMXNiU0NBQ0R0V2RVLS1NNmJwREg4d1Rkbkw2dVFPVm5UMXNWNWFxeU41RTBIeEhmNGhXd2ZDN040aHppOUVQZC1qcEJnblpCcW1Oblg1ZlhrZ0Fhb1F6Qkx1REZOSzZ5MzdNaTdJd3dzZzFjdFdrejU5TGU0U1BZd1dRTUhUck5aamd1UkNDSlV0amxVOWloRHlidHF5ci1XRjlpbGp0VzlNb0lleDBYZFJvMnVnTGxNRWRVLUIyZWxoSS1qQnQ4ZWF2YkV3d9IBgAJBVV95cUxOZHVUMk9xVTFEOEVYU1RsLVUyTmJCWG1qODZpRHdoN3oyOGRWREZNaDgtaklLbnNaWmd4TXJaYlVuYlZTdjk5VFFHWVhuZ0lqbjd5b3AzbmZVMDFweTMxckxZRktlSV9nU21pLThZdE1yTGhzTHpLdzFZX1RtVzRCdndWTnRDT1h2QVlaQUZPMjcyQktEN1hIY1NLbDh2MTJtQjdzWkFuOHR3WG1FcDUtTG5haFIzblYwaURvRGc0VHA2ZjZLSEJ3M3lXTWJudmk2NGdJWmlEaF9HTWVIUlY1YUZQZzc2SWhucDBQcVlZbEM4TmtVV1FqUEJSSkh6Q0pJ?oc=5"
+  },
+  {
+   "titulo": "La revancha del dólar: de los mínimos del año a un repunte que inquieta al mercado",
+   "fuente": "Revista Semana",
    "fecha": "2026-11-28",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcUJ4SG9EUk54Tnp3anJKZUpRQks0RHFTcHRRSGJYSko2ZnlCbzBZMEs4VllIZERLNS1OSkk5Q2Q2SXhWV0JMWkRQeU5CVjhrdWhUWndKRG9oLUN1czcyaHdiWmkxSHNFQzdObGFqOENlNkZoTEhad1l6TjJGWWNubzhUV2lOWlh4RzJCQVF3aUlfZ3dyc3pLcWdR0gGaAUFVX3lxTE53NGNTWW9FanVpbzA0UnQzZWhrWkZlYU01LWRHU1FGanhIazAwenJCSkxJeEY2OXA4ckdLb0NKdm0xd29ZNFVSX21oV2luMnNLa201SWp2Q28tTndza0pTcUJ6UXRZMERtN3hUNnFZaTItcTdxbGVLS0x3WnlUcjRUeHUyYzBaSHpmUUpNSjJ6MU9nc1ExbDNUTXc?oc=5"
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRFVSMHBwZjFwa1lKSktoaGZ6LUh5TU5DSUZTMmo0MmVqUTcxSEJjVGJCVG5maU03ZnZrRm9vaG1WY1Q3eXFZQ0lFSW9peUNlVTZRanBhaDhzR0JLdERiak42TTZrS3FRbW1CY0NVcjJfazdCaHYtWmpERm5FMjdYTzFSdjhDemJtSV9JNnhLNUdHRk1Iem5WM3h5OEtfbzYzMmxrS3VLNDR6YmhiNkFXTGdjek1VTFlqYkhFbGlYeG56eE5vU0RHZzk0LVdzSTdwSzFmcVkwZUZMeGswakHSAeMBQVVfeXFMT0lIZUY3T0NhdWp2Q25mRmZ5dFRXa3kzOUpUd2VNMWVfcWd0SndtTnpWejBiY1pNTFg0MldTU2JnWGM4X0J6VjI1RVd6Zjdod3RvZ19TVWVpOFhlbWw0Zy1EX0N5OFFNeERzWVVUR05EY3JMZXZnRWRPZ01tYnVTa1FFcXVWWDlZSjhQSFpMQ3RHLW9NNjV3eWc2S01zcWkza3pvZzZrT1hSNzdUcnk3ZjN1QnlPcUVVM2p1RnN3c1VSQ3NuTEFDOUxnLTV3NHQxaVBhWUN0MXJ6bDNxVUJ2ZmJMN2s?oc=5"
   },
   {
    "titulo": "Funcionarios del BCE señalan más alzas de tasas ante inflación elevada",
@@ -132,6 +146,13 @@
    "fecha": "2026-11-28",
    "ambito": "Mundo",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNDUxaWw5NlNNbW5TcjRJdklOeVlDZFA0bXFNMEdHTS1VTzlNV0pDRDc1bk5rRTg1Ymw0QU1sZ01WUGJVR1hDSm56MGM5ZTV1SDQyX1pxNDBRUGh5aGRJVURNSm9sZEkxSnE5OC1CMEU1Qk94cE51U0phWjAxc2FBMFoyWjI4V1dKSUhoSmJ1a0RRYmY1VEZyUEJyeHhkWTFabXNyM2dXb3RpLUF2UjRVOF8tV1h5WEhiX2VkVVNLU2N5WnFi?oc=5"
+  },
+  {
+   "titulo": "Cuándo el aumento de las tasas de interés indica fortaleza económica y cuándo indica riesgo",
+   "fuente": "Infobae",
+   "fecha": "2026-11-27",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRVZWNDc2V1VIbmNYTGI3VXFtTWVwODNmOUJMYVFNUERxQ3ZPZkZCUHNWMVcxQ3V3VUNuT2wwczg1WXljQnZDTnJORGRjOURwQVE3TTAtNU5KOE4ydzZRSWZZbi14U1NoWGhhYk1DV2E1cDNHa2lsaTZHY1FCMDVsWG0zY2VQS3RUMzRRMUNiRy14bF9sRTJPTWtjbGRGaC1EWER5cmFaVmdoSjJRR3lOQi1jTG5aR0NsYmhIZFJlT0w2dVgzMlEwWFgxVTdvejlyLU9FZ3ZPQTBOakg3eC1tcjZpdGF0UdIBgAJBVV95cUxNWWhtRUhjbk00OENzdkEybEJ2ak0tOHZOVWF1X2VqSTIyaTJvZ1ZKNDgxX2NmdklMNU1CSEF0V3dkLVY2QWhXOXV5R3BFaHJaOXI4SXpscEt0R2JfMGZOWHZkbTU4bUY3Zk9xLVZKU3ZoVjRaT3JLRkxXRkRTaGxBb05sUmVqS1IyTjZ6aXhBWWNxZmdFM2hNdzlnWTJEcnh5MVZYRUZkRVJya2lZQ282SW1YR2lUVzV1b1hvd25EZTQybjVhS3ZzczUyVTFWaFBVU1hISmltVWJ4WEdCVE1INUlVYXFLV2VLMWJKVEZXV2E2T3JTcGVQMGQxWV9IeXJC?oc=5"
   },
   {
    "titulo": "Petróleo bajo este 27 de noviembre con un porcentaje del 0,42%: ¿qué implica para el mercado energético?",
@@ -146,27 +167,6 @@
    "fecha": "2026-11-27",
    "ambito": "Mundo",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRXh0Si1lTlBEN0E2Ylh4aUNoVGY5VldYdGlFVEl3ekdod0Nuc2tveGFtOEx2bEk3dEJKcXpPTDZUbFpmZmZjUXc4QkIxNTNQY3NjNkVnRDdudlc1VGhRQnJzYzhqbHE0Vm1KTDBQUmdmb0NtWk42VlViU2Naem9HdFVGSjlWdWVkMmwwbmFpT3Njd0ZFSTlOYjFPMklvMk5scmRFQVFkUEJKdXVJQ181aWlhNW1KUmljQlpNV1ByZXFMOFnSAcgBQVVfeXFMTWxENTlxRjI3SWZBTHV0NTE3MVBlclNkYnNCSE5zR2VaeGdiVmlKejJBZVdKQ19MbzNCTFBQMHFfWnZOYkUwSHB0TW9xeWZtNjE0cVJlWUgySlVDa1drc0hfcU5oeDRRN0Izd05vc3EyVURDeWhqQmg5SDdiQU9xbXpfNG9ZSUp2R3N6M1BaSmFmamwtQ0VBRXFjajhrdnBHVkYyelBvNWplR0FfOW9VUHNELXlSQW5vMHpWdU04TndTVDJMeE1IYks?oc=5"
-  },
-  {
-   "titulo": "Wall Street rebota ante el empuje tecnológico y el Dow Jones firma su mejor semana desde 2022",
-   "fuente": "El Economista",
-   "fecha": "2026-11-27",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQRTI2MWZQYXBIZnNRQWxab3haZkplR1kySTNrNHdvUzNLWVFLTWxWVGJsZmhVamZxZ3dvdW83TkFNWFp0WDM1aGtKNl82aHRWUll3cEFCbmRvd2lOeWNJWUZfLWNHb25HRmF3UUY4LWF5djZLcWVfQ0ZQYlhlMjB0YXVONDhqTTFvQnV6SGYzSnU0V01KSXFaY3hSN0IzZk9IWlFsci1Udlo2Z0xxUERPLXc0MFQzQlZCbWxSeGgtdzJCcjBNck1pQnBKTGQ0WmRvZ20xUjl6UzBVWW9lUnFnWjgxVF94RzNUc2YtWDVESjNOZDZ1aEoxam5XQmtwQdIB6AFBVV95cUxNTVNsSWhTUWlfT1NYWGVaTmlOY2VKUnVNWDE2SGQ2NEk5MFJocVVTUVRuWGl3YlBsU19BaEJNMkMweHViaFNleXFMVGJFRUhVOFZlOV9QX3l3RnlNUFVyM3pNVnRBM1lZOE1MaG1xS2hBRGkyMTd2aVM3aVNwbTVVaDQyZDJ1M1VkU3hrS1RmZy1YbzJ2YkJiRXB5dVpHUnljRVNTNFVsTHJqZFcybHRNUncyRm1KbEVNaEg3eUQ0ZmNwTy1DWXZsdndEQ2poN2xCZ2ZVblhuZFFDOEZXSDlvT3V4djdwSklD?oc=5"
-  },
-  {
-   "titulo": "Anthropic se dispara un 11% y registra su mejor jornada en Wall Street desde su salida a bolsa",
-   "fuente": "Forbes Argentina",
-   "fecha": "2026-11-27",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRkgwZlV3ejdIbEtEcU9CWXZCVlVFazhQUmgxcGpwQ3dlaDVmZ1pGU0tkZXJFV25JQVpiYURBQXlYdnYwLVNRaC1GY2dQSWVwWUZ6VG9XbnRJOGczMkROcE8tNTF5OWh0NXYzTDlOZDhvTFpEckNNT2JKVG5haC1uZ0xGQjctWndDVXl5d0dtcWFiWUo2TVRnNUdfaW1LWlVXUHNVR0NRa21XZkllZ1hTMXJ5Ml9mUTg4dWFqTtIBwgFBVV95cUxPZXp6QXMwU2ZIeW9WQXRHemwzTEJ3MUJBMHg4eEkyZWNxTk9JdHpFLXlVTmszbXlUakF6VUdvN1RIM3Ryb1MySDhxYnNHMjFLNXY1WGIwZ0RoWndtU1hGVDRUY3MwUnRlM3QxamhpRU9yWjFqMWhYNDBPTnA1R3Z5ZzVfV0JXT3g2dFdsUmlET2xmNGlBOEN4Z2xKWVg2d1l3RnRSMHlqb3RUY1Zod1lGcWtNVGFFeG52UXE0ODhvdV8wQQ?oc=5"
-  },
-  {
-   "titulo": "Wall Street se encamina a un alza semanal porque las acciones de IA se recuperan • Mercados",
-   "fuente": "Forbes México",
-   "fecha": "2026-11-27",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVm9pbmdNTkQ5UlRySUpLWkswbjh6bU4wTERBa2RJYjl6VEp2NkpBb3EzRDR1cWh5Y3FENC1JZklkTFE0UFJQTlljNEMxVHhicjdYQ1FvSWNHSGxaVVlKQ3ZKS0NwRGRYUjNSU1IzbFQ1aUpDeFJmM0pXLTRGaVNycXVwd1FKdEluNmVuQjJVdmt2cEhaZXhNYWdVYWZ6LUg0ZkhCVnd3?oc=5"
   }
  ],
  "tes": {
