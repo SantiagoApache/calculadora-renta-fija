@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29",
+ "actualizado": "2026-11-30",
  "indicadores": [
   {
    "id": "trm",
@@ -26,7 +26,7 @@
    "nombre": "Tasa Fed",
    "valor": 3.875,
    "unidad": "rango",
-   "fecha": "2026-11-29",
+   "fecha": "2026-11-30",
    "detalle": "Rango objetivo de fondos federales",
    "fuente": "FRED (Fed de San Luis)",
    "url": "https://fred.stlouisfed.org/series/DFEDTARU",
@@ -35,10 +35,10 @@
   {
    "id": "desCol",
    "nombre": "Desempleo Colombia",
-   "valor": 8,
+   "valor": 8.4,
    "unidad": "pct",
-   "fecha": "2026-09-30",
-   "detalle": "Tasa de desocupación del total nacional, septiembre de 2026",
+   "fecha": "2026-10-31",
+   "detalle": "Tasa de desocupación del total nacional, octubre de 2026",
    "fuente": "DANE",
    "url": "https://www.dane.gov.co/index.php/estadisticas-por-tema/mercado-laboral/empleo-y-desempleo"
   },
@@ -65,9 +65,9 @@
   {
    "id": "tes10",
    "nombre": "TES 10 años",
-   "valor": 13.15,
+   "valor": 13.74,
    "unidad": "pct",
-   "fecha": "2026-11-20",
+   "fecha": "2026-11-27",
    "detalle": "Tasa cero cupón de los TES en pesos a 10 años",
    "fuente": "Banco de la República",
    "url": "https://suameca.banrep.gov.co/estadisticas-economicas/informacionSerie/640001/deuda_publica_tasas_cero_cupon_tes"
@@ -75,111 +75,111 @@
   {
    "id": "usdcop",
    "nombre": "USD/COP spot",
-   "valor": 3473.49,
+   "valor": 3488.49,
    "unidad": "cop",
-   "fecha": "2026-11-29",
-   "detalle": "Precio del dólar en el mercado (último dato); −157,40 frente a la TRM",
+   "fecha": "2026-11-30",
+   "detalle": "Precio del dólar en el mercado (último dato); −142,40 frente a la TRM",
    "fuente": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/COP=X/"
   }
  ],
  "noticias": [
   {
-   "titulo": "Salario mínimo sería gran culpable de que los bancos en Colombia no bajaen las tasas de interés para créditos: “Absolutamente desproporcionado”",
+   "titulo": "MinHacienda descartó ponerle impuesto de renta a quienes ganen $3,5 millones de pesos al mes",
+   "fuente": "Caracol Radio",
+   "fecha": "2026-11-30",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYWlkVmxLUUZDSWZXX1BRNmVob09XTkZ2RlA4TmlIS1NFVlRld3BaWWJENFlWbjNtVGRfRXkzUEhaSENPZmdBc1gtbFRndVR5UTZaeHpEUlpaVF9pUWpjSmlKSFE4RFJjZHkxX1ZiNkFnWTJPUXd0bGJwN1pINFAtMWw1Q19obzc3cUJpNXFKZWRvS2YySXdWWEhwZHVGY0NSVGRCRTJJc040X0tsb202Ul92Y05YVTliRVdrcGNYckRwZzBCbjRPRzBUUGvSAeABQVVfeXFMTmhBOGxNcjBsWThubnpra1RzNkEwMjY2QlNHM1FqVFI3ZU1SeUpKX3hBb21yRk04T2s1bkNtcW9wN19iM2tydDFTSXZ0TVFOU1ZPMjVpQVVhMEs1MU15ZF9FNXQ2b1ZUOUxzdmctUXBNdFdxQm9uWTk1N1FfR1Z4bDhhVmJkWXEzRTN5SmRkNDE1TnFZdlBRZUlja3JOUUlDODZNcUtFbU01VXNRa0dldVZJYVB5T21HVHJyUGVFaFZSTFNtYThNTk13QWtWbVR0RTFrdW4tSGNMWGFkdGhzeVM?oc=5"
+  },
+  {
+   "titulo": "Ministerio de Hacienda confirma que no habrá impuesto de renta para personas naturales que ganen más de $3,5 millones en la Ley de Rescate Fiscal",
+   "fuente": "El Tiempo",
+   "fecha": "2026-11-30",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNV2VDYUJqVlhOZlE5bnhiREhrTUlKbmNYOEYycjdCUEVSY094WUs0Tks5NWNndFBCaVpPU0pVZXRxLXpiOFJYWHkxLU5ObUhHOEd0R0ZkdGhEM3RlNS00cTJETVNiM3FEM3Rmek0wMUtaS0p6RWtDYXRhdlNpN3ktcmdxRENaeTJFNWpYSHhPREVmc09rNnJ6ZkZHZ3pad0hETWZKd3Q5UC00YnFjUEhXXzlpWjlyQkJqTHdtX2I2SnV2UUtOdk9mUHphQW04MmRkZUdaZUJjMW96Uk8yX2xpSjUzSGFpYkF6Nk44MWNMYWo1NXRtOW9ubkppY2R5OXVabm5lVmU5XzlLTVd2NnJRQXF2ODB0YmlXRlpleU1IbF8xUdIBpwJBVV95cUxPUEJCZTdKQmQtaHRVb1pqaGtvXy04YUdtXzFBQUU1Y29LaGZ6N25IcVEwdVlLS1JXZnNvM3FjUVE5LUppbC15dXN6aC1uaVYzNXhPQU9YWFktenlnQU91OFBEY0ZHSkExYVN1VXAyUlZmMGY0YWlkdVJhVU96blJCQWNqdkNBZHJJdXVPQTFLUkVUVlZQRXRxZ1BqQmE5NnBqYTk4aHhJWVMtM0ROMGhzQVMzV0dXSTJXN09iNUwzejJ4TmhlNTFsRlFEMUJ3VTd6aTNmb1ZVamlvVHdWblh2dC10Tk8zdDdOMk9mNmlvdzRuSGxuMmxFZm1jWm5BSk1mbHJZN2lXN2J0LU5rQTlnWUp4dVpKeUthOXpXTnpvNFd4Y1ZHekZF?oc=5"
+  },
+  {
+   "titulo": "Banco de la República reitera meta de inflación del 3% y proyecta una reducción para 2027",
+   "fuente": "La FM",
+   "fecha": "2026-11-30",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZFEwX0ltVmE1eVRyUjU3RTR2WVB5VGdFWE9LbkNwZWdHeFcwZVBrc2t4NFZSZzR6Ynp3LWZGLUY0SXVjeVd6VzFBVF9wVkVZMHpnX1pzQjJ2VjE4MUJFYlpNX1hkalpXWHNsWHdCblVzVjlfazQ3MUZnOHB4cE9sUk1wN0JXRHg4eEREeUVlUWZLZ1pVNUh0bVM5NTdBZ9IBngFBVV95cUxNMWJfOW1qWDVURHdxMmptcnFac0VrakMyTVhWMXlERGV2UVhjcElsVFJ1amtsdkhFSnJCcFhIbXpHbG5wRDMxM3RaaWdVcVdta3BUdWE1alhiNExDVHNkWEdDcVFydDZVdUc4Yk5BZ2ZaY3pNc3JtRmlYY09kaVh3TVFOdk9DanVScENKTFFobUdNWGtzTU5GVDNGeUw2Zw?oc=5"
+  },
+  {
+   "titulo": "Dólar entre COP$3.000 y COP$3.600: la proyección para Colombia en 2027, según Greyhound, y lo que ve UBS",
+   "fuente": "Bloomberg Línea",
+   "fecha": "2026-11-30",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQVnRSdTFkZFdrSzRDNEMtUGZxbExsTWlLZFdTa3NoZTlPSFRZcldzRmZCNnNFNVpydXJPVmxlVEhPa3o2QXBhcDlsX0d0T0o5aHJwaURXejc4SWdWa1BEQ045STZqc1MybjNJdU1oWjhEcVFvc1RSWFQ0T19nUXk2VlBIQlYwWlhaOHc4c3RWb0VSX1Y5dWR3RURNenVveUREZGVXMjg3cmU0cE1ieU11YmtYMjJTN3ZfZFIyWHFUMlZoWjdRUFpPTGhBMnprNnF0bmtJVEh0U01VUS1INFEwRHlLYmhldjjSAfsBQVVfeXFMT1dyVXNnWlBvSXFMWkd3M3BzVGtKYXdKOEVLN3NEZGxuQmJNaUVsTnJTNTFJM1NZMUhseWZubUxpM0RxVFlTMDJhU2RwNkZmbFZQU1JDbjVYSmRESS15SWxnRkc4ZWVfMUVCZHlXSVVNUDJ5blozQ2lkMGhMam13T0RhRXJ0ODZwRWJEcG1HTmIzYXVuRExMWU9Va3hhaklNZGFSaVJ5UFd5bXNZWHVFVEwxQi1naWJGczRELXAtWmNINkdDOEo4TGRjX2NZaUpQazg4S1JSZExBMnZQRFJHZE11M0FYTDBEUFNRYWtEOVBGTTFxNkh1WlpBZTg?oc=5"
+  },
+  {
+   "titulo": "MinHacienda confirma que propuso renta a quienes ganan $3.5 millones; congresistas lo descartaron",
+   "fuente": "Blu Radio",
+   "fecha": "2026-11-30",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNR1ZSbnd6R1QtQ29tN0pEZXVTRmtKMHdtNTBoMnB5LTdldC1DYjlSUllLUUk1TTh0enJuYzl0em5ycW9TT0Q5YWRXZ3YxRjBQcFdDbzUyS2otVlUzMkZqTjFEZGk1ZEVJUWZTYkx3WmcxbXdFU3hMd3NoY3NjV3VYMmZlTkZkSUdmeEE0RVlmMkdvUW53U2F0SXByT0VWcW5NSHRGS3ZnM2xhQWNvaHRlMWhwVzR3MW5hRnNNVk1td24wR3NhTjdqZlZLMUc4Z9IB2wFBVV95cUxNcjRMaC1RRTYxa25VdUFRRFJ4V21lblBfV2FNVm1zaGM4RmFTVnBadlVNYXp6T2dRVTNhVUVJc1NoUmFlTXJBNDl5YzZLcVdpOFl1X1hGX0hEY003dDl3SkJVZ3RMcjhxemJXN2NONXJ6RW5OcUJFazMzMFlUSHdFMF9GSURUX21Hc3FtU1BrMVpUdzQxckc1R3p4Z1B0bnpIbmJjN0xxZmJIYmpfUTVUUFVyQkJybnJpbzZfUDg3ODFVaE50LVM1UFRxOVBla2laUXVNdmZHamlPMmM?oc=5"
+  },
+  {
+   "titulo": "Dólar hoy en Colombia: cotización de cierre del 30 de noviembre",
    "fuente": "Infobae",
    "fecha": "2026-11-30",
    "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPRnlvR2hGRy1fNWxIM2FHMzJQdjdGMXY0Sjlubm51cUh2OUMzejBWRGl1dFJibHpuNEhfSzFxN2hGQ1NrRF9MczBjajJkZVZ4ZFZPSElPM0xEaXlQN1U4NS1oeEpRYnlERkFRcV9KZl9XWmhJYWJmOXhQajluek5NYVo5clozWmtfcDZZdW1XeGlLbDNBR2JYeVpIWWtaWkN2TzNseXBJeDdLbkVDOFVfQmpyY0cyR18td3UwMUNhRXhHY2NLZEFmNjZkdkRtS3RuNk1vMkl6MS1PaVFtUC01Z0dwZkhMbGI1LTNlT1M5bWhiYTFwVmoyVTY3cWo4UGZCak5Jekw3R05aZzdGMG9EcXlLWdIBrgJBVV95cUxNVjhsQzBLc0lpdk80MndRZjYybU5tbHg5R0g1cXNwYW9Sam42cU5NOHJKc1ZaMHVrZDJPRkw2X3dwYU9CS3BDTUVldTZncG56a0xkc01pTnRPSlhOMkE1NVlSM3Z5R2YwWDhSOVdmYVU2bEpuVVFaZkt3cTU0ZjhBX2phd3pNSDRXTGU1d29zZ181THFnTTVaQzkxOVYtenRMa2liVWhyVWZmQ1BEQzRQeE1HQlYzQ1VPajN4b3lqRE1pVXJUdGdFbm1tSFRnQ0hRWl8zZ2hHalFLQmJuSzlXYzROVDFJREJyc0otRzRKRWJlaWEwbTNhSHZlZFNtcGllQ19NTG13aThUbUFBTlBkNVB5RjZwek5uRHVPOEc3U21ENjVNQnJqTXZGRkdGQQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSUl5SUdBS0JITkhFUWJfV3Q2b0QxMElzSmRiV3dKc0pSa2RNRUM4cExFaWZHOVpLclRFUFFCYnI1MGRJMmFTQ25lXzlFSG9SRjJuQ3pEY25XS3VJWnVnWU5LVzdTWk5LZEJRNHplQ0tVcURxUWhmR2hsSG81WTM5alpIeFZqY1JGQnhrZV80MmFzU3ZJNl9QeXZmajd4RG5LZHBMYkhqaDB3Z1XSAcYBQVVfeXFMT0JjR21rVGNOcldmUVFlaTJpbTBBQnFhdnpGU1l5d2JsT3BNeXRLbG5BTndZYi1nTnVXU0dvVHVIZHdlU1N4VTNQMVFhSE9pNmV1R3ZGdTlOU09BUlFyeWlkeG4zT3p5T2ZnZzZFSk43YVdpQ0VDY2pOSjIzcmdBbGVNTjZzc1RITmlKZUdtUjVIUFUzMmY2YkZ2RVdxV0tRMUFSX28tZF9DVUh6NnJwU0FTTG5uYkFGZHlwYjl5TkEzTTlKMWFB?oc=5"
   },
   {
-   "titulo": "El presidente de Colombia felicita a Feijóo y Abascal por derrotar \"a la izquierda corrupta y ladrona de Sánchez\"",
+   "titulo": "Bolsas de EE.UU.: Noviembre fue brutal para el sector tecnológico, menos para el resto de Wall Street",
+   "fuente": "investingLive",
+   "fecha": "2026-11-30",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQOGtITnMtUm1QeElUWU1OdmV1cW14RVdxWnpNRjREM3lQSTJsWXV0bE9WMFN0eXNrcGdUdUZUSW9MYXM3N0VZbjZ0M2JVb2NmamtKT3ZqNTFhZ1p3LXNYTi1mZFdIVUhDSkpac0xoS0dsa2l2cGprdjB6aXR2T09Gam9vb0VvMmZTdnBpQ3ozUUJfbFo3X1pWb0ZrNjBudXJoelBaekVrYzlUczhiQTB3Tmk0TGNVTkdUZ241a0tYbjVBQ3U0V2ZpWjZUaWw2TzlKOVE?oc=5"
+  },
+  {
+   "titulo": "Crudo de EU retrocede en noviembre 20% • Mercados",
+   "fuente": "Forbes México",
+   "fecha": "2026-11-30",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YZDBSZTdCTDNJT2pPUS1pN1dSeDZ5azZ1RURIc1dZd2ppLVNLOE5UTGlhbFFoZ21iX0cwWXRmeGl6ZGMyQWNoeDhuZ0lReEJydUNlYk5QR1ZjejBHZEt2QVhweXgxR1ZoUWdQZw?oc=5"
+  },
+  {
+   "titulo": "Wall Street encadenó dos alzas con el rebote de Alphabet y Anthropic, pero el S&P 500 cerró noviembre con su peor mes desde marzo",
    "fuente": "Infobae",
-   "fecha": "2026-11-29",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOX0JUOHBKSzVDdHR4S0M5R1Z5WEs1QzdnQThJNFN4WWFidnVrU05oTjJjOXlycXlPRDMyRU5MaDc4bnI1YmRtZjBBY01SeXhpR3RlZzJReHBZbVFrWS01WWlfRVI5OWNCSkFXemNoME5BTlZZdHc2MmEwSG16eFNSd2dkQ05IbExFd2UwMGpxWjlWRXpfdDlGMU84UEgwYmhQVGpYZUR4WG9QV0drWE12QW5WRkhGVVRxeXJpY25mSVB0N1hINGE1R204cXJpRUs2T1VaV0F0WGxfeWJyQUM3T1l3ekk2LVFrVDB6M2lXTS1aaHdLZE1J0gGSAkFVX3lxTE1KMjl3TW5GUWlKdElpeGd0WFlZVXo1SDhvRzlMMDk0eUtmdVdONll0YjBHSFhfMzlDYkpGanFwblo4X1prbzFQQ3kxOHBLbXdaNm1RUEF3ZVgybi1uUFRkTU1LYkhNRklFZE0yQXVaYldESTlIcHNZVDFyTGV3TXB0VnlIcUYwOFU2MGJlSjlQVGN6cnRmS2pVWHBocFY3Q0xQczhlLXNhTnZkTmxpSnBNWWVfd2U3OTVVTXprZm9ZMWctbVpmY3JTd2pWWTZMWTRGODVvX1ZhZnN2VWFaQWdWNXFjdHliOHN4MmRKQXBhRk1obmlVd1FCYm1uQnJPc1o0VTJxRWNCNGVEVFFUSkNTaUE?oc=5"
+   "fecha": "2026-11-30",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOM1FHSXByLXAybHVRTHdraGU1NnM1ekYzYjBqQ3EtNWpiV0xkRnZNSTY2cVJQcGwydmdmS0dTM09nNlRkOGRTNTZTUzEzOThsdnNTM2RkbS1QOHNYMjJ6Tm85NU1IX05BbXM2R1VBR0dBWjFha0l1cnZoZENGT1FLa2VzSUJYWjItQy1pUi1PNG1ib21weUhzMy05UkhXakxvM2JtMUJlMzBtZUVVNTR1Z2JiMi1kS2VlZmZLamVZTk1ZclhFdXFob1h5U1lmZ2tKbDRmd1Ita0RhZXBQQ0RrNlJGWmZWNjRkZDFrX3l4dnV3RkdETU1YcDVqdnoybW9VQTRHeVZNMnBLd9IBpAJBVV95cUxObW5QeS1Ra3VWcjdLeXlvdFRHY0JRcUtxU3FDdHZpUnlHWWV0d29IUHdIUkQxaThkN3I3VXlKc2htczFCbUp1d2JJS2dNaVpiMFJ6OEhoX3F6blJ5dG5tZEFqSmFfM3Z4X05OUmhOcEx1R3VJcmMxbHRKYUc5QUk3dkVzZ2VsUWhQUjNILXB3cXNreGZyTndFS0E0VU5DN0g4OTVvVnpYeVlTQlktWUIya2VHSGllaUtzWWxPS3NUTko0Y1U1Qk9OX2hNU0J1Nl9adjVZV0p3SGpFOTQ1b2o5Wlo5Uy1GTF9UQkl2QUlNbGd2NjlsV01icTNmVTRWSEJnZHdySzh1LXFCdWtLQUNoeUxxa3pQRzlkYVdHSkZCeUZ5LWlR?oc=5"
   },
   {
-   "titulo": "Precio del dólar en Colombia podría dar sorpresas en la primera semana de diciembre de 2026: así se comportaría ante los debates de la ley de rescate",
+   "titulo": "El riesgo país revirtió una baja inicial para terminar la rueda en alza",
    "fuente": "Infobae",
-   "fecha": "2026-11-29",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQVWhxaUNaWk1zMkNKNmhBU1JlN1NpRnVzTTB5c3FMZVhnY2hDMU0waFJ3SUFvSGVJSG1pYzdhUUk5UlA3MGdmMXNWUHRBTF9Ob24xRWxnTHp1TWttS3N5M3MyLVlHcnpGTjlaTHp6WnFxQ041eFNNQUNOWTEwSGlrVVpHNlZ5M0tXbmhENjMzRXU3a3VyODNsNVRLbEJ5c2VtRzhSVlZyVWRZaUltdjN3RnRwZ0I3NVhTTW5fWGp2ODJqSFZsTEl0Tlk4QlUtVzQ5VTE5UkFwX3pLOG96ZzRYNlFLekhHbDYxbXhkbnFZYXlsZjAwLWxxWDFPQU1IdzVrV2NVVG9XLW96YW44eFdDRmFsb0NxV0hlZjNvZ0tn0gG4AkFVX3lxTE9Ddkh2RmdrdHFTVXN0Z0lQYjRHb0ktdFJkcjFVRXpiTElUM3dRSWJZX0xmQ2FPeU1xT3ZDWVkyWE5NcE9Ia2tGaHdIeXJsZFpLMmRlNl9nT2RJZl8yaGNFb3h1MUJERDNjRUhSMnNPT3llTlg0N3NsMWRiR2VRMzlRNHNrSWRqQ043SjEzM05hejlQU0U3b3N4clYxUzliMjJLUjEyODFiaHJEVHpmZUxGUWh1UllzTzBKMU1idnAtV09CenVyUGhpUm1OM2tWRklpRkc4NENGREY0RUU4UmNWcWNzaEJHWUtzdG50S3ZDZFI4Vzd5Qm1LV1dhenBIR1p1MGtzOFBjLTAtMFpQVVVLdUJSdzZLOVI5SjNJdndvVXN4RTVReENYdWl3X0FocWJnRFB3ZWpBWA?oc=5"
+   "fecha": "2026-11-30",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNVpkYzdLTERSY09DeFdqMU1aOVU5c29OUjM3cmUzMWFrYlhPZnM2RUplZmFqWHROS0JQYVhGal81cmRfZW1RaUZqd1VtUXhIRi1MZkM2emoyNEhTZ3dNRVVWRTlsemJHalNEZUg4MS1hWF96Rl93R2ZBYnU0elZtZHJtX01zcWhWZjhJRnVJMnp6LXBzMFFGQVpFaG1VWWNZSEs2RUJGX0pONkFDMmJqT1V2cTlpRU1Za0xENk4xR1FtUGI5NkI00gHiAUFVX3lxTFAyWTlEMXZXWkh1VFppcDdJRGFYbDR2d0hsUjFpYzBUdTNLR3VpMmE3REo4U1JCcFNrTGQxQ3RlTVNhRG8yYXJDZ3dqUlBRdVFnUU5MTFU2Y0syWF83cUZ6S0pfWjJlLWFoZHkwdEowcjhKMjl2WlpYdUdYbzFndl9jVUVCUVVvUDVvejZjVmZpZnFqSE1EN3JCelc0d0Q1T2xoTmpXeDA4NHQtRFJJZlRrUTNhYkpmcV9WalYyYmZIRUtGaENnVzBUVzFjcTBDQW55VnZLUHE3bGVubzh0TV9ySkE?oc=5"
   },
   {
-   "titulo": "Este sería el incremento del salario mínimo para 2027; analistas argumentan que no puede ser de dos dígitos",
-   "fuente": "El País – Cali",
-   "fecha": "2026-11-29",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQRk9MRzZ3ZkVnU2Q0blU3Z2xBcFZXakFpd2M0WGVHSHlJSFU1Q0dzOHoweUloaWhFXzZaV2Y3bnk4SE5OMzk2VVhWQ1A4NzVLZnNZY3N6a2hTRkRaU0ZBaXR3MnBSaUZtaUlIM3NJaEFrX2RfUDRFNzcxOWVPMXZSMi1mUjBZXzBna0R6OE93dF9ERmdRMS1hdW51c1VvLWhFYVNDSmRsX3JZVzNuckxxTXBIVXVUZGJ6bkZsRE5xdW1XMWxaOEJ3U1gyTGMycmtUWFE5NzNOVjFvYk9hWW0xMDdjNjJEazM1Vy1MRnFEREdMMTNs?oc=5"
+   "titulo": "Wall Street operará 23 horas al día: cómo funcionará y qué cambia para los inversionistas",
+   "fuente": "Bloomberg Línea",
+   "fecha": "2026-11-30",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPc0Raa1o3UzJDWXE1NUI4NXNUUWNBaDV0QUF5dUhTekhsT3Z5Q1ZsRUZLelFlY1MyUk5kSktZeFh2Y0F2UVBqRnZTZnFsbXFsam81VllxYVBtdGFoQ0c0WTJhTFBCc0Fwb0V0b1pOWlJXVWpKWWNDZDV0TGJsMm15a0ZBeF9yX1Z0S0plck5sbjUyRDZ0RENBdVlJbVF3QlgzUlVCMFB4WTMwYTNDOVNURGZnNTVqLU9FaUd5OHlrYXBXYnByOEJzU9IB3AFBVV95cUxQY0hSRXNSaVlVa29zWVNGNmEwX0ltSWJkNW9adjFtVDhCUWdnVS03d3hLRjZtVk5NSWtmX2hWZzJaOGZjUi10UGo4dldxMEhFY1FXQk1odG1YdnA3ZDUwUGNHSnRadDl3UzZ4VzhfaWtNanRQcGtidGpJejAwTFhMNWdRcjNucEFKT19sdnJScHNHcXVNOGZkVVJBUlVoVXdRUDg3X01wVE1yTzBOcTdDR19qdzI4T2lDbHY2VEJDbW5wUUJtTFhLQ2lDcDBrWkdiS1NYZXZ6QUs0b1ct?oc=5"
   },
   {
-   "titulo": "Gobierno nacional no aplicaría IVA al internet de estratos 1, 2 y 3 en la Ley de Rescate Económico",
+   "titulo": "La Bolsa de Estados Unidos se prepara para operar 23 horas al día: qué cambia para los inversores",
    "fuente": "Infobae",
-   "fecha": "2026-11-29",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcXROLXZQNWZCb0ZpU3Jmdy1FcUFZenlYOUFpcHUyWV9ja1RPS0l0QThrbnVYVVN4ME05NzB1QWNxWURkcVM0WS1WTW1JOXNRTTZNLUhmR3ZEYno0OXBWYV9vUHpBd1NGUmlIbWNCUDhwY0NjMHhOck9KUDNFOFJVdTRnbUtsR0ZlclBzcU5LTHZrYWZid1UtTlRIQV9YNExEb2ZMVzNGOVZhNlNMNE1URkFuTDVkejJNbUxqdGhzcDVJZFRGQVlwWHdVWWozRzBvNkN6Wko3V253UdIB9AFBVV95cUxNT05LQk5VeHpHVFhRRTZvXzFsSTh2ZVY5bHM2aXgxcGw5dHM3M3JoMXhnYUJrYjVqT2VSeDBpYy01TnVyQjA1d2RwMEwzZEdxYU56eWJNNU11RElHUlJac1ZHdG5jT0lGZlNJY09aanJJajJ1Snd6b0czQl9ESjZlTHFTLTk5ZDBFVnc1bnlpS2hPZ2pQczhSZW9EYVY5V2pRODQ1eXYtM1MxWTlkMlRnN2ptd25lbUlmbF82VHJDUWFab1ZVclBIWU5pTllyTkhtMWQ2cDltVlJ0RWtvWDBtOXdhOWQ0dlhwd2xJXzgzQlhIQUVX?oc=5"
-  },
-  {
-   "titulo": "¿Por qué está subiendo el precio del dólar en Colombia y cuánto más puede subir?",
-   "fuente": "Noticias Caracol",
-   "fecha": "2026-11-28",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQamg4S0VBUmNGZzdtb0w4S2xtTGZzSF9sWGVIc2s4NDgwRW4zczNOaHpFNnpFMnM3MXkydXlQcnIxUkhTWm1leDZqQ2l6aVU2TlFmTkt0VmpEME85WWNWa3RnaUpwWmF3Y2xpamg1STFNWXRnR2lhOUlsRHpPWTV3NTAxMkl3TVh6OUNnV0NDOHFHUU1tVnRKVi00Wklyb3ViblY2bUk4bmVCcWFlRlRXU1VsdnNNVUtENFZ3Wm5JdzBaZ9IBzwFBVV95cUxOUEhwX3ZYUzhSdi05bDlqU01fWWphQkJZUnlYR3czeFZCeXpnZHpZX3dwUXg2YkhVVF9BaWhFZkRzTUFMSFVQY0RxZmY5cEhld3ZuMmtLRzlHbi1qVjNJRFVwUk5NNThmUDFQUkFGSHNaR3VPbUZMVHozQ1hQa2c2YVlFV3FPaU5HYnZGRTdQTVBEN1RxM0NYNzRwZ01oNnc1NjltNlhDbjNYR3JMRGprS0lnQm1MNWt3VEUwOGotYjhPT2NvdzlqMW5rQkdMemc?oc=5"
-  },
-  {
-   "titulo": "Black Friday y Cyber Monday en Wall Street: descuentos de hasta el 37% tras el desplome del Nasdaq y el S&P 500",
-   "fuente": "El Economista",
-   "fecha": "2026-11-29",
+   "fecha": "2026-11-30",
    "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPYkNvWWpFcnAtaGE4WC1PYTJ1ZzBQLVdGak1MMGpDSmd2ZDRieU1mTlRwZHlGQmpuYjUzZk5ud29DZEFYcld6Vk5nUmFWMDVRMXNiU0NBQ0R0V2RVLS1NNmJwREg4d1Rkbkw2dVFPVm5UMXNWNWFxeU41RTBIeEhmNGhXd2ZDN040aHppOUVQZC1qcEJnblpCcW1Oblg1ZlhrZ0Fhb1F6Qkx1REZOSzZ5MzdNaTdJd3dzZzFjdFdrejU5TGU0U1BZd1dRTUhUck5aamd1UkNDSlV0amxVOWloRHlidHF5ci1XRjlpbGp0VzlNb0lleDBYZFJvMnVnTGxNRWRVLUIyZWxoSS1qQnQ4ZWF2YkV3d9IBgAJBVV95cUxOZHVUMk9xVTFEOEVYU1RsLVUyTmJCWG1qODZpRHdoN3oyOGRWREZNaDgtaklLbnNaWmd4TXJaYlVuYlZTdjk5VFFHWVhuZ0lqbjd5b3AzbmZVMDFweTMxckxZRktlSV9nU21pLThZdE1yTGhzTHpLdzFZX1RtVzRCdndWTnRDT1h2QVlaQUZPMjcyQktEN1hIY1NLbDh2MTJtQjdzWkFuOHR3WG1FcDUtTG5haFIzblYwaURvRGc0VHA2ZjZLSEJ3M3lXTWJudmk2NGdJWmlEaF9HTWVIUlY1YUZQZzc2SWhucDBQcVlZbEM4TmtVV1FqUEJSSkh6Q0pJ?oc=5"
-  },
-  {
-   "titulo": "La revancha del dólar: de los mínimos del año a un repunte que inquieta al mercado",
-   "fuente": "Revista Semana",
-   "fecha": "2026-11-28",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRFVSMHBwZjFwa1lKSktoaGZ6LUh5TU5DSUZTMmo0MmVqUTcxSEJjVGJCVG5maU03ZnZrRm9vaG1WY1Q3eXFZQ0lFSW9peUNlVTZRanBhaDhzR0JLdERiak42TTZrS3FRbW1CY0NVcjJfazdCaHYtWmpERm5FMjdYTzFSdjhDemJtSV9JNnhLNUdHRk1Iem5WM3h5OEtfbzYzMmxrS3VLNDR6YmhiNkFXTGdjek1VTFlqYkhFbGlYeG56eE5vU0RHZzk0LVdzSTdwSzFmcVkwZUZMeGswakHSAeMBQVVfeXFMT0lIZUY3T0NhdWp2Q25mRmZ5dFRXa3kzOUpUd2VNMWVfcWd0SndtTnpWejBiY1pNTFg0MldTU2JnWGM4X0J6VjI1RVd6Zjdod3RvZ19TVWVpOFhlbWw0Zy1EX0N5OFFNeERzWVVUR05EY3JMZXZnRWRPZ01tYnVTa1FFcXVWWDlZSjhQSFpMQ3RHLW9NNjV3eWc2S01zcWkza3pvZzZrT1hSNzdUcnk3ZjN1QnlPcUVVM2p1RnN3c1VSQ3NuTEFDOUxnLTV3NHQxaVBhWUN0MXJ6bDNxVUJ2ZmJMN2s?oc=5"
-  },
-  {
-   "titulo": "Funcionarios del BCE señalan más alzas de tasas ante inflación elevada",
-   "fuente": "Investing.com México - Finanzas, Bolsa y Forex",
-   "fecha": "2026-11-28",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNDUxaWw5NlNNbW5TcjRJdklOeVlDZFA0bXFNMEdHTS1VTzlNV0pDRDc1bk5rRTg1Ymw0QU1sZ01WUGJVR1hDSm56MGM5ZTV1SDQyX1pxNDBRUGh5aGRJVURNSm9sZEkxSnE5OC1CMEU1Qk94cE51U0phWjAxc2FBMFoyWjI4V1dKSUhoSmJ1a0RRYmY1VEZyUEJyeHhkWTFabXNyM2dXb3RpLUF2UjRVOF8tV1h5WEhiX2VkVVNLU2N5WnFi?oc=5"
-  },
-  {
-   "titulo": "Cuándo el aumento de las tasas de interés indica fortaleza económica y cuándo indica riesgo",
-   "fuente": "Infobae",
-   "fecha": "2026-11-27",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRVZWNDc2V1VIbmNYTGI3VXFtTWVwODNmOUJMYVFNUERxQ3ZPZkZCUHNWMVcxQ3V3VUNuT2wwczg1WXljQnZDTnJORGRjOURwQVE3TTAtNU5KOE4ydzZRSWZZbi14U1NoWGhhYk1DV2E1cDNHa2lsaTZHY1FCMDVsWG0zY2VQS3RUMzRRMUNiRy14bF9sRTJPTWtjbGRGaC1EWER5cmFaVmdoSjJRR3lOQi1jTG5aR0NsYmhIZFJlT0w2dVgzMlEwWFgxVTdvejlyLU9FZ3ZPQTBOakg3eC1tcjZpdGF0UdIBgAJBVV95cUxNWWhtRUhjbk00OENzdkEybEJ2ak0tOHZOVWF1X2VqSTIyaTJvZ1ZKNDgxX2NmdklMNU1CSEF0V3dkLVY2QWhXOXV5R3BFaHJaOXI4SXpscEt0R2JfMGZOWHZkbTU4bUY3Zk9xLVZKU3ZoVjRaT3JLRkxXRkRTaGxBb05sUmVqS1IyTjZ6aXhBWWNxZmdFM2hNdzlnWTJEcnh5MVZYRUZkRVJya2lZQ282SW1YR2lUVzV1b1hvd25EZTQybjVhS3ZzczUyVTFWaFBVU1hISmltVWJ4WEdCVE1INUlVYXFLV2VLMWJKVEZXV2E2T3JTcGVQMGQxWV9IeXJC?oc=5"
-  },
-  {
-   "titulo": "Petróleo bajo este 27 de noviembre con un porcentaje del 0,42%: ¿qué implica para el mercado energético?",
-   "fuente": "Portafolio.co",
-   "fecha": "2026-11-27",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOU2tSZ2plT2duV3VRZ3UxYjRUeXdEelFBdHEzdlNoX3d6azRuSWNhcGVhVjQ1aHdIOVFOaGJ6SFJIaktqOWl3RUc4Q3JoTnNoTFFmdTdaTWJ6bllKRDBKdktaTkxDdUhxTHNSb1lIYVg3czVvQmNFUEtDVGxMZTlzUnNVanFsOGMwUWlLLTJGTDZnWVZHOVBnNjhIcmJ2VmFLcmVibGkzSDZjR1hveW96YUQzZ0ZZZ1RURlhiNThJSTMtR0R1SXpDeHFLc085NE1pY1ZGSlA4RXh6ZFhyNWRDX9IB5gFBVV95cUxQY3dqblVTWjQtazYxaGhUOWpBaTVxRDI0Q0Y4Z2V5ckxxc055dnZLTUpyY1N2VElhckRNYnI2NWJlckVqZUZmYWx0bU9wRmF5M2lBVjM3U2Frd0VrMzF1b2Jtb3psT0tkeVhIQ3M0aGU5U293WHJnYmxoelBiUjN5YzdOb3VFYTBteVJqcWlsbm9STmNOU0tocTFGYWFPQ0QzNnY1aHdCcDFxZmVyanRGRXZUODh2eDBwOGpyUWs2Y1RkYVJ1VTAxNUVHZTZRSVNmNVowVGRsSnhaTUpVT1Z2bDF0bDljQQ?oc=5"
-  },
-  {
-   "titulo": "Precios del petroleo retroceden y se mantienen la expectativa por exceso de oferta",
-   "fuente": "El Economista",
-   "fecha": "2026-11-27",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRXh0Si1lTlBEN0E2Ylh4aUNoVGY5VldYdGlFVEl3ekdod0Nuc2tveGFtOEx2bEk3dEJKcXpPTDZUbFpmZmZjUXc4QkIxNTNQY3NjNkVnRDdudlc1VGhRQnJzYzhqbHE0Vm1KTDBQUmdmb0NtWk42VlViU2Naem9HdFVGSjlWdWVkMmwwbmFpT3Njd0ZFSTlOYjFPMklvMk5scmRFQVFkUEJKdXVJQ181aWlhNW1KUmljQlpNV1ByZXFMOFnSAcgBQVVfeXFMTWxENTlxRjI3SWZBTHV0NTE3MVBlclNkYnNCSE5zR2VaeGdiVmlKejJBZVdKQ19MbzNCTFBQMHFfWnZOYkUwSHB0TW9xeWZtNjE0cVJlWUgySlVDa1drc0hfcU5oeDRRN0Izd05vc3EyVURDeWhqQmg5SDdiQU9xbXpfNG9ZSUp2R3N6M1BaSmFmamwtQ0VBRXFjajhrdnBHVkYyelBvNWplR0FfOW9VUHNELXlSQW5vMHpWdU04TndTVDJMeE1IYks?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWTcwUTkyMVV4eUF4QzZaSmp3YVRfcjg5emlsS1gySzhLX2dTVWdiX1FHZmFpc0I3QzMxVjlabXFLNHRsTjk2SkI0azNtNlctVkFEZ3BXMnpoeElvVm95aFNpZy1JeEdPelEycTBvV0xScGtDV3hxRWVnZmlWNFB4aGVoTkNUU21DaFZtT1lmQ1ZzZloyOE84UTRzM1FQZFFrR0paZW5SVGdzZXZRRTk4X0VKc0VmS2NfbTZFNnB3cy1vUkwxbnZ5Vk5FanlhOWhELUNLSlRuUnhNVjZHT0pSdNIB-wFBVV95cUxQZHhNRnN3NFZTbVhwRlBNTlhObnNESjhQLVJmYlRYejNxc3F4WVBNY1MzQ0staGNoSmgyUmNvYW5wM0pXdC1OMzY4ZTVpRDI0b3RFNTdCRHMyYlRCRUFhVmxwXzRvamNIMkE4YlhCNE9HNmVRZlFwRlRqRmNQLWc4bndacFNjODJtWjBxNC1JSGdKRlphWmlUbVJWaG1PcUM0aEo3MkphdnB6emVDVTZmNEZuNzNHTmFGcWpnTlF5LUdPcGJmV1FSN2FZdEpxWVBRZnhwcVJGU0E3OG92b1RoR1hoTG1pN1lVQjIwemxWZW9qc29UUlBjakFfdw?oc=5"
   }
  ],
  "tes": {
-  "fecha": "2026-11-20",
+  "fecha": "2026-11-27",
   "pesos": [
-   12.59,
-   12.8,
-   13.15
+   12.16,
+   13.42,
+   13.74
   ],
   "uvr": [
-   5.01,
-   6.87,
-   7.05
+   4.93,
+   7.13,
+   7.24
   ],
   "plazos": [
    1,
@@ -187,38 +187,32 @@
    10
   ],
   "mes": {
-   "fecha": "2026-10-21",
+   "fecha": "2026-10-28",
    "pesos": [
-    12.04,
-    12.98,
-    13.28
+    12.36,
+    13,
+    13.24
    ],
    "uvr": [
-    4.21,
-    6.8,
-    7.01
+    4.86,
+    6.83,
+    6.98
    ]
   },
   "anio": {
-   "fecha": "2025-11-20",
+   "fecha": "2025-11-27",
    "pesos": [
     10.17,
-    12.08,
-    12.61
+    12.4,
+    13.06
    ],
    "uvr": [
-    4.95,
-    6.1,
-    6.15
+    5.19,
+    6.42,
+    6.42
    ]
   },
   "historia": [
-   [
-    "2025-11-20",
-    10.17,
-    12.08,
-    12.61
-   ],
    [
     "2025-11-27",
     10.17,
@@ -508,18 +502,24 @@
     13.05
    ],
    [
-    "2026-11-20",
-    12.59,
-    12.8,
-    13.15
+    "2026-11-26",
+    12.36,
+    13.23,
+    13.57
+   ],
+   [
+    "2026-11-27",
+    12.16,
+    13.42,
+    13.74
    ]
   ],
   "fuente": "Banco de la República",
   "url": "https://suameca.banrep.gov.co/estadisticas-economicas/informacionSerie/640001/deuda_publica_tasas_cero_cupon_tes",
   "bidask": {
-   "fecha": "2026-11-20",
-   "pesos": 6.24,
-   "uvr": 12.01,
+   "fecha": "2026-11-27",
+   "pesos": 7.12,
+   "uvr": 12.24,
    "url": "https://suameca.banrep.gov.co/estadisticas-economicas/informacionSerie/640002/deuda_publica_bid-ask_spread"
   }
  }
