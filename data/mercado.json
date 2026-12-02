@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01",
+ "actualizado": "2026-12-02",
  "indicadores": [
   {
    "id": "trm",
@@ -26,7 +26,7 @@
    "nombre": "Tasa Fed",
    "valor": 3.875,
    "unidad": "rango",
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-01",
    "detalle": "Rango objetivo de fondos federales",
    "fuente": "FRED (Fed de San Luis)",
    "url": "https://fred.stlouisfed.org/series/DFEDTARU",
@@ -75,98 +75,98 @@
   {
    "id": "usdcop",
    "nombre": "USD/COP spot",
-   "valor": 3496.72,
+   "valor": 3437.5,
    "unidad": "cop",
-   "fecha": "2026-12-01",
-   "detalle": "Precio del dólar en el mercado (último dato); −134,17 frente a la TRM",
+   "fecha": "2026-12-02",
+   "detalle": "Precio del dólar en el mercado (último dato); −193,39 frente a la TRM",
    "fuente": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/COP=X/"
   }
  ],
  "noticias": [
   {
-   "titulo": "Costa Rica, México y Colombia, entre los países de la OCDE con inflación energética más baja",
-   "fuente": "Bloomberg Línea",
-   "fecha": "2026-12-01",
+   "titulo": "Gremios advierten que nuevos impuestos a la cerveza y los licores ponen en riesgo a tiendas, bares y restaurantes en Colombia",
+   "fuente": "Infobae",
+   "fecha": "2026-12-02",
    "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORXdKdnNoODdJTkVubG9FakxBbXJfcXIwdlJoNjdjWXdpak1tZjlxYWMzWk1sMXNubDVSeWFfbGh0ZjZLcVBRTjJIcDRvaGt5eV8zNFExa0o4Y3dVM1lnRmhzcHpvbmVWMVlwZXdfRW1jLU10cjBUTk5PS0JXSjJCU09RdmJyRFVhbEhsRFV6Qjc3YnBUcUtjVWZKQ0VNYmZrem5wN0c3NjVnOFhfLWpwVnQ0T05uTzY0LWZtQy1LYjVhOFZZWWtPRWVyNmhVUzYzaWxBaDg2V1M5aEXSAe8BQVVfeXFMT0R3ekJZeGJwbFplLTVhSnNvUXI5Z1A2ODU5V3BpcXJzU2Q1NkJLQ2VDMmQ5eTFpSjVVNmlMMDdBaDJtdGJKeVNHVEQ1UHVlX3RoVWloMF9hUVZ0d2ZzRHJaU05BeUo3Rk1lV2hwYUtZNU45RjFmb1NUY29oTWZZY3hJaXhZZm51N1ZZaGIxd295dW4yaE4xZnFWdjJVaFAwTUx2TmpnTF90Y0RSRHBLTjlrU05QNDItVEV5STZTa3JQbGJ0RWpGcGlfZDIzSEZqZWxBNlVYeFp6STlJOG1NUkVmQUxBbFJpSUFPT00ySms?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNXzdyMFlkRnROUHhYY0V1blNkYUc0R1NJV09qdjFkWm9Sd0YtN2ExRE9uanNrVmx1aFJNRld4M1psZ3ZJTllxWFRHS21QckNRTnVQYlJDaTNoVkpza1ZUYUFmNXNRNzQ3aVVUM09LQ3h3X0pCZmt2WjI3UTFWbGJ6WHFROGt5c2RSSE00Q3IwQ19HcUhCN1NudHBwWF9obzZvY0RjLU9Nb3hYV05pbkluc1NJTG9ubjhvUUZLbHZZRzY2NW1aa1Z2cVBGZ2ZUYnRpdl9WeE83dHZrZGk2RnI4d09GaDl4c3JJYWotV24zeHAzMUV5d0QzTHJ5NmY0QQ?oc=5"
   },
   {
-   "titulo": "Ley de Rescate Económico: MinHacienda confirma que no habrá impuesto de renta para personas que ganen $3,5 millones al mes",
-   "fuente": "El Tiempo",
-   "fecha": "2026-12-01",
+   "titulo": "Precio del dólar en Colombia: así de caro se cerró el 1 de diciembre de 2026 ante una nueva subida ante el nerviosismo por la ley de rescate",
+   "fuente": "Infobae",
+   "fecha": "2026-12-02",
    "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQOWpJN0d6MHFMSU5nSnV1elptU2NyV0hrSlFjVGpyZmw5NjVIeHJBUnhieW42WUpCTkdEU3UwU3Y2QTI5V05LaDVKbHh6R19EaTZvTlpvanRHRjBxRjZkQkJlZHp0U2FWWnB6UVdoRXYwMG54UzVIRWRhN1ZvVGZ0STB4a0MyVFpmLUdSaXZiYWpNTGp2MzUyZzhSZHhlMlNyeTBEQnB1Y05tVU9wVVo2N1Zubk41V1NVNjJpM1NoZ1RjZEJvUVI4ODF4OC11VVd3QkxudncxajRvYzV2c2xsMElkcnQtUW45X3gtdUEyUXVRcDJ6eHJxd1lLWjhEX3VX0gGGAkFVX3lxTE4xSVludGM3Rzg4VzVBWHVmU2VtM0NUWi16Nmsxdl9Db1ZIaXA4SF9XemNYcVZOQV9VOXU5dTEzanlhbGR2QjRSb0dubTQ1OFNGU3JsYWUzXy1pX0pCRGttMTVRVGplLXVzaXQ4ak4tUlRIeEdJcUlLZWR5Vy1JRmFwVEgteE5oR0FMRUIzRlBFd1p6ZXEtRzU4dEMwS2xEWkEyX3hYQW5pQjZra0ZEU1dIYl8xd3VkMktvRTdjVTZwcXNwZUZTUzJ0TVV4VFNUNGdhUFdFUEhyWVNPWlBrRks0OGV0SV9QSVR5UFJ6aE1YYmNXeHZjel9yc0psSHp2MlJSVzlHWlE?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObUd6VTFqcmNJNTFxZThvU2MzSGdabVBPcjgyZy02Q0c3QWxQOFlZQURWUjFkUlJUSGJaei1Bc3d6NDFrcjRjS2pLQVdzVUxsQWFXVHoydFpBQUg2Z1lwaHR6ZGY2U0xJMk5mX0Y3LVprSEhzcVIxWDRFeU5sRnR4em01MXJiZk1NQXppUVRUcUtYbFVLVDR5SXAtaV81VUt3UUxRQ2t1QVNPQdIBxAFBVV95cUxQc3hLYjdtMFczV1FmRHpYMEQtQVJaZ09yVk5abnRzWUl0XzMzdTFXTGlzV3Nlb3cxSDg4aDFhSkNac25lVGhLMEwydWhiSGd4WnhoRm5mMjk2ZVFjSmpteEIzVnBfX3pwd0hxYXZDLUM1V1ktV01qZGRDUU1LVnFGWll2OHRrMk84aWhHSE1felk5Y0NHSHJ6R3Y0Y0p2UE1KNXNoQzVTRGgteWdSdkpSdkRKbllTUWxnSzBORHo3RDVjWWJB?oc=5"
   },
   {
-   "titulo": "Menos gasto público y menos consumo: los dos motores que jalonan la economía colombiana se desaceleran antes de cerrar 2026",
-   "fuente": "EL PAÍS",
+   "titulo": "Medellín reúne a alcaldes de Colombia para discutir recursos, seguridad y autonomía de los municipios",
+   "fuente": "La FM",
    "fecha": "2026-12-01",
    "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOVlNRM0VYOEJmUm1TUmlveldRTlh0QVZQZ1hJTkRLT1FoX1VIVHY5YmtKS2wxbk84dVIxZTh5TzV4MGNMVy1yRzFWSnZrUEdOVnZCdFEwLUtpamw5VjM3VVZCdzdDd3BkODVZeThmQWJVN3NJdkxOR1NHMXMxRUtXTWZ4REVhR1lzV0NjNG9Xc3ZQTVlUQ2o0U2VmemVWU3FrWl9qYlFYbFBGbVNfeEdiS2dPYjRXeXdrcEFlTUlZOFJhSHlWUXk4aFctd2RicEdSWXhRdkJWMXB6clFkNTltbFYtbnF1NGlvQmxyYnBxX29lTlpLcGNqeUJJQjZDMVFFN09HWEtKM2stZ1VnbEFhMk9teXJWdlow0gGYAkFVX3lxTE5WU1EzRVg4QmZSbVNSaW96V1FOWHRBVlBnWElOREtPUWhfVUhUdjlia0pLbDFuTzh1UjFlOHlPNXgwY0xXLXJHMVZKdmtQR05WdkJ0UTAtS2lqbDlWMzdVVkJ3N0N3cGQ4NVl5OGZBYlU3c0l2TE5HU0cxczFFS1dNZnhERWFHWXNXQ2M0b1dzdlBNWVRDajRTZWZ6ZVZTcWtaX2piUVhsUEZtU194R2JLZ09iNFd5d2twQWVNSVk4UmFIeVZReThoVy13ZGJwR1JZeFF2QlYxcHpyUWQ1OW1sVi1ucXU0aW9CbHJicHFfb2VOWktwY2p5QklCNkMxUUU3T0dYS0ozay1nVWdsQWEyT215clZ2WjA?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNS1lMTA0dTIzTUozdzBXU25OeFBIUDdGcnJkNXhFX2ctQS1lekYtekh4c05GZWxsazJIYndNZ2duNk9WeUhhZUt2WklzTzFWTmN2WnI4UnhwbWZNX1NYdXVoMmduWHFfd0RwbjRYc0JCQ1lJQ2VBV0w5REZzWGZCLWFLZ0RNNDJmNktGUVhEdGc0UVRMMWM4UjJOOW82NUliNGZBdGZVM3FHUElfYXFGbzFMRnZCclFheElYdXRVZGc3anNR0gHEAUFVX3lxTE5vaXJUaTdKT2lVdUw2ME83blRNeE9pcEZsNFBSakIyNk55Xy1meE1TSjFwR3hlSlc0a3ROT05fcG4zS0dLX2xvNHllYTZKRkNmcGxRUmp6MnhDYnZEamVnaHJlcmxmb3AtUGk2VzhVdDlGSHgtZDBnakpsMXFEbS1EUDR6elpZd0FvcWN0M0ZwSXRydFdZM3BCSWRHWTUtQUhLMkI1Mm5wN2J4UHFIOWxwQ1FpeXB6RmRUeV9zQmRRemNYdDE?oc=5"
   },
   {
-   "titulo": "Banco de la República anticipa aumento de pensiones en Colombia para 2027: Así cambiaría esta mesada",
-   "fuente": "Newsroom RCN Radio",
-   "fecha": "2026-12-01",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZ0poOER6V0c2T0VtcDMxT2pDQWlhMkxwbXlxQjl0Mi1wNC1naHdjSDdtVDhCajI5eWRfOG5pc0JRdWc4aTAxRWdDOURvVnVSVnUtR0hxREdBZWNKcTRJSEJKdlN6Vjh2d1JBaHF0TnVxREdleU82cVdadFRrRk85cFc2Q3pyMFFIaURrai1Lb2w2TTFmQXJUMWNHSE1PTFltaUtiYVZCQWpfdm45N2lNVk5rcG8yZ18zWi1HX2t0T3laV2tSZjFrQVgyZjJ0bDBaaVZueQ?oc=5"
-  },
-  {
-   "titulo": "Dólar hoy en Colombia: bajó de precio al cierre de noviembre, pero así de caro iniciará diciembre luego de confirmarse que no subirá el impuesto de renta",
+   "titulo": "El dólar se fortaleció en noviembre y el peso colombiano fue la moneda de América Latina que más perdió frente a la divisa estadounidense: qué pasó",
    "fuente": "Infobae",
    "fecha": "2026-12-01",
    "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSUl5SUdBS0JITkhFUWJfV3Q2b0QxMElzSmRiV3dKc0pSa2RNRUM4cExFaWZHOVpLclRFUFFCYnI1MGRJMmFTQ25lXzlFSG9SRjJuQ3pEY25XS3VJWnVnWU5LVzdTWk5LZEJRNHplQ0tVcURxUWhmR2hsSG81WTM5alpIeFZqY1JGQnhrZV80MmFzU3ZJNl9QeXZmajd4RG5LZHBMYkhqaDB3Z1XSAcYBQVVfeXFMT0JjR21rVGNOcldmUVFlaTJpbTBBQnFhdnpGU1l5d2JsT3BNeXRLbG5BTndZYi1nTnVXU0dvVHVIZHdlU1N4VTNQMVFhSE9pNmV1R3ZGdTlOU09BUlFyeWlkeG4zT3p5T2ZnZzZFSk43YVdpQ0VDY2pOSjIzcmdBbGVNTjZzc1RITmlKZUdtUjVIUFUzMmY2YkZ2RVdxV0tRMUFSX28tZF9DVUh6NnJwU0FTTG5uYkFGZHlwYjl5TkEzTTlKMWFB?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNRzBJN1gyVGJSM3pIQ1BuMlJ2eUt4dkhhQWtTWFJTN2VMMnFmeTN2N0gzUE00dGJ1WXhVX0NEeS1YQUQ1ZndPQ3BFRFFQS3E4czJBYWNXNkRoa1pMMFdLSEFDa0VBRWxPX3BGLXJidnBmZks2Y1lJQ2VQN09aWkQxSENReHlCVGpmM2hEY190MnZUdFB5OW9jRVJJMmEyQWZjcG5oVUY0UlpQUWMxRlRDOGtOcEZwS3RxdXJTaWh2Ti1SandHdlo3M3UwZFZXSkxnTVI0X0JKX3p6NERRSldTc2JaaU9zVEg1SllKSE5aczN2LWk4a1BfYkN2OVBpZGp5UnNYR3lTTkpvcVJDVWlJNDhzZVlqNnpDQVo00gG2AkFVX3lxTFBkQ0VUb1dEbFJ4Q3cwUmJzZVZSdElveEdlQVF4SUs4X0YyNmpnb1NMd2Z3UHlRNXVMcGt5d1ZnS2g3VWd4TmVSVFlPaWNIU3ltUXNoQzdqbXllWWNaOHBnWU0tZDc4a0lYcUVCak1qSnMzb1R5dUE0dmZJd1RQUkRDSmRTRFIzTEp3UU5hX21GSkRDcHBETjZqR0JOLUl4RGVkdmZDS2xTbG5odzQzc2hDSmpEQmRCOGRXVXFHaldoNmI2NlNGVmRieWxpb08zNlVFUlF6RXNmRlczWG1xcllvLUhPcjV0c2JxOVdkU2IwcnlFbkh2YzB2MlNhVUc0S1cyZGxqQXc4TFFlbVFtaGpoVUpucE5MZS1fVFRWRXJaQXhDczh5NnZ1Rkc4aXpyZkl2S1ltM0E?oc=5"
   },
   {
-   "titulo": "Banco de la República pide tener en cuenta la meta de inflación de 2027 para el aumento del salario mínimo: alertó por los precios",
+   "titulo": "Dólar en Colombia arrancó diciembre con desplome de $ 60: explican qué pasó en el mercado",
+   "fuente": "Pulzo",
+   "fecha": "2026-12-01",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMXlwSTlGb0V3SWNsbjFmWXVwbXdBclpLVDdYemJaQ1VwcEY0QXk4WE5ZTFl2ZWZHTEIwcl9sclVvMTNfZnNuTkdGMXNNejU0ZXFacHlCSGd1MEZhdTRqS2t4Y3o0WDdHVmx6cDNBX3c2ZWlHdWFfazFWQ1J3ODVNMnZEdVVDSl9BZ0xnYWF3OGxZa1A2bkdpUmNHM2xENHpzVUdteFhlbkZpV3B4NnfSAbMBQVVfeXFMT0ppa05aYm9RWjk5d2tWSHVFTVhrcU1VVVdLY2l4R2NGbUxDNkdNYUJIR3RMOHhuYXZTblBZRDAwX0hGN0RMYm84Mm0tVlF0SG9LX3h1bWJrS3Y3UkJ2WHU2SFZKY2R0WEJmM0NyVFVTNTNNcWg4cXQtU3I0bTl3d1NwdHU0dzlUUDVIcE0zQWhBNkRVaUo4b3Mzck9vekpmSkphNTZtVTdNd1JzRUFwMDdJTmM?oc=5"
+  },
+  {
+   "titulo": "Tiquetes aéreos subirían de precio en las próximas vacaciones en Colombia debido a impuesto que viene en la reforma del Gobierno De la Espriella",
    "fuente": "Infobae",
    "fecha": "2026-12-01",
    "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPRDVONFBlQ0FKYmoxcWNibkZOWVFVQld5YmZxUzhpRlhaQWVlQmlhbWJBdm5jZVNWS0o1WVZKaWt6TVVKcjd2TGZHZHZZLWp1QXk2MzVTa1dIcTA1OHNEd1JTeGRZUEVkRVJ1a19ZX1pOUkhpN0VvNHowWFpXLWVRdjRBQkV6bk04aGYyZ1BpajdFdy1KU3FKX3Q3Zl8zamZ2X0tRU3k3YTNJMlRCZ0NCZy0xSHJMRU1QX2tuOEY5SEpmOFR6Nkt6QldRa0tzaHE5bkM1OTVHU2lBS3d2LXhFcU9walhoVzUtMDBCR2FXaWVKY2x2dFhYeWZud2NrX3J3NXk5UtIBnwJBVV95cUxNSUdsRmFJM3lmemNScWJjN0VkWWFTZ3FkZGFRdWdHZWEzRUFEdTNPZjhkSjEyNkhLcG4xdEZxSUNyMUkxZEoxMnZlRW1ZU3ROc2RaSVEtZ0FwaHl6U1liS1liaW52SUhESmJjaGlvLWFBTldrNTJCUUpZaXdxZGhEbWJfN2hIVFRPNXJ2UnNxREZncENIeWtOdEN0NDdubU9YRUhIbDRCeEJyOS1kd0tyenNQTEVtNGFxTFhKN2s2cm0tVXRKQy1OYmxGbXRzUVVJT2pHNHVoUmMzNUYtNElfNmVEVzVOOFdMTHI1WjRubFlxZE84M2hNY3hUekdiR1VNZG1QTnpmUHNLZDFZeGJXU0d1MVI4bXJycTk1Y3FrUQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNcHZCOEZXa3RzN2pHUmRNdGQ0azFqVFhPa0YzdF9oaEJMaGlEa3RHRHVjYXdXeExJc0xnZmk2UjdZdGplMEtQSkF3bFFpSDBXbEZodU9DM1ZqM1ZIeENNbjNNU3NNeWQ2d1Q0aVZlb3NDRGROUG1icTdMRXJWUndBQVNDLTg1MFFNM3JBY3JnMnV2cFBERFhlUjNFaGIwN3JEOTBDUXp3c2RmSmZXajV1TzFyNjcyOEJMTnVEY3lzbWVOZnVRWXNQeFo4QW5SOVg2RmZTelhFSkR0WTlpc2hCcGZ0WXRqaUZKOGFCMTlhRTJ0Qk4zRkQweGtmZjJUdXBxNFdBUTFhSGIxUHhGeW5ZOEdMaC1ZMXhF0gGzAkFVX3lxTE5HN0lycWV0ck5DU19wTkhkVl9lQ0FUWXRDcGJSWXpPX1VobXJNWXlBRVlrajhFOG5pektKNlBkY0J0Mm96bVBObldqT1E0NGhOQVNGMDhENG9oVTVMNTdyb0RzQTJHNFRDdGFTeEd6RDhTYWtEUnBUaEo4SF9CLUxNRjNmUkh1Y2M3ZHEtY211R3dzNkFqc2RkZEgzdGZXUVg5cVlUMzhQQTd5b3NnY2czMFQ0MDI0dTFRVHVEczZLQ1RzQm5FVVVHeThCc3VjN3hHT29jZnZtR2I0VTE1QTVTZ0UxcVBzZEhqSXFYdUpzNTFfVjJTVUVNZE5LSEI3ZGtFd0ktQUdJUnR6bTRpdHFyXzVJbnNHaDRDb2dKc2xGWFlSc0F2c0twc2JpM3loOE1mcmc?oc=5"
   },
   {
-   "titulo": "Wall Street se prepara para operar 23 horas al día: cómo quedan los horarios para los inversores argentinos",
-   "fuente": "Forbes Argentina",
-   "fecha": "2026-12-01",
+   "titulo": "BofA apuesta por un cierre positivo para Wall Street, pero advierte sobre las ganancias empresariales",
+   "fuente": "Bloomberg Línea",
+   "fecha": "2026-12-02",
    "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSEtmdzdiRnpUd05jVmpjdXNwakdXVWZsTzRpMjZNNHQydVhPUzZQbmMxWVBtVHltakV2bFRTSVBfTHU3OW1pNmkzQm9FZzhrZWFKX243TExoWjNINzZEMTFqT3NCQ0liTVdfXy1oZ1hSbjZhb2hrNy1zVDlzd3l0SXZsMVM2ajBMQ3BaRVhSbWREUUMwWE5HU2hpVGFFNFlPbWo1TGRnWWF6Nk9tSHdIeFpYM2xaMnBiZ2llZjJFamQyZldmWTRR0gHMAUFVX3lxTE0tVXNNUi0xeFJDYnk5VHZEcFJCdmc2MTl6M3hJaS1lWk1QM1JYSktIZHhDd0hsNjNEYVJjMXpLNGVMNUpLVmZ4QlY2a092ZmpQSlVLd0ZsS01tLVdhY3dNbVFaR3doUVpXMU1IZTdJRnZ3MHhJNndaaDNGM3B2Sjl4QU5aX21oZ2dXWDVfRFRrWFlWMmVOd08xMU9YSllHOE9sMVQ5MlRSUDZ3d2tNUjRTbVlHcUxoRVdpWGpJLVJOWFpNMVUwSy1jcmZxbQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVWVmdFdVZTVIV0FIb3BwRTFTQUlScWgtS0FMUjRBWWc5N1puc1NGY09aM2ZQSmhfeUZORHpCMnN2aGt2cmZ5NG9wbUJQNkpFcGozemRLdU4wQXVoMm5IUHVMeUl4LW5JUzJDRFVBczFndG9LTlJDZWtGWWwwb043WDVHMFhWYWR1M0VSMDRsZ3REMFBSWDlTU2ZwTmprbXFCNlJvVDV4b1hlblNZVXIwaVFnRDdKbE1uX1kxVE1Xek1ibTI0V1o0Nl9TZHRCTGRFMmF6S1BKaTfSAewBQVVfeXFMT0pXQkhNTWtKYkVjMFBwbzJGblVEQkk2NnNGd1NnbU1SVGQwUFV0cnphcnlaU2I3cDg2LThHNkZfOGVrLXEtQS1NTVJMOUhENFozUUU1UzZIZWRzNWttME5zdnhKZlp5QzY0T1VTVDV4ZnlSRklhMnhJS3lZUGY5eVBmc2RmTEdtTHZ6T0p5UTBsaXJ2UUF4b1BGS1lobkNENWdJbm1aRDlTVzlZNlBEeGJxX0hpWlY0NTI5LXRsN2RLZFV3SnFTZWNKWmwzVEhXMmVBWE1VSF9jS0dzRVJpem45aktPQjhDdzJBZE0?oc=5"
   },
   {
-   "titulo": "La OPEP pierde el control del petróleo y da una patada hacia delante para evitar su desintegración en pleno aumento del flujo de crudo global",
+   "titulo": "Cierre de la mezcla mexicana de petróleo de este martes 01 de diciembre",
+   "fuente": "Infobae",
+   "fecha": "2026-12-02",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNU0ZiZG02djlTX0pQMDRGX1JMbE0yeHhPNGl1bnlJelhYTnJCNDZZNTNuQXV5QktDVnRJRVpYdVFDRjdiYVl1NVk1NEsycVJsd3k0b1RFeWpVbURnSUE0d3FfUXNaZVR0Q082aUhzSmNrTmRfYnBndkt1WTNKNm5VYXZtY3hUVk1VTHRINEFRWE5HNDBNckNFdzN5aUhTaGtGR18xSnhzZXBFeURHemltMVU0d1HSAc8BQVVfeXFMUFhiLTJ3QURpYURocmprZXVsNnFYX3ptWTdSQ1dnblpSMXd4alQxY3JzNHE1bjFOX3VxZE5BSHFvdHJYSTZaZkF4V3d5YlNTeFptSXV5YWJtR0VaeWFHVDhhSEhLaGJ2b0YtNTM5VXNjQ1NhdExkVXBuM1RBTkZSUXEtUXVlOFlmb0YyTklmTmpIVnJEQTdpZGdRLUx0WXFMZlEta2F4OHZBMVdyVndhY0dQT3l3YWcwUHhWYnpOQ3ZGMzMzSUNhYWliN3BrZkF3?oc=5"
+  },
+  {
+   "titulo": "Bolsa de Estados Unidos operará 23 horas al día: ¿Qué implica para los colombianos con inversiones?",
+   "fuente": "Caracol Radio",
+   "fecha": "2026-12-02",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObmxCZVU5czZqQkxtd2tMTFVsTWJTMVRaSlJrcWc2V3ZsbXJadHpRdEVaYjFYQXRxVmhtcUl4UmVZc2JEVzVmNDByUG9DWFFnMUtMLVdjNEo2aWpuNUxXbkx3NkpQZDZyUmRXU053ay1GT2RXVXNfeG1JbWtNaDFhUlpneHhZdVplTDdVN2E1V1Fsb3JqYzVOQ3hvdUYzTHZKaEx5ci10NGotT1VqckVUSzVYRkw1TTR6YTJockt1ZTd0RWJad3ExNzVnc9IB3wFBVV95cUxQQmlULURvSUs5V1dpU0VxUnlHYkhGVTRSRVUzMlpPZ181R0lHOTNMVUZxYTRpbzV0VjJOQ0t0cXkwSm1kWjVrYllUdHY0RGsxbjBhMXgwNnpkYktBbTdwS1BFbVprWmRmVjRFbnpFc1NmdnljLWZVRmZKZkxHblQ0VDNSdlFLM1N1MFhNQ1haLVNDX2JJTEpVRGxZMG1sTkVQMjJzUFpKdkd4VnNtR0hKYUp6ejVRdEE2cmJOay1TWTZnZXpjNk1sUC1EZ3R1MFpTUnNwbzFibmJVTjFwNFNz?oc=5"
+  },
+  {
+   "titulo": "Precios del petróleo registran alza ante escalada de conflicto entre los hutíes y Arabia Saudita",
    "fuente": "El Economista",
    "fecha": "2026-12-01",
    "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNcEpoSzZDQzZiSUdGRVpxMW9UbmhKdlNGQWJsdUZRazBJbVlUbURmeVQ1cElZbVBmc25QcmVMakQyV0ctakZSZlE0Y3JRbGFfZ1hoQTk2LWFDWTdBLUI5LTR0cWJNUVNmOUo0alFoMzJld3ljdXJsMWU4TFh4c0haTC1POVVON0c2ZWQwVVFjQ09sUU5NWHdfcXBWRWpaNnpzRkR4NWNTX1RuZmtWM2VKeFJqeGNJeHFmSXZDaUpXQ3lpZk9GR2Y4R3ZNNy04S09lMTYweGR5SWxfWElRZmduMk5uU3VBR1dhbExUR3VTRVIxNExmTjRXU0FUMHZKWjJJSTd2X0p6V0dUTlN1Mkt6QnFTQ0VEWnFQWlpUTFBmbmRra2V0MW9wdUFGb0k0NTZyRFFoV25jLWpsSTFqbG5maDR3?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQXzlmcmxxcE9sZFZCQ1B2aGxKN0RLVU1maDZCLXZPNXY3SldUdFdWOUlDcG5IQXc5UFBkTTFLVHVPcjY1ZzdVdDQwQlZodXg3dmItNDdtNUhadVdRdEZhMWxrMkI0M0FnRXNKdFdsOWQya0F1QnNIVEZ2eWZCVWhEdDNDQVBQV3FRWmJIbVduM19abTBqd0prbWZRaV92VEFUTmxjTTZCZEpITEgtZVV3RVZWUUVFbWs0TU14NkxLWlhIZlFhMVN5eFU3aHloWG_SAdQBQVVfeXFMT2NlTXF2VGlka3RuUll1blk5LTBRaXNvM2ltWGRSNWZsblhTU1NVcDY0c1JDS3g4X0tadk1LSms3MFdodTR1Ymd5M2tINVd0RnNfcExmSVhSaGl2UVB3dDNpcjhURGwzbjBXYmtGQlFIbnI1VnU5WDJxVVNrX1YzbWZZYkhDbndidHJTV2d2aVFjNXNlckVwd2ViLTh2RFJFanpGNmg3WE43andBZWhuSEhkcUhZNDY3dmcxWTc5dWg4Q21URGlscDhyaHFGN0ZQRV81RlQ?oc=5"
   },
   {
-   "titulo": "Wall Street tiene en noviembre su mayor caída mensual",
-   "fuente": "El Economista",
+   "titulo": "El S&P 500 suma su tercera suba consecutiva impulsado por el avance de Nvidia y las tecnológicas",
+   "fuente": "Infobae",
    "fecha": "2026-12-01",
    "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLWhKSlhrNTBGVnp2NkhLY1ZESnVSNm9rOHhzS205SGRTN2oxOGtDc0VSb1hOWUh5XzZRaXBGb1VPNDhiZlg2ZktrTWtpSWEtYjJiRkZSOF9tYzNNQ0NzWG5IVHI2ZWhHSDBvb3F5amZXeHNLRU5CNDVfeHh0bzlWT3VPOU5feFBuVFp1bTBmTzdMRjliejRDVm1OQmcxaEpDbWVqOG1MekMyR2fSAasBQVVfeXFMTi1oSkpYazUwRlZ6djZIS2NWREp1UjZvazh4c0ttOUhkUzdqMThrQ3NFUm9YTllIeV82UWlwRm9VTzQ4YmZYNmZLa01raUlhLWIyYkZGUjhfbWMzTUNDc1huSFRyNmVoR0gwb29xeWpmV3hzS0VOQjQ1X3h4dG85Vk91TzlOX3hQblRadW0wZk83TEY5Yno0Q1ZtTkJnMWhKQ21lajhtTHpDMkdn?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQYk9sQWFXelJOanlKWS1ZZ1NyU3Zzak9CVnduX3JxRVRwbnh6LTdubmFOS3B1VU4zVmE0Q0FoRmJjSE0tcXZ4ZGthdlBMbTZ4R2FvX2FwYmlhYWFLZkVQM1lNZnZuXzhjaERSZkhmNDlUS1Ntalk5X0NLT2hrZjc4cmk3VFBuRXRBYUVsWDk4UnlRRm4td1FVQ05HV3FXTVdSelRxYjBzdzBiUElSd21ueHVpTGo4RUdHUXlCV0JmT3pENVVaV0hSQ2VETHJTV04wc3dNRTlFZUdEQXBQR2NF0gH6AUFVX3lxTFAzYm00c2FDZDFoVXNwRnhTV0l4b2hoUUtWWDBtcWZtZW9PYjNYY3F6MkZIQmdJWWcyU3V1aUNxakQ3VGxsQmZ6Tmk1T3pPSmgza0NWZEhUNmh4NVJXLW5oUWJqTl9yUkpzVVBaNzd5VUR2aFBlUFZnNUNsdzJYNjAwdjU0bERmdTd3b1FwQkJtVmozUzZ6TkNZbXdOc0ZFZXVwdUk2aGdobE1rSW5NVTZEcVlTb190Q29oLWRRRjVzVlZMeFRyU1NiVHRwd2tvbkxnejFDeDZiMVNfa3dyR09RMWhBaWdNZHV4QTJIYThHVEpLQjRJckhKTmc?oc=5"
   },
   {
-   "titulo": "Las acciones asiáticas cobran fuerza mientras el optimismo de Wall Street aumenta al inicio de diciembre",
-   "fuente": "investingLive",
-   "fecha": "2026-12-01",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOR2FiNzRfa0dEQm5PdWxwTVJzdDEwa0plOTlPcVRxa25xR2hKcEZhT1Atbm5JR0p6dnVNVzVpeU8tSm9KYnl1Xy1vZ01iZ2ZfYlpTajZ1MWFiZzRQczNYQUIxazVlVUpZMWpkdXdmdGxhVGpGV01tVmFhS0xib0hlcEdmbnlsc0dGRk1NdXAxQ3M2X2VrV1JxbFdrX0JYaS1ydkdNT2JpQ084bGNVRGVLZ2EtaklaWGdubzBIWG1mYk1TQVlvU0FIX0s1SzdGaGZGZjFobk5pQkRMbkE?oc=5"
-  },
-  {
-   "titulo": "Acciones asiáticas suben por repunte de la IA mientras bonos del Tesoro mantienen pérdidas",
+   "titulo": "La inflación de la eurozona se modera por primera vez en cinco meses",
    "fuente": "Bloomberg Línea",
    "fecha": "2026-12-01",
    "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdEdVT0R4MEVjbUE1cHc1MlhYT1NhOTRNeHQ0OWZ4aEpPWEFkMVk5WXpHdXBaNFp1OWoxRTRhLWVaMnlpNkc1UmtJbGhRR3U2RzhxYzktUVVKTWVjSjJaQXU0VEloZ19hUVZPOGZlcG9WOXRGM0c3VkFDWGpKME1kN2dCM09hSDZScHg0RVBMVm5XeUJfS0cyN0pyVW4xQWxmNFRMRUwxQmhyWmtnQ0ZycXhjb2YyN25WSHVXWG9DM1gxRmhaUk56MnpqMNIB3wFBVV95cUxNZmwwZ1E5VG5Zd2dONkNpTHF6SFVqVlRvVHBkQWl1cnV4cXNMdUJBTDJ5M3JSZ0hKNGE3bUNKR29INHVQemtNZi1sS2ZseTRzNjZUQ3BlaG8xT2dRT3R3amNzQXJFaEg2WmVTaVhtOFlGWFg4WUs3NThNbHNPeTdKNWlnTV9Ib0FmRHZXLWdMY08zSWtZR3pwNm1mcTA0ekN1NXBPVkNwYlEwdFdwdlNDcG54Q2phc2ZhcnRwaHZtTFBwVnZpSGJrbTFsQXpzbVZZaUdzNmFpeG56SnVablJZ?oc=5"
-  },
-  {
-   "titulo": "Apertura de la bolsa asiática: El rally tecnológico de Wall Street no logra inspirar mucho optimismo por ahora",
-   "fuente": "investingLive",
-   "fecha": "2026-12-01",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdElucW5mTmh3N2dhYXBqcWhZa0RjTklYQ0hPYW1rbUd0WjRVeGdONE83c3N2S1h0SGo5ZEtyamx4YTVETE80MWhFclJuR2JwMUFhSi1hUDhJWEk1RzREUjZBVWNOQ2M0SlFpOHJ6ZWkxeTZxQU1OYXJuQVhYQlFuZDNWWGtraWMzV2RQRjZEV3VlZEQxMjFtbjNINjhYNndGd2xGQk0tVTY3S3ZaeVItRktCNnFKSGhGV2p4VG9RN25TRThXOXVZbUV6b1RCZENYSzN1ckYwWDRGODdzVURMcThR?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUk1sSmhWaTk0Z0t3MW1sbzJMR2ppYWVJd0d0ZmExSHhKYVVOM21BMC1wNFk5Z0hrcFZ1SHpXNndGQTJFLUFtblBHM1M1Qjd4VC11RUxSeVRqRU55TVV2WVVPTEFiNG8tcmFMdTRUQXJHbVJFNUtwLURTaU9EbUxiQ0FtdTZzdjVNbEdWdXpKOFVZT2tsWDlKTW9fZnRpbWRlMUUxeVg0OWlHQdIBvgFBVV95cUxOM0M1WmdYZjFNR0ZReHUxQmVYcmlHNWZfSUxoSGxzc0IzYlJfck5pZTQycndWZ2IwcG5jZUJYQkR3WFpHNi1HZzN6TTB4RE1UdGhVU3FveW1WZkd0NVluMDhnZGJfMjJPd3NDang0aHRja0FVbkRIRjlFeW41b3gxVUJMaHRKbHRWcTNRRi1IT283NFEwbUxoOTBXVjgtaGpORHVDLUpydkI5eElsc2gzMWk4UTZ4YzFMbWxwWmFn?oc=5"
   }
  ],
  "tes": {
