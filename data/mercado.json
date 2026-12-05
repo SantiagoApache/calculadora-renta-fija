@@ -75,21 +75,49 @@
   {
    "id": "usdcop",
    "nombre": "USD/COP spot",
-   "valor": 3494.61,
+   "valor": 3499.79,
    "unidad": "cop",
    "fecha": "2026-12-04",
-   "detalle": "Precio del dólar en el mercado (último dato); −136,28 frente a la TRM",
+   "detalle": "Precio del dólar en el mercado (último dato); −131,10 frente a la TRM",
    "fuente": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/COP=X/"
   }
  ],
  "noticias": [
   {
-   "titulo": "Dólar retrocede y cierra la semana justo en $3.500 tras aprobación en primer debate de la reforma tributaria",
-   "fuente": "Valora Analitik",
+   "titulo": "Inflación, El Niño y salario mínimo: las advertencias de expertos sobre lo que le espera a Colombia en 2027",
+   "fuente": "Portafolio.co",
    "fecha": "2026-12-04",
    "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQb0IzWFpWUlMwX1dVUm85c1FvTndVMVJsWVpaMFZZMzh1NDZwUmFJX1RXUGx0czRRM0NvN3YwdUR5ZUFxZEo5eXVhcnl2VDN5YVEzZ0Fxbjl0M1piVnh5di1Vdjc4eTE1Ync4S3l2S0lXM0w1SGlrNEh0Z1REUnFPdGNySE9XSnVmLV9hQlN3OG40WWNjcS04bE4zNVUybm9DX2tMT2JzTEIxbTBTMjhJWmpCcFRDVTJKQVQ2cFlraTFFV0xncVlOaHpNbVZyclB2TVFXbGl30gHbAUFVX3lxTE1Hd1g5X0x0d0JuZmRiVVFkcmVjNnZ4VVVPYkdvS19idHR2RnVvZXExaU1zWDBncjJDVXhlSnZfNUtGR3RLMXpaZk9tcHpPVmZJc2VsZWhrUUZSQUZxc2Z3SUdHdlVOdXZ5Wk1qRUUtNEdFNVFOQV9QcVVqemNHNy04MWR6STJ6ckpKWTVGNlpxNFdua3QycUU1T3o1bmlWQWt3ajZFSUp4SVpPWTR1b1otWUNhYS1Ob0RETzVwRHVLMFdtVkdUQllwSmYzUFMtNmhScGtsb3NDVDRMNA?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNWUFTV0UtZnFzakxhQUhhazFmSTlwZ09mVVZBSHdBeVNKZHpUUzhGWUtOM3JPaDQ5bUhiOG9XNTV5aDE5N19pdGNzZjZRQnpqNFRFVTVCcnVSTGExMXl6RWk0d21mNGcwek9paHVfQ1VmbjNYYmNnQWtYekRDdUk2MWR4Ulk2V3ZLb09KNXNoUEpDSjU3cWY0RXBnTklzamh3ZjlXbnFIdld3bTQwX2c3S2JfaUJRVEdwZ0JpVjZJWlAzU3F5eTJmWDVaMHdtZmI5RVNCcEtqM1pzdUx6WE53c2FXSkJSOHFKZUHSAe8BQVVfeXFMTVdZbGdPYnFjY3hxVnl6UDNncURMRVBUWHZsTnl3UmRXNWZkdjJQbkRlT2ExcmZhcHM1V0FEN0M0LWltSzg3OVlLVkc4b2Q3VDE4MjhYb3pPdURtTm02NWZNVG5qb3hoYXRpeFN1c1ptcFVZYnYwUFBiN2N5MXFUc05veUFDaG5DR0FYVk42eHhSdnpjT0tBd3pMNkxVbTlPd1N1d0gyUlFYUmFlWnFuYzNTeHQ5OVB5aDVrQjdqLVdnYWNPQklGcGhOZnh2VWVzQVdJMWdEaWpfclViaHBULXg1aFd0RjA4MnhKdEI5Y2c?oc=5"
+  },
+  {
+   "titulo": "Precio del dólar hoy en Colombia: la divisa abrió el viernes 4 de diciembre en $3.529,36 y subió $11,93 con respecto a la TRM",
+   "fuente": "Infobae",
+   "fecha": "2026-12-04",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNGxFQndVaDRVVFJPcU5PamZURlYxRlROQm1RMnZYdC1iTDl4eFZyb1lybDNjNkZFMDhYMkpJZHdJSTFXQjRqNW1YWEhSZFpMODBQczBUeUg4SFNaQTJrNzVfMnlPY1NRVUhNZHN1SmF4WmtNSXpTMGp4YVNhUnA4OTdEWEZQMlF4MVVQRkl2UnpFQ0NkLXZvLV9JY2JWNTZuN2h0THpEUEtzaktEc29BY1VBcnF5ZFVkMzM40gHWAUFVX3lxTE5iZmVEdTJQRFpNSUJEMlNqWVhkeFBCTklhTG0yQ2ZMalFJS3oyYmFRMmhhWnhkSjhSUzhzekJDQi1xcmNMdGtBZVUzbFFRazhFb3VPYXVuTlJ0Z29iMXpsN2dTUG9zcHJlNnFPRGJod09Zb2IyVWF2cFphOHBxTFUwNFJXOFBMU1VFNm9KSkhsN0c2ekNmOFpsY2hPUUw1MXF4SHVPZTFpckdCTXFPWmNsMXRmMFg2bzF5V2dlNnVfbGlqbXdLdGdCX0Ntc3J4SGFRV1ItTUE?oc=5"
+  },
+  {
+   "titulo": "\"La verdad dura y simple: tenemos un Estado que no estamos en capacidad de financiar\": MinHacienda",
+   "fuente": "Blu Radio",
+   "fecha": "2026-12-04",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRE9EYS04S1h6ZTNpS0lpaGdsYTZmSkhJWmhDeXY0cnY4UE14WWRSQWJIbVBLOVhoX3luRWZJRTF1dDJfWjl1UWtaTGlIUDJBcTBZX0R6VVdESWtmZk5jdTQyaVZSMDY0alItN3N3RlE3dHI0Uzh0M3BlbU5LRWNUR0FCMW4wZ043a0cyTV9UMHVqVkx0dXZWblc1eGFHMkRrakZ3NWRNZkhFOTBYM255eXUwQXVSQmZfSkZvaUdTVkV0aEFGZzZCX0p5MmQxZ9IB2wFBVV95cUxQd1dSYTg3ZGxUZWJUREVWR2dqVkp1Zm5GYjVDR0d2WUJJQmhaSlg0NlBCaXNSTXp3NXpDemdtc2pXZ25Nb3JsYmQydXZfTnpnOGh4Rk1GTkhLZWZ5dXFDeTlvVWFxUW9GUGJsLTVnLXZJOGFjTzJ5NDE5RlZUTjJJTEthQ0lKbFN4V3V0SFE3bHpObXZqcVUzZW1UQ0lWNTJQaHdPcVJBWi1RT3NfZ001NHR1Y092anJJeWdlc3ZFZHdBQzNqa2MtX20yTzkwYlVwZmZVMkVXN2lVSk0?oc=5"
+  },
+  {
+   "titulo": "La deuda de Colombia también golpea el bolsillo de los cafeteros, advierte MinHacienda | El Colombiano",
+   "fuente": "El Colombiano",
+   "fecha": "2026-12-04",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQX0d6aW9SQ09WYWNJNVltaFgzbG9oQ1lvd3RGRDJRamJiSExKbmUtSE1GenFWVzMxU2FYWHhSNTI0T2pCZ00yblJNYXVvQnV3QXduVGFuaG9OaS0xUnRhUXQ3WDJlZEYyT3RMdHdJN0EwNnVCTkpfekN2RFdtTWJBWnZJX3RTT3ZESlZtM2ZQdnREYmRheEk5S3ptNGNad0M1M3hV0gGoAUFVX3lxTE5KSm52UndrSWNoWXFyM2pWWTRSOXVfem5YTFloQzlDVEJRS2tSOTExN1ZvZDFOSlotdW4tWnZxYVEzVnJUaFBQempjMER6NmJ5Ym9OaTZib2ZuRno4TEtMRjBKdGxiaUpiUkU0YlFMYVF5VHFrMFhjanN5dWZkUV9JeTVGVThoSV91aFA5alJENnF0Z1ktVEE2LVVmWGRUMjduNEJ2ZTQ1LQ?oc=5"
+  },
+  {
+   "titulo": "Precio del dólar hoy en República Dominicana: cotización de cierre del 4 de diciembre",
+   "fuente": "Infobae",
+   "fecha": "2026-12-04",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNM2lSMlg1dmM3MUNTQkVGNldnTFpMcFZEUV9LMG1nbENfUS13c0pnTEU1YmFqWmhmcFVsLS1QUk4tRVE5V3p2bXdlQ1E2cERrbUtiQ1Q1UVVhNHhHdnViNXBRTFdwUXJtaG9CeWtRdVQzU3hVVy1OSHdQUkY5aFotZGNGc2t5dnBkM1IzVWxRckM5VFFiZHNodlNoc2FTS2pSNE1hc2l0eE10UUM5R2pqNkdBTEVlaWlSQW1GUUxDQmZHMnl0RXRvVdIB4wFBVV95cUxOaDcxd2lQNktCcVZGTGN1RDdBblZtSVQ3X2ptdzBEOHFncU1ZRm90ai05S3RLbExRSnhWT2lLcWRTSTV4b3djM0JZckkzQU5QZVF6Nmhodlk2UHlCTTRkcGpzQVNBU1RXQloyMzVfdGNhSFRxUkI5Mkt2bDN4ZnhUa0ZfY0w2REFMTl9OREw0RDBUYy1nUm0zUkxzOGx6LVFwbW43Rnl1RS1qRF9qeklqa1JMSm1ZMVlQQk5TWU5oRW4tMVg4V2dfd2N6aUZCWDZkLUx2UE56ZnFadmRMSlM0am0xUQ?oc=5"
   },
   {
    "titulo": "Dólar al alza: la moneda cierra jornada del viernes 4 de diciembre más cara",
@@ -99,32 +127,39 @@
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONHpIMTJneWFaaFF0cUZnel85dEJhX3hDZUo2VC1QcEYxV2F5Ri1ESENBeXdlUWNMNVVocXo0WDJXMHRuUG9zZWw2aXh3ZVFCMWd2SFZzZ1I1ZHRuZlpsZTkzbktLU0psUFRCeWFCVWl6YXJ2Z1RWd1E2VVQxLWgyOTR5RGpKYS1oNl9QU3lEVGR2SkpEelRoaWtPNVBlQ0Q0aVlfSWh4dEZ3Rl9jSUh4cnNSZkh1N1Ficl9UakxpWVB2bXBhcEpCY3JodWRZNFZhbEVR0gHYAUFVX3lxTFB3cVFYRUxEdTVfLUxXcVc0X05GMFdlTlc0Y2hhSVBPdkRtTHNHcXFEN0NHQ3BrUUw4aFBIYW9MMHZ1X1NoWC1rNk9WNVduU2dtdkIyOUkyM0FhOXoxM1lRY2ZteVk0QlRlbm52SkllajM1N3hKVzA0RmNkN1ZPelBfeG5WUHhINDRfWUhzODZZZTVhSkRLN0tycUJ4X0x2WGloVG5nMW0yYlpPS3laWTloVHFQTEVabWo0M183bXl6TFBETzU2U0IzZ0lTbXlPd1N0SEw3U3pHQQ?oc=5"
   },
   {
-   "titulo": "Ningún sector de la economía está aislado de la crisis fiscal: ministro de Hacienda",
-   "fuente": "El Espectador",
-   "fecha": "2026-12-04",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOaXF6OG4xZW5CVjBMd1hMMk9acjJLYm9yNkY2NVhpczM0Wm41c3hmMlVNQzV6UEUxbXVqTVEyQUZwRFZtaUcwZS1fVFZMVlh5c2s3YjdmTXItUUdQdnU1ancwYkcyUjR4a1huMFExa3dDaFhKMm5qenRJVkpxZ1dzVkxTZ0Y0NVdjMVZSWXNBR09La1ppYzk0NTl4RHpuZ0NtRkp4LXpKRVlQdV9Yb3lyWG5XV3VfMjR2Z1VENEZlZFQ3dDhRSlhDTHBxXzVuODBxRWtnbXNGTWgtR0Y20gHcAUFVX3lxTE5pcXo4bjFlbkJWMEx3WEwyT1pyMktib3I2RjY1WGlzMzRabjVzeGYyVU1DNXpQRTFtdWpNUTJBRnBEVm1pRzBlLV9UVkxWWHlzazdiN2ZNci1RR1B2dTVqdzBiRzJSNHhrWG4wUTFrd0NoWEoybmp6dElWSnFnV3NWTFNnRjQ1V2MxVlJZc0FHT0trWmljOTQ1OXhEem5nQ21GSngtekpFWVB1X1hveXJYbldXdV8yNHZnVUQ0RmVkVDd0OFFKWENMcHFfNW44MHFFa2dtc0ZNaC1HRjY?oc=5"
+   "titulo": "Wall Street se prepara para operar 23 horas al día, pero los grandes bancos no están convencidos: las razones",
+   "fuente": "Bloomberg Línea",
+   "fecha": "2026-12-05",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNdEhKSlNmQy1qTTJCM3pXZzAxZy03dGZhVHpTODdDRTlOZ01oRTNlYlA0N0Q5NkRTMFNCdHNJbFZxQjhwSVhlVlMwdjBHMDUxU2piTi0xVjRuTnhDVU94OWlpemNHOU9tZGh1elRTOWZubTdmRGV4N1pwQ1IzbTctT1ZNaXl4VmxLYVk2bU5lU1huY2Y1SENlT1J2MmR3Nm5xRTJ5Z2tlajZLV2FzTC1JUjZaN2ZXWGRwLWhCRGo0SWV1RDRES3llc2M5bU9hZ0dPbmZsbEpsdUJmUjhfLVZ6N2plVl90d2FRbkRRakdxWHItdHg3ekHSAfYBQVVfeXFMTXRISkpTZkMtak0yQjN6V2cwMWctN3RmYVR6Uzg3Q0U5TmdNaEUzZWJQNDdEOTZEUzBTQnRzSWxWcUI4cElYZVZTMHYwRzA1MVNqYk4tMVY0bk54Q1VPeDlpaXpjRzlPbWRodXpUUzlmbm03ZkRleDdacENSM203LU9WTWl5eFZsS2FZNm1OZVNYbmNmNUhDZU9SdjJkdzZucUUyeWdrZWo2S1dhc0wtSVI2WjdmV1hkcC1oQkRqNElldUQ0REt5ZXNjOW1PYWdHT25mbGxKbHVCZlI4Xy1WejdqZVZfdHdhUW5EUWpHcVhyLXR4N3pB?oc=5"
   },
   {
-   "titulo": "Deutsche Bank ve dólar cerca de $4.000 y tasas a la baja en 2027 en Colombia; advierte riesgos para ajuste",
-   "fuente": "Valora Analitik",
-   "fecha": "2026-12-04",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBNZDFERmNMOUEwMkVXcXcwRGhoUm5sMXRkUXlJLUhrSmtiRHFkWTJXN1pSVlh3OGxnTFRELTRfTlNRUzNmNFptdnhxR3hRUUFtN0xRN1piOGV2UUNIaUFjTTJCempJUmJVeEFzT2pOR05pdUlxOXNMbzEzMNIBgAFBVV95cUxPdXh5VGtONTV5WUl0SEpzWFlhbklvWUVKVUVuMEJOWWw1UGtZUU1iLWZ1eUhEU1lwd29nMEFjRTNBRmdyOHRsT2V6Z0ItTUJpTUNodG50bXBwRmF0dV9FaVp1djJidjJuRDdQYXdBblJiZHczWkN2SlBQUXV2VG1LQg?oc=5"
+   "titulo": "Economistas prevén dos nuevas subidas de tasas de la Fed en medio de la presión inflacionaria",
+   "fuente": "Bloomberg Línea",
+   "fecha": "2026-12-05",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQa2hvQnJxN2tXZnRNT3R0RkNkLWZlcm9YbkZhOHBNZWtyRF9qWWNGRWNnZUpiYXg5a3A1enVYdlFiaXZ4b3FHXzlFQ3BCOW5jM1gyc2stT3JBRVpPdkVUZ2locFZSZTJxMG56X1B0UXIwNWFYc0p0R1YxN2IzdVpSWDItVGg5RVpJU1NoczIwMWYtSmF0WkNnRUcxeTFBampmS0R4ODhnc3dUS2lwWmZpQ2RDNnNaNjVtSDJlUVlnNVZId3dFOE1tdW9mdXgtZFB6Q05zZXlKcXc3U2RoZjB3ZFRRLW1wQ2c5ZERpMVB2SHl6dnPSAfMBQVVfeXFMUGtob0JycTdrV2Z0TU90dEZDZC1mZXJvWG5GYThwTWVrckRfalljRkVjZ2VKYmF4OWtwNXp1WHZRYml2eG9xR185RUNwQjluYzNYMnNrLU9yQUVaT3ZFVGdpaHBWUmUycTBuel9QdFFyMDVhWHNKdEdWMTdiM3VaUlgyLVRoOUVaSVNTaHMyMDFmLUphdFpDZ0VHMXkxQWpqZktEeDg4Z3N3VEtpcFpmaUNkQzZzWjY1bUgyZVFZZzVWSHd3RThNbXVvZnV4LWRQekNOc2V5SnF3N1NkaGYwd2RUUS1tcENnOWREaTFQdkh5enZz?oc=5"
   },
   {
-   "titulo": "En cuánto quedará el dólar al final del 2026 en Colombia: analistas cambiaron sus proyecciones",
+   "titulo": "Precio de la mezcla mexicana de petróleo de este viernes 04 de diciembre",
    "fuente": "Infobae",
-   "fecha": "2026-12-04",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNmwyOFdFLXBkenZjZXJpTVN5b2pKTVBmYUUxcHVjUUthb01qR25DRVV2cmd6X2kzelZFanJ6ZmZNMDA2cEJlb0JmLTYxMHk2X3I5dEtkRHRqcEhHTXJWRHBFbVlOcFFyaVByaVltc0tCb0xUY2xKREVzSURaTWxwOHU1ZzlLTW1wRk5fTU5XVk9SVWIydWM2c2I1RjNrYWNYTWZraUJkWnNVaVl3Mkt3enVQR3RpVno1X3hCWDFKc3Yya3VfQVhpWGFKeHRfUlA5dmlvQ9IB7wFBVV95cUxQSlNxbFR1alRFNm1qLUh3ek5JTDBGNnducVp6S0NWaXQxbVh3TjRtV3hhQlVKcTJsekNZUUlUMkZLX3RUbEsxUEE4bmFvUWFHc3RXTnFiWndJdWliNEZud3Y0c3kzaEh5QVFqME1uaEZjRlF2T2xMX1ZHRlpPQzN3Q2d1NlJzdDd4RGhPMjJhSUxTZktxc1ZhQmExbnBPRGRWcVRqSUVybzhHV0xjbzMzazVtVk9FSmZnWmhiTHBpbFB0TFo0bzFuZllTeHdyVVRGWDRSTVdLdldhN3cwQUVqVEcwVmZSVDl3SV9jamZFTQ?oc=5"
+   "fecha": "2026-12-05",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMU9NVlhVWmtfTnRHdDFQQW1QRUplQ3ZYVl92Y0xYMXlwcFFRMlRmdUlJMWxoTkNIT3hVR2I3MmJibWlGeTdld2Q0U2hkc3dLZWZEY0NyMURLNDc2WmxSTnd6OVdKTVIwcnd3eGpnR2tVR05OOEY3ci14WEZWR3NBLXZnZmZGa1h6cHpsdWZuZVFmVHRpYW9nU2JSS0R1NEp3RUZzMllUMXRwY0V3VV8xeEdEcXA3QdIB0AFBVV95cUxQekxQU1V2TEZGemhwRFRGY0ZJcTVQS2NfRHZUUEVNOFF1MlVBQ2NMXzh2eVkxeVpiTFdNMUotbkhTWF9IZERvVnpibkV3bUFJVE1tUHlNX0tIYzd3NTF6VG5HZFJQWUllang5a19uQ3dtbzVMYWRCTm9WLUVYamhiQXBNX090Y0VTZjd1N3NTdUpQcmRtcmotSUFrS0tWejNaNWlHLW5zWWpBR1JyMy1xZS1BemRjVm9VUTRZVnFhZ2t2OVR5Q2IzbXJXSGh5SkZp?oc=5"
   },
   {
-   "titulo": "Atento: esto es lo que puede encarecerse en Colombia por la subida del dólar",
-   "fuente": "Noticias RCN",
+   "titulo": "Wall Street ‘se desploma’ por caídas en empresas tecnológicas; BMV pierde 0.14% semanal",
+   "fuente": "El Financiero",
    "fecha": "2026-12-04",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQelhlYk9PX1VPREFIeVJuNDN4WWN0eXE3cXhDM3dWQjZWVDQyaFVnUW45VVFIZExSRUNIOVA2N3RFYXAzMWt0ek5kOWU1bUhTRGpNeVYyWGRuendwTU42LTlhV29Zb1piaTM4c1pXbjNRb3B6UDdVSl9Sb2dFM3drOVVRYzU3cWxkcHdMbVh4U2dkNy1RMURSRXZLNHUwMzJXcUljZUV0Wkw2RWEtdGFsSDRSMkRRV0pwMVVTWDBNcUdfVHYyU3VtMDRpV0lLSEstQ2ljcG9n0gHWAUFVX3lxTFBtQktRNXNNWG5oLUdyNFZEcGxRa1pCTkdtMG5KYzFiZFNKcGFsT0p4bGVMNEtNdjF0LUR2UDJzaTdhQ3RzeVg4Sm1RTFhYSDNiUHFjVFc0VndNNkRlOGNQYll4cTNhYnpya2tZV3U0c2RkeFJ2dVNmaWNab1JrZ3JLdnppT29scGh5Yk1fWFdLLXloVDBlUk1WcnRGdVNndnJYeDNkTEdONEJycEtxWXh5bEZ6Mmd4Si1jYkMyLWdsT2k5bl9WY3pZbGtFdG4zSUt2OThBMlE?oc=5"
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOHZwRmRYMEJ4MERTMk1TZHpXSzdNZ2lIN1N2czZnWkxiLVlubWpJTkwtdUNMQVhtZjBRSkJhUWtxS09OcDMySHcwNl80WEI1ZlpxQkJnRE1pc1UzS1RTMGVCb1ZnXzBFZFBueElGR1F4Y0N0WUpVRDBwRUZOY2FiSGhHbVcxS1Z5YkhYY0plWGtYY2I2WVZOTkVMdw?oc=5"
+  },
+  {
+   "titulo": "Precios del petróleo bajan ante temores a un excedente mundial de producción",
+   "fuente": "El Economista",
+   "fecha": "2026-12-04",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcm5MLXk0S1FoT2YxVHJ6SWVFZWlhdkhDTzRDeUFWOGU3WXE1RXB5MFRiQ01FWHRyLTdzcGpLOTdBMllmWXZ2dmlOZFpCbVhEeHZDRFR5dTVOXzNoeU5obUJwT1UzTkdiTFVCSXVHMTJSQU1nMXNucm5nYVdzcldBVkQzWmNEdmd0R2VBNWF1LXNCUjRuSEJXSk53QUxZSEtMVTk0bWR1ZnFXdExTMEY3dFNXZzNNNGhOMXcyWGd30gHDAUFVX3lxTFBvRDEtYlNvYWo3eDNyZ1YzMi0weldRRnd0cWFUb2xWTV9kTlpfNk1UblpvRUdYVDM3V1pjV0NFVGF1YU1sdktQZnRiUlJNbWxhLXRIUGpDWGs5TUMtMGE1eUZuZEtuSU41TExiUUJsRXRuU2U3akwyX3Z5ZE9FbDdCYTZCT0Y3QkkwU0JmU2NpNVllMXVIOTFTYTE1RElaUUFsSFBuVlhMaDRVS0pFZ0tzQS1RclNwY1NxR3FqdDNtVVgwQQ?oc=5"
   },
   {
    "titulo": "El petróleo cae con fuerza y borra toda la subida de la semana: \"Se está gestando un exceso de oferta que apunta a notables caídas de precios\"",
@@ -132,41 +167,6 @@
    "fecha": "2026-12-04",
    "ambito": "Mundo",
    "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQdXZ4djZvS1JLeGFEWWpRQTBmSHdUN2I4VF9KcUNEZE42NHFZdkdjdDVrNVlnUUVBbkk1dHo5RkViQTRpN29UdzFucTVUVXJqS2E1cFdWY2haT2NBSHFzaHlTMTUxclROdk9ndjN0MkRUbGMybzNzSzNQMFdpRTZRYVdUd2xxYllMRUVsUmhTZHVEQ2p1Z2ZnVW5pM05YSEZ5WXd5blBqSXlmcnVKakRjZW95UXN1YTF2UDVKemtTQ2Y3ZWR4T0g2U2RfYm9qVG5LZTJSVWdQNlhCZlB6U1BDc2hwMG1vM2hpSXlZSmtXY3hNWFU4YVB0d2ltNzByZzF2dlpTUGFJTGY4Vk5pNXNIZG0wSW1aOTNkdTFRYkdRNkVfWGZDV2lzM3VfNGtqM2laVDJaNzRGMTFCeDdyU3pj0gGqAkFVX3lxTFAtQlNSX1NGaTBtbExOWjFuSHgwdGdlMmVQdFlScmlEdVJEM0VYZmRhT3RuaDM5akVIOXg5TmVyN05JcGhpTmZfN3plRG5vQkhCNEl0RmRXMXZzZ3YyYU15Y1JrLThrbGtGWmdjTENXdG8wNmp0dHNSZFd4MmF1OUVPX1hvVEV5WlJ0NzYxUzNmOHRBUnZrbVBJQ045UkFyMFBUbkxFUHNPdkJ1dG55NDBuSnlyYmxzSUE3S1pzMlNtRDZDRnBRX2tnUTZUOVNNby1Zdmc5aHlMMldxb1o4d2NOclg5TTI4cEJxNkJEMGw4aHZUck5YeFBkM2RzcEhraUlqZUV3aTJGb0tES3cxRE1YeWdrejF5QVBrYW85dEFDdGVjdm5LR0swM0E?oc=5"
-  },
-  {
-   "titulo": "Estados Unidos redujo 6.000 puestos de trabajo en noviembre y el crecimiento salarial fue débil",
-   "fuente": "Infobae",
-   "fecha": "2026-12-04",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMGRtQlM5VG82TDIyVWhkbnJUWllmQ3RpRThFTzdkN0pqc2NBcnFjWXRkNUNGYTJSVDlmRWVCdWl2YU9sMFIxTnkxdXhlUnhKb1Itb3hCUlJBQVlkcHV1blVqdXYyRFpReUZJdU5vSkpPcnI3NzlyRzlUTFgxTXdicU9qckV1Y0NGRGtsX2VYX2c2M3B0ZGt0UUg0NXFrX29FU2pRWUdwckpGd0k4bjZkS2JTWTg4bG9wb2RzcldBc002VHdqMllNSmJ5QXExbFdLX2c4Tzhkam9lNG44YmfSAfgBQVVfeXFMT0pNSlpNVlBORTY0SXpjTmlEdWg5LWFYU25tNkVGNHR6eG1idzIzd3B3RWFyYTFDSWlVZEhmVFE5LXp3a3pYMl8zZE1vdHpwSUp2eHJIdkFGZzI3cjlybjI1bFItT1R6Unc1c0NSSUJJbUJWd3RqRV8wMVhlQ0VWZkRHUjZFLTAxLVpWeVBNSUlBU0RDb09pTGFxbWdxZ3phN3hMZzFPdnY3MDRqdlhBTjNKanB2YmJ0MF9HMmNvaF8wVnZiR015d08xTjJ4NTZHNnlOak5oOERrQjBLTTFfcWNjdURsNnNUbFZNNTVMVVlSVzRPSm1zWFE?oc=5"
-  },
-  {
-   "titulo": "BCE podría subir tasas a territorio restrictivo, dice Nagel",
-   "fuente": "Investing.com México - Finanzas, Bolsa y Forex",
-   "fecha": "2026-12-04",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNU0pKcnpmdGlBWnZTY0s3aUJHelFSN3FUdnBfUjR5bGhTV3pxSGw4eHE4Mm8ybndqQUVRREJRUUtUSWEwNC0xZVM0R19hNlY0c1BqUVIxMThrOXpNYmx5STNlZk9aZDFOWWotZ1BKOUo5dDJfLUFXaVJuQUJzRmZ6V1pCUlJsRGU0cGVMaTlnZjRuS0JlMDlwSkxBbG55UWtDdXJhbDdydkUtb3VXTVE?oc=5"
-  },
-  {
-   "titulo": "Precios del petróleo caen más de 1 dólar; oferta en EU compensa interrupciones en Oriente Medio",
-   "fuente": "El Economista",
-   "fecha": "2026-12-04",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWXRlM2tDR1U3VWFGZFhKamFXQW8xZGJBLWxMbjdyaFNyQUdyVjk0a1FoTnU1a1RtNTRzUUp6eV9VM29mZVp2MENWLXdqZkJ1RlYwVXEwVTlMMXpnUXJONWJOczdsSERZUkpRZDBUYzZaUEVDMlRoLTRIVHdtWG5DUTA1SjlhdzBEUk5yajJzT1ViRFU0QXRuRmRhVXoyZG5VWTlIZC0tTEM0akt0VlhqcmkzRDc0N3RUYl8zY05UZ2FHcUlydHlvaDJYcDNndG9WREJJZU130gHbAUFVX3lxTE0wR3BtVjZUQl9pMFZFbkZTdDB6TlE1QnpBY0RaaFdRTlpvN3BoZjFRQkJEckdpdS1ObGpLLWk2MmdJX29hY213OWFZbzhvQWVWYkl4MlFBb293dWJzUHNTak1nMDl0MEIxVUZGN1VMMGR0dTlKS2FPaFhLQVU0MmQzQzJPOC1USHRnaHR5NUVKbTJ3YWdzcE50cHF1Q2U0VmkyWjdWb1pnY2c3X0gtRjFQRlRUZndrQ2lfVHNNM2U3VEt3TS1sUVRWbjRXQWZMWnVweTBnOHVMX09pdw?oc=5"
-  },
-  {
-   "titulo": "Wall Street arranca un mercado que nunca duerme: el Nasdaq opera 23 horas al día a partir del 6 de diciembre",
-   "fuente": "El Economista",
-   "fecha": "2026-12-04",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNN09oQTk5OTY0T1dLVVcyYmpqdVFIUWF1RnBKVUtnN25lYnlmdHR0MEgtX09NMkI1aG1ITzMxMzV0MGw2aE1NZ0tYYU51Rm95dFN6V0NGSlNFcVlsSm1xRll2UHRCT2hET3ZDdHhkdTZPaXc4X1FlZUljZXl3aGxBYlNIdjFaend3YVltUEx5TldFMk9tdUFWakt5aWZjVjc0ZWVJbm9lbVFVUEgzVF9jU0syVHBqX01DWEZIWTZNcGMyQWpuY0FUeW81TFE0MDV6SjdHbkFubi1Fc2NRLVJVbGZGeFQ2QTB2Zkl4OGZ1ZlVyNzFoU3F2RzhJSzFOYWFoMFFqQmhHU0QzVHc0cncwQXpSVUrSAf8BQVVfeXFMTXREM0lDdDRDRXA0TTV5YjllbWdGS2FlbjIyNlpCcGx1c3ZKQkl4am92UjgtMFYyRVdnMDdhZEdCQUJpY3VGb01LQmZGMy1MTV9sU0lvWUNjOUhLQmw3VGhrZDF2QXdnandaa185OXFfSk5uWEFqYlhYUy1HOHpoQUsxQnA3elZwYTh4Y0pzdTlDSXQxM19WbjA2VG1BNDVnWkQ5blVDWTVuV25ndzBKb3JWZ2ljalJSdXhDQkJoSG9qRFF5RHRLME1wSHVuR3pLbXNVVk5sUTRTbHVSS29wcnl5Q0ZuTGFvdnZtcFUwRmw3STJuUDZrU3lSa2VmbFlj?oc=5"
-  },
-  {
-   "titulo": "Europa abre con caídas del 0,5% ante el nuevo episodio de volatilidad en Wall Street",
-   "fuente": "El Economista",
-   "fecha": "2026-12-04",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOSDhUYl9aakxxNWpOcmU2M2pmLW9DVlE3Z3FuYktOM3NYblNvSzgyb0x2MkM3ckxsVjZBeFlDcVRLYVpMWDI5dlVtYVo1LUU1OVVLbWFaX0pmdUE2OWRmQXczU2VjdWhmdDZZSEtQaTkyWGhqQmxuTHQyWFBiRXZqWkZ2S3B4Y1VoeEJDcVJpZWczbWdYMGRiOF8zNXliNjd5b2lxQ2ExV0ZIbWFqeUpOQXYweGljeXlZZW9kU0szMHpJbkd2ZElCTWhJaFFzZ3ktOXF5STRoTXlVdld5cVo4cV8xOUJqb1c0Z2JvYll1LTNNOC1mRVRGZVJwWjNlbDdheThKV3FRd9IB8gFBVV95cUxQTGRtWFJqZkQ4Z1JyUFVWRU9VSWp0em5hMHpSYU9fd0JxWXdBM2ZtQm9LTFRkdmNoRlVacDVsdDBWdUc0MVppczVTUUluN2ZvcDRJVGwyaDhBdmJOcDNDdllzR2Y5QTM4N2V5bTlvSkhRQW1FTWxlcFlTNm4tMUJWZTdYRzVyUDh3VEpDQzYzX0pGd1hFY211RjNQTmZYZnMzMm1BWllreTAwakRaUVVHRnBHSEwtaTRtRnJ5aFVOUEk2MGUtOXVpa2dTbWVMcnJwc3dqVTJhRUo1OVdsZ1NSNElKbnpsdEtLc19yOUMzU2dOZw?oc=5"
   }
  ],
  "tes": {
