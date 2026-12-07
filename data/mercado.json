@@ -75,70 +75,91 @@
   {
    "id": "usdcop",
    "nombre": "USD/COP spot",
-   "valor": 3499.8,
+   "valor": 3493.49,
    "unidad": "cop",
    "fecha": "2026-12-06",
-   "detalle": "Precio del dólar en el mercado (último dato); −131,09 frente a la TRM",
+   "detalle": "Precio del dólar en el mercado (último dato); −137,40 frente a la TRM",
    "fuente": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/COP=X/"
   }
  ],
  "noticias": [
   {
-   "titulo": "Inflación de noviembre: expertos anticipan un nuevo incremento del costo de vida antes del dato del Dane",
-   "fuente": "Portafolio.co",
-   "fecha": "2026-12-06",
+   "titulo": "Beneficios de los CDT en Colombia podrían verse comprometidos ante error que persiste en la reforma tributaria del Gobierno De la Espriella",
+   "fuente": "Infobae",
+   "fecha": "2026-12-07",
    "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxObWpOcElYa1R0TEc2dmVrMXV6MTBoRFJMUjhnLUM3dXVtaGFjUWx3anFNXzZfbTNGTGJhSExyQjloNkVZNklSRXR1eTBrZm5QTHlNQjIxQlBkb29fVTdiT2VidjJ1RzBSOWRZMGhDQW1qeDhGS2JkbTFVd3RKLWZ2cEtQb3F5SGVLek16a25WS28xbTVaOGdOWXlFNDJpRUhOcV9wcHRuWU1KMnBqRG9odDk3cnJhNUtLUjA5cFYxS015YjRrbTJ2ZmdqRWFFN0E1NG03Yk5WNkRVc1BMTEHSAeMBQVVfeXFMTmJkVTdUWHFkTk9CNzFPQTJ6U2FDN3RtZXNMWV9RT2RaUnVMZ0xrZmhXT1hPZkZ5ZWxJZkE2T0RGeHBEYlBBSUlINGpRcm1JeUMwdlc5Q2RxMGw0UktyNllKa01WSGR2WXZDNm9nQUtFaHNIZlBGUFJfSXM3NkJac0xkMEdnZnMwLXJMaEVKM0U4RXVUR0lrQ3RJUmdKR1RjOWROZkJoTWtxaEUwVDkwdV9HQ0ZhZEt2UEFRUmFhTE9TTi1DUTNMVmFySk5zc2EwdmdGT2pUS3hGUHh4M2xfbExUWHc?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOd1pOQklPOTlXUVJRMkdESjlsWHBueERHN1A1YjJCVTNFR3NjbHRrc3pJcmszNzlsM2xjeGtBQXFGUGsxQUs2eVdSVmdRT01IMHUwcklkSWlyalB5QmtxMGV6R3FvNlV4UFlDNXU1a1JQcEZxYkRSTTNnOUlsUjdpNGZvTXZ3NExOQ0V6RmRhV3V4bHdqNmprbDFobmo5eFZFNkJZaE15OC1qUUpMYjl2bXZMRmdQZkwyRzM5cVZZcXNlY1N0MkZHZ00wRndnRTN4WkR5Y3NjZVgxU0I3LVpvelhTVnNKYXlfamsyM0RWazNrYTBJQnJMRDB6bkhkTTNxSHQzRnFnclJiV3ZKQUpNQlJ30gGsAkFVX3lxTE5yNFdVSnlsdlBraDQzS2x3cmxTcWRMVDhrYkUza3pSdmRMcGhWbklaaVc3eDB0MGNOMXZKYy1zdlNVLWVkZHFISzZOU0cwYXdsWmFKU1hsaXBnZ2c4c1pGUWd2aGl0cVZ5REZOOGdIdkloWXAxcmdpQ2NFYzdacGtKMUhGODQwVjNOd1RLSnNiOXFxX2dGYzU3UFZTM0o4NE9lNXJTdTdoRkdTVVRoQ2ZSekdpeHFjQ2xuSlRMbFVRYUhlNGFmNkN0cmZuSFVrdUNlT0VwTFp4cmRvcFVqY19GVXJPb0h6cW5sWWZkZVNkZ2JtamNxbFl6SnkxZnZvWXFOZzZjSENVT0xKSWpoOXE4RFVVamtVc1pfcXo5OENjOHlINE5YY2hCVnpCYg?oc=5"
   },
   {
-   "titulo": "\"Debe darnos la cara\": transportadores, tajantes con minhacienda por posible alza del diésel",
-   "fuente": "Pulzo",
-   "fecha": "2026-12-06",
+   "titulo": "Salario mínimo de 2027: Banco de la República no respalda una subida como la de 2026 y destapó problemas para los precios de los productos y servicios",
+   "fuente": "Infobae",
+   "fecha": "2026-12-07",
    "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMHFDTXdySW42ZFpQMDBCQ3dDX0VYemN3aTkwUGVyODFyc1ozQ3VqOTFEWGU2UVBpaTlUclNjSHpIVFgwcWU5eFlGQm11Q29HYXVxZi1oeWd0djhpZFc4dGRMM0dockFDM1hNVE1DSFd2bThYZDlwUDFUVjIyQ2hfbHJ6cEVMNFNKWUtDRkNHcWo1OGdUWmoxam9Gdm41WnUxVXFPcHZ6ajR3aU1SMDZ5SmQxTdIBuAFBVV95cUxQWEZoc0tPV3RqdktaUEk5eFZsVmFXRkFxbDBqXzQ4WWhpMk9BWTdsYWdRekg4Sm9GbzhXWlFxSUhGRXpKZVJCcUc1a0Fodjk4eC1NcnBsVDkxSzhralQwaEx6dHY2OVJURzJ1Y2trdUFwRzluY3FSYi1DMWtZZmNNZU1PVzAzbDd3enF1MjcxdDV5RXVxWFBRUEJscmlJUDlRTmREbVdIOElyaWZoNWNncktYR1RiUXdU?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOSHlSaU8yd01rSklLZEVSYmVaalNLVktISkhydXhFdUFndGQ1dzhqd2lnaFVyVkkwUnZHMzYxRnlxaE5rT1BXOXQzbk9XVjJuVExEbGJRX09mNjhURURSajI5aUcyRTJ3ZDM1ZGZnWU8zMWVmcC1COGxOS2QzQno1bnN1R2dlUlJXWGNFUm84TzdoTGFrUmhtTDcyVmN3MG4zejN1OFc1LWp5QlluNE9XMm9OV3Fyd0FMOWFRQVBETDFuMEc1Z3RJbW54aURYOWp2eFkzNVJsdURYNHppTENzNlUtbUMtTFlCV0wyNXFTZnpjZGgtdXNtSTZCVXdFWUM0VUF1SnBiRGNTRG5STkEyR0FtV2t1akVULWlvTlA4QdIBugJBVV95cUxQYm1XNlRlN3QyWW9DZGQ1WXFGWVY1NHU0bVZnXzBNa09sVzAwSHlKU2ZuM3Mta2dkVVV2TlVyRmlnZXVYakxYM2ZybzNlV0hnMDYyTF93LUxNaUEzb1N0WnpGRk1rQlBsU05yZkVYYkZrdWdVbkRpMTJxTE9pUE9pall0d3dTVjF5RV80RDNWTXNMZEV0Q0paWWxDZDU3cDBzNlR2VHFSY21KUmxXdEdiQXdYM2RKNzZLRGpueWVSTGNONmRDR2Ryb2ljc2RtSnU0a2NmSXNkUkVFdkczTEQ0NFlITFVIS2t5MTU2cUllRGhWOC1FRGhuSjV1d0VkYm5uaTlwS1VFUmNlYnpaS3BWdllmT203S28tV0tabDhSZkExT0JsWU5EWFh6SWZTNGRQUVcxZHBSdVFrdw?oc=5"
   },
   {
-   "titulo": "Precio del dólar hoy en Colombia: así se cotiza la divisa este domingo 6 de diciembre de 2026",
-   "fuente": "Revista Semana",
-   "fecha": "2026-12-06",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNeVdXTHp5bmRpZjFfaGFBWDNQb0xXeDlKdW9fYzQ1b0VVcnBtazY3SlFtRy1XUGZlNUg5bm1KQWJwNWVCNXlIYzBCaWlZLWozSjJNZk95SDM5T3lCRXlNeDJEWFI4NXlxVlRzZEdkSGpjSUVKbXU1U1BBUXRMUFZIYUFTcC1fVno3R3JEY3F0MXZrc0R1VW5fV0JiWE90d2d1YlpjanJEb1RwRHUtZzQwODRiVUhnbm5jSHRxVTN2cGw1SnBPSC1jUlpVUFNkV2tWOW9GTEcxSXpBa3RWcTd1WmxHSkoyT0g1V1Vz0gHwAUFVX3lxTE9mNU8zT2VTX1huS1dJdVNCNWs1QVNhM1U0MHpzVTI3Y29KdjhkVFNTNXFEeml2d3A3bXFJMDJlc28yYTVoSkQxT2xxZ2pnSmpFcGVEU1p5X196XzJpLTAxd2ZkTHJpa2JNOFdPRkNsUVNrWkZMS2NFcFpGZkZZbFVuS1ZGWkhQMkp3VjVTZ1Z5UEp5Y3Y3QkJFNTJxb0ROZlZqckE3YzlrdGs4Z0NTcDZRZnItaHFkbWc2LVhWSTU2LVZ4RjdpaG5TS1FvYTVDbkxDcUQ1ZXhFRDl4aDg4eGx0elBTQ0FSLVF3ajVPQmF5UQ?oc=5"
-  },
-  {
-   "titulo": "¿Cuándo se publica el último IPC de 2026 y qué servicios subirán en 2027?",
-   "fuente": "Newsroom RCN Radio",
-   "fecha": "2026-12-06",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbkZrMFBQSlNzMDRTa1JPNUh3QUNjc1JLUTJPQnFEQlRKZnA3ODN3SGJUbF91NlF2OGZtYlJFMWRuUDV1Uzgxa1RHbkFuN0RySzFoZzR0dkZId0Y4MDBSM01CU1lrbG9IWEEzSVM1VHZMTVFQel9WbFlTQlRDeW9NQ3lEU1FDdldMdEVNZWxKcHgxbWRIRzNLQUMzM0ZUVUpmSlhYazRDNW5lRWhHU2pJ?oc=5"
-  },
-  {
-   "titulo": "La realidad de los impuestos saludables y su impacto en las tiendas de barrio luego de tres años: de qué depende una posible eliminación",
+   "titulo": "Los celulares saldrían más caros con el IVA que cobraría el Gobierno: dicen por qué los estudiantes y hogares de menores ingresos se verían afectados",
    "fuente": "Infobae",
    "fecha": "2026-12-06",
    "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPeTFiXzEzaFlSTUVWWU5UV1lxT0JlRnIzOTA5MS1TVnJuSXpqaEQ2NlNUZ08tWXNPSVJsRzVWTkJmc3NTbGJxcWkxdG1ZS1M1eHppT2Fua3ZhZmlyNWFndUNmSFVGQkhyNFhUQldzeHJ4ZWxEdWhBQjVuTmtoZVRiTFhucWNYU3BJc09DVDlCUUFFR3EzVmtEVmx0T0l1WUkxa3Q2MHdsMHpBa2trQS1YWC1XbE5udU1pX29wRnQ5OXhKZGQ1UTdEYlY5NTJndVQ4eDlTVmFoTHNKYS0ycmRhTU94RWpuSnhxRjJSM2h2ZHRwdlUyTnJWYXU5TUhFWGJCRGlnblVPZXNJeTNwTGtnaFp5dGFiSVB1LUFiZlJncFpYNnZvRE930gGnAkFVX3lxTE95MWJfMTNoWVJNRVZZTlRXWXFPQmVGcjM5MDkxLVNWcm5JempoRDY2U1RnTy1Zc09JUmxHNVZOQmZzc1NsYnFxaTF0bVlLUzV4emlPYW5rdmFmaXI1YWd1Q2ZIVUZCSHI0WFRCV3N4cnhlbER1aEFCNW5Oa2hlVGJMWG5xY1hTcElzT0NUOUJRQUVHcTNWa0RWbHRPSXVZSTFrdDYwd2wwekFra2tBLVhYLVdsTm51TWlfb3BGdDk5eEpkZDVRN0RiVjk1Mmd1VDh4OVNWYWhMc0phLTJyZGFNT3hFam5KeHFGMlIzaHZkdHB2VTJOclZhdTlNSEVYYkJEaWduVU9lc0l5M3BMa2doWnl0YWJJUHUtQWJmUmdwWlg2dm9ET3c?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOVU5mdW90Vjg4MlVRNmFJNnZWbGN5Rzh6UXhHUmxsZFdZeTNxeFM3WThEX0ZtSXpYTVRlMlVWaWk0SUFlLUFVQjczZFNWbXRUQ3RVNGE3ZHYzMGVNOVF1YUxDdy1zenRkcURVRHF6Y19DT0JGMEJOM3VFem5fZEt2ZHBwaEVMMXBfX2xwaGp3MTZWZlN3NFpmdUEtRVp4LVZ2V05mdVRfVE9JTWEyTXdhMWRTS2JuRW15UFFVSE5rQl9xdk01VlAtcXJHVjJrcF9lZ1NHTTlpTnU0LU5obGQ2eW1iVHNFZUFELW05OEV1eFlyNjh3d0dWelE1TTcyRk9kM2I5aEg3RFZVWDFfVndBZDBTUld1aDRIQlJOTTNR0gG4AkFVX3lxTE9SMjU2NU8tNHhpSzRiSnhtYW5HZDVUMUlZSUp2SldkSF9NZVhvaXFiTVZEcmVSWXVkS21TZE1OQVAySm9XOXRUcFBDMHNCOHVBS1VSZXYzSW9HSmRkdDNfVHZ2bVkwTXpRazJDVE5TOWpOZy13WlhZSkdKejNQM3dLc0lUNVlqRDFrRUI2eHNra3c5LW5sMkRSaU5aRDhfNll1emxRci11b24wRTh4NW41OEVuSGxDNUF0RGtxNzhqWHVsc0NXOG12UG9GUHdFSXhvN1dwMnM3UGdrRktkbGVraFVxc2wtenp4ZHRWYW5hdnJCZERGZlMwdnZDQnRDenBsZGFrWmdpRElvN3duLWJyTUp0RkY5QTZKc1pocy03WE9VSU1rUTdfWDlZU01MMEtuU3FBQXVraw?oc=5"
   },
   {
-   "titulo": "“Si Colombia no hace el ajuste fiscal a tiempo, el mercado lo impondrá con consecuencias graves”: gerente del Banco de la República | El Colombiano",
-   "fuente": "El Colombiano",
-   "fecha": "2026-12-06",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbS1CU3JXeG04V2VtWnVZSHY5QUYyWFpoTjlfZ0xrMTNNNU9qRlVkWEdhQmJCUTV0eXpVT2lKS0RJaDE3ZWJnV1pzaUw5ZW8xZzNBUnpBMmdlMVFOU05DYjQ3RkVEekJoMUFtdVl4alM0S3o4SV92Z3MySktMem9aRURuRnAxWjItS0trNVF4LVdWeVVXWFRoaW55TjNqZHFOSmM3MkRXTU9rNENPcFBITWY5LXJONHBqblJtYdIBwgFBVV95cUxObHktQzlhcjQtWHdMWEpicmdNN2tDeDViMlhpS2tnY20waWhZcTBXWkh3ZFdjZnpURkpNdjlvN2pmVk9JYlZXU0V2OWFoQW9SRTlMREMxUWQ1OUZXY1E1S0g3N0tDM2YwQVlBQzNvWnUwblBIRnFsV3JEYk52VnpZRk5qU3dvVnFTNUZRSEJrUlNJcGFBY0dPVmFFZlp1blF2bDliaFAtdFBMNndPcklvMlhwUXZScnRSX29nMm9hbE9OQQ?oc=5"
-  },
-  {
-   "titulo": "Trump volvió a presionar a la Reserva Federal y exigió una reducción de las tasas de interés: “El tiempo es crucial”",
+   "titulo": "Qué pasará con el dólar en Colombia en la segunda semana de diciembre de 2026 en medio del Día de las Velitas: expertos dan detalles",
    "fuente": "Infobae",
    "fecha": "2026-12-06",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPZVJ4cDFnbzFFR0FPWnVNM0hoNEhfVU0zQ1F1bjRNckhaREhjaW5RY2d2MnFiRndKNGlGa1d6WU1rSlA3TWpuUERlbGZTM1RHY0JFZXVBUVJMQ21uZEU4U0x2ejAwcHFhcHB6M00weERFN1FPRGhldkpQU1ZyVTBEMTFCWHVUQ0k5b2M1WF84SHp1SURlRXIwekZaYU1oSGFKRFg3dEZOdHkxR19kbk9tejlydGhxbTR3MVd1MHRyWWE3MmtaUzRfdFFDZGQ0UTIwSU55QjVSRldYbTlxWGw5aGY4eDdWSFJMUjdvTTBUMWdJajBrNC1F0gGSAkFVX3lxTE4tTU40alYwTUV6QjN2SENaRWFsOGEwdEwxSDNUS2dZTmk4YlNsZ21LRl8wVlFVTERDODFMZ2JZRXRoVjFzNHFVdG5FRV96dTFXZkJ2YWhTY004YzlSMmppSXB3Nm1adHh1cDhmTkNYZW5Lb08wSW81UWk4VVExUllvRUhVZTEwSlROeDR3eXFJRzh4YkVQWld5ZjhJUG1nQm42TUZscUNOWGFyM29pQUU0SnE3S0d4Ql9KNW9aazRQOTJYR0dqektqWWlSa2YtbkNKTjRDdkp5b3RzeDJza1lrTzQ1dE9nSkZraUxSbzUxRzFtMklaWTVCTzBGZTc5YUVoTGZSOGZQUERuWW0xaElnOUE?oc=5"
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNNnJOUC1sVjJpNmpYcFhDVHI0SFFUUzZmMWpBN0FJcTVDdVlKZnR0X3Y2TUppZ1lwb1VZZk9Eb1hOSDhfcUxKTXRCc080OVhoeXpMcFBrdWtQV1ZHTHdDcXZJUUdjM3p6bkhaTkRjWnBDMWV1NzJHVjZObzZvYUNJUXNkTzFHamJ0Z08zdS1QamgtV1dmeGNJUDJhRGd4MEE1WWZ5TmdHWkVqN2ZzcDlzbW1JUldIMjhzdGY2MXFKLXY3TTFvWFJNd0tNTWFpZVhDaE5ucGtqcTV6aG1fbGx6UWdQeFByTGlZaDVFSm82VV9MZzB6TWFmdHlOMjNzQkVoM3ZQSzl3TdIBogJBVV95cUxPM0dJLTZWMDNnNkVJZU5zMlFYWmhTLU5sc1FWVDZGbm9ZMHFobWVUNWlnbkloSm1wUVhTa3pvRGdtRF9lOXZOTWtKWW02QXRoSmhFQmtZLUY1X1BNOFc4MXdiOHFKdHVieUU2YjVzZkY1V0EtY2Jqd1czSDZURmg1bE9zQ1VlY0QtVnpFSUcyUDVPOGhqeFVFR2Y2T3ZtWTNCaGpLVks4SVBWREdmZmIxYnR4ckEwc3BtX0lSNG1xS2N3SWJLd1l0cFpfQjlxbUFlOXVXU2lUYTVSeW1HcFY3UHJId1lKamRkT1BmMnZGZWdPSDJ4U2Fsd1dUM0FSWkNxUk03Y0F3NmR0SzdWQ3hDanpBMkhrSml5Ym9uQmdqbFp1Zw?oc=5"
   },
   {
-   "titulo": "Trump presiona a la Fed antes de su reunión y exige una rebaja \"enorme\" de los tipos de interés",
-   "fuente": "Expansión",
+   "titulo": "Salario mínimo de 2027: así habría cerrado la inflación de noviembre de 2026, dato que revelará el Dane el 7 de diciembre y es clave para el aumento",
+   "fuente": "Infobae",
+   "fecha": "2026-12-06",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQeEtzVjUwTi1XSGJ1OXlaUXBfMVNpdkcwZEZEYkhNM09LY3lBb1dRdTRjX3A5cDE3UFBFMEozQVNZRmEzUHRhbEFuWDdMZm9wdExVYUt4cmRObUtGZWNzZk1oaVBYSlJuQm5EamY3NG8zc3BmeFg5LTZESF9wM0NyeGRtX0h6ckJXVkJESEg3UFNFQnFWWW5GLTBWUVFNdldodGJQZDVVOUx4RVNQS0EyeXV1N0x1bVdqVTRpQ0JIRDhSNVF4VHdsQjZzMEdLVTdQdkVSQWJURXJvZnd3OW5fNFoydm4yNjNZMHZ1X0J5dnZ5Uk9yQ1VFaTZaMTlTOWR2aGVfZWpuOUxEQlRDbXNhanhyWllERGtrT1A40gG2AkFVX3lxTFB6RS1PXzBfN3d3bkl4RFhDRWltcXpGaVNfenBRcnZXT0FNd0Qyd2tTVVB1RVZZYjNrdzRoMGY3akRqLWlkUGVEWTdNTUM3anVPb1JVUlhCdnoxaHpWWXlmczk3WUFQWlhMMDBWSS1ydEhxRURPOU5UbU9meGFsOWwzUW4yNjlicnVrT2ViSXUzVDMzeFBJd0JBUXNDUU81aVV5bmhrbklSNlJwNmd6bnBxSFRsWG83QnBaaE5qVk1RbThBNGQyODhFRllfQ3B3b2U3dWdQaGpvUFUtNDJhMUl2eUVwcHV1dU92WmhISmhpN2NUNHdudnlNY1FDUkw3dEN1U0VYWG1XcGhMd2xJWHNwRzRIb2tvZ2ZDTjhhbmh5bkVPU2sxWjNqYTlZMTRyaEM2N1dybUE?oc=5"
+  },
+  {
+   "titulo": "El dólar vuelve a tomar fuerza: ¿qué esperar para la próxima semana?",
+   "fuente": "El Espectador",
+   "fecha": "2026-12-06",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORzdhNVk1Z0dFRUhxaGRVVGJWdlpURDNFRGxILUFEOHNqOVhhNnpFeTZ0U2hyWGc2dmVaNVc5TFd3U08tOGl4Y3FEM1B3TTl1T2MxamRpMHlqQXQ5LUhSRURFbDhuN0hHelplSEg5QllTcGExQzVSa2UxbUNsSG9wQm1FanlObzcwOHR6T3ZsVE41YjhrYWo1SkYzZ1ppVnJfYkFqSXFHa9IBuwFBVV95cUxPaTlIU0Y0M1J6LThXaExOdUVtbHN1bUNCWU1lOEk2QnMtR0h3M2pfMnRTTENjTWNmbEpLc3J1RmM1TjRDcWp6REFESV8xRzUxempoYngzVjNYcDFxME1KRUMzbnBjZlNuSlJ0S3gwZWc0RU5TR2k4OTRuWU5iTEkzVmt3TDlZc2ZLRDc5TkMwdXAyMVhqZHVCRF9STU13R3Z3dkJjdmlWRThRcXVGMHV4NTVvYlJZazN3bF80?oc=5"
+  },
+  {
+   "titulo": "Wall Street comienza a operar 23 horas al día: acciones podrán negociarse durante la madrugada",
+   "fuente": "Blu Radio",
+   "fecha": "2026-12-07",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZldtUUFOS2JFN1FlZFNGUTZyV1BiU3BKZXBQeUNWRHlsWko3Z3dLT2YtRE1SVm1WYVVpSV84Tk5VUlpfOVFLWm44dkpUYUxVWGpkRmZBZ0xjbTlpNVA5YU9fSHJkMEp0Vmd1NG9TTjBDZk9GZ2djenR6UU41ZzRNTFpoTUtBMFpXbDBhTlVtVHI3RVlqZXhrTV9wcmVSN3NkMWJRX2ViX3h1OWVTVUZUcERoVllZeHVQbGpUb1RCQWstY1JGb2dCYQ?oc=5"
+  },
+  {
+   "titulo": "A pesar de NVIDIA, Nasdaq salva la semana",
+   "fuente": "El Economista",
+   "fecha": "2026-12-07",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYkI5LTR5MnNIT18yWnpGSHdidjVuUkdYRWwySGlRUUItNDdoQzNTWlRzMUVWNFJ4TUFiUjhBeUYycEt6WEItR2xGaHQ5QU9IRTM3YXVhaW16REduNUhUaVVVUWg0TlpoZkFIQllxNEVUQjNVZmZnRDdHVDNFM0ZsTmVXYkhZSUpzOE95ak11UjdSeFVxRmxwNnQ5dXRTUmPSAZ8BQVVfeXFMTWJCOS00eTJzSE9fMlp6Rkh3YnY1blJHWEVsMkhpUVFCLTQ3aEMzU1pUczFFVjRSeE1BYlI4QXlGMnBLelhCLUdsRmh0OUFPSEUzN2F1YWltekRHbjVIVGlVVVFoNE5aaGZBSEJZcTRFVEIzVWZmZ0Q3R1QzRTNGbE5lV2JIWUlKczhPeWpNdVI3UnhVcUZscDZ0OXV0U1Jj?oc=5"
+  },
+  {
+   "titulo": "TRUMP PRESIONA A LA FED Y EXIGE UNA REDUCCIÓN “ENORME” DE LAS TASAS DE INTERÉS",
+   "fuente": "El Heraldo de San Luis Potosí.",
    "fecha": "2026-12-06",
    "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdWNsaFVKU2FVd09aQkI4THZJd2lQT1hTYzBIX3U3UUd5MHY0ZkVYdTh2QjJFa0d1aktzTDBTMWUzSzk1ME9fMVM1Y2FWNXNtVERHcWtGSUc4bmt4OUlMOThTNGYwRzdybGNjeTUydHJmOVhLMjdfVW1BQ2VybHVoeks2ZDljUUltZU94RGVKeDd1cFl0bkVDUWdCeXB3QWZhT2l6WWhmanVVNTFCLUVCUNIBsAFBVV95cUxQNzdyWnl0S2trVVZSU3lqX000TUhFM2VNMjhHTjdUQlZ5YUxsbkVOcVJ3b2Jlc3owYUJoeEt4NFQ2WlRQRE8tVVZYMmhwR0JqeFJsTjNtZ3hnRWQ4bG0zZHN4WDlDZWdSV0lFYzZjQUh1QjNIMVlTdEt1dm1LSE1NcnpNZWozTUhCR1RtOU40SHBjaDV0Z3J1ejhQRm9iOHhFZkYwY2ZsTXlyVUZRb0E0Sw?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWFFsM1FPY1g0U0FIbVdnQk9EWklKbHFfWXpSLWk2RkZVUFNIUmRBZ01CMzdIa3ZYaUV2cmU5U2ZDdnNSVGYxbTZ1QjFxSHRVUjByVEh3M2FNMVZRWGZPd0UwT05odGRxV2E1OGpzZkJwYUUwd0dmZ1phbmhGVGt3bV9wTE1TS3VTenZsZFFyYkV3N3hfTm5tem0weE5RVE9VVmg0QV9uVEl6X1paanNNNWtSVHVFYlk1a1R5Nw?oc=5"
+  },
+  {
+   "titulo": "Trump exige a la Reserva Federal que aplique un recorte “gigantesco” de los tipos de interés antes de la subida prevista",
+   "fuente": "Bloomberg Línea",
+   "fecha": "2026-12-06",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOZmRma1p2M29heVUzdVR3dXFEVDdGemNrUmljQUNWeW1kMzIzemxqd0Z6Sm1EcWxGQ3BiV3VBSlctbG56UGNDTlNjbFNPVUsyUXozcXFlVmNTSE5RR28yWGxjUVRGUWdYdnI2dWlvTGEzTTVVS3h3YkJpbjAxM0ZTVmNWWTNDbWQtRi1rVThJQzJlclFTOU1HR05mNlF0akZfaHNPbTRWMXlQRWF0ZlJUQVRPSm02cVdaSmZfWWdtbHF2U29Fek5UUWUxZU9vUDAtXy1zVTFKczFlWXRJc3NEbWdUbW5yU0RSdUlfeU9VOHXSAYQCQVVfeXFMTjkxWHl5aktERlhXN3dGekZwSHNnN2xwQXQxWHQxNExTd0s5bkhRU0YySkxSeW1zOVBGazNWZXE2YUdTS3VuUXRZRjRBeFJ3bDNZdU9Yb25MQkQzNS0zNS16NWcxNHVlb0dGalBJbG5oTzhKbC1XRzdTNkR1ZWZsd1hicTRvUjVWdFFwbngyUUJLeVoxWUNQUk96YXM2NjdRVmZ1S2VpbDZrbUlnQVhsZ3VMaW40VE9ieDJSSEprQXZIblVaSjE3bUxzcUZmekdQaVpCRmpjRE91dEtLN0xVSk5OLV9INlRSRVFaME5TTi1uTTNzOWRMNWVYRWlDZ3MxU3AyOGo?oc=5"
+  },
+  {
+   "titulo": "Moulin del BCE: alza de tasas en diciembre \"probablemente necesaria\"",
+   "fuente": "Investing.com México - Finanzas, Bolsa y Forex",
+   "fecha": "2026-12-06",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYnd4NDA0UUgteDRpajJadXR6ZHFPYlVwbmlna1FfaXJ4azVJTWV2VGhsdlpLSXhZQ0JFdE03SkpfY1ZpQ0VIU1hmb1A0bDlicGgzTWtrM21PRUx3N2RFd3U0VmpuUkJQWjhyUU1xNUNQQ1JZV21MX19Wd3FtdnFZY2J0YTk2aFFiWWwyamRwQ2N6bGtZcnQ5LTlub1FuSVpvU1llVjNnNHl3RzhuYzBwZEM2ZFRyQ1k?oc=5"
   },
   {
    "titulo": "La Reserva Federal se alista para su última reunión de 2026: para dónde irán sus tasas",
@@ -146,27 +167,6 @@
    "fecha": "2026-12-06",
    "ambito": "Mundo",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcDBkQmVEZWtVN0hpRVQ3Nk1MY2VCbTMtZUNvV1FVcllYN3dJTExRNE9pemEwMzctdjd2WEpBN0o4U0R6S25uekR3aVFvQ2h4VElIcV9jcFpSOHJvdXBfYm1ZT3k0V1FFSl9JTXBJWGxMWGJnUjZoeU1ITThyQ0Fvb2ZVVDZuZFF0V3BPdzNxTE5oSVhZa0lRTzJXdE9qX3hpQ3hUUkRic3pHZUFWRFEyeEdlbFhvdzdnWHRmR2FuMmlzZ9IB1gFBVV95cUxQczFUN3liakxjQ09PRjVBaGdfTkZIcTAzb2U1QXB3UW5YSHZPT2RWbW9uNExsZEdRbjVVTkptUjM3NG14b2o5d3lrVGczcGZ1dnllTmZISkdaemwzWi1rVXoyOXRzZFNsbzRqbnNZbGJIZTRNRVItclVrWXY1d3NMdEQwbjRQYzRXX0hlUlF1VnJoajk0ZldIcGhGY2pja1AxTm5RVXF6UEpndU55QXNEY3U2T2hnTDZKT0owQ0hPRW9DOW44NTgxQzZ4TVFhU0pVU3VsWEpB?oc=5"
-  },
-  {
-   "titulo": "Barril criollo: así funcionó el instrumento que frenó a Vaca Muerta y cuya eliminación las petroleras comparan con el RIGI",
-   "fuente": "Infobae",
-   "fecha": "2026-12-06",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNNVBrcnZaSk9GNUlIYjMwOF9feWFsTU1nMkY2N0ozb3JwQm5iTHNxN3Y5Rml2SDhnRnAxeGh2aDVnZElrR0pzSnBQb1JHQzcybDFQZnhxaEoyRkVhclVOc2dZWTFmQVpxU0phSkRYaWxEcFFHYzF2Mm9KXy1ESWJWaUpOVWZ2Z1hIZkF6dEgzbDc4VXRjMHYyLWw5NWxjcnpLOG5NbzR4NjBNcnFFMmd1YjdFTFNGeF9IR3BFVUx5Z05NTlJ4YldrLUxidjdrclRCOWZEVk5kV1BUMUFkVUIyYXYwZnZmZjhxTTRmTUpadThldXIzZkwxTndn0gGUAkFVX3lxTE5Wd3JtZk5tN3p2YmRGVmtCTUtQbmJjNlFacmRQRTh2UHhLQkk3WkZ0bEVQWlZNbEtneDloQ212UUVtQzh5bzNGSVBzYVEyTXRKM2dVZkxnVUxHZlU1N0Exd1lVSVlPTU9QNFVUSXZiVXdTXzNEQ2E0MzY4OTZFeERjODJFMHNEVFNiVXRKdGVSVmVQVFlQV0VNS2owME9wdXN2cFZmTHR3NUFvRnZ6QXBtdnRWSklhNDc1Mzh5dldXalJYNHhTTTcxWWF3RWxUOUxVYVhVdEhfSW1qU0o3SHVCTVBiZ3RyVHR5REVYcnk0Nm1zTUh2TjJzZy05VmwzMUdPeE9KWldITjV6TUphN0NEMERPNw?oc=5"
-  },
-  {
-   "titulo": "Agenda de la semana: tasas en EE.UU., Brasil y Perú e inflación en cuatro economías de Latam",
-   "fuente": "Bloomberg Línea",
-   "fecha": "2026-12-06",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZXcxZWpwVFdlV0lVN01HX01fdXRuRm54aGdyWERPel9IbDc5YTdDZmhGYXpKUVU1Q2xzVUdvLU5idHZiMGdFdEZNMFVOa09ZTnZ1X04yUlUzaUQ3a1VaOG95ZGlfQTRsanczcjhaZnp6R0R0V05ZVExtd1dadGpoSWs0dm9LLWVLcmZLY3dWelZSTU9vSmtJTThaMGJBd1lPRjB6Mkpocnh1MDJQaFBYandGXzRlVmstS0d4OFRXRFNhdXktUzljQ1hUeHRINm9EYjhob2lNenFKSExZ0gHcAUFVX3lxTFBldzFlanBUV2VXSVU3TUdfTV91dG5GbnhoZ3JYRE96X0hsNzlhN0NmaEZhekpRVTVDbHNVR28tTmJ0dmIwZ0V0Rk0wVU5rT1lOdnVfTjJSVTNpRDdrVVo4b3lkaV9BNGxqdzNyOFpmenpHRHRXTllUTG13V1p0amhJazR2b0stZUtyZktjd1Z6VlJNT29Ka0lNOFowYkF3WU9GMHoySmhyeHUwMlBoUFhqd0ZfNGVWay1LR3g4VFdEU2F1eS1TOWNDWFR4dEg2b0RiOGhvaU16cUpITFk?oc=5"
-  },
-  {
-   "titulo": "Cinco fondos españoles de bolsa europea baten con claridad a Wall Street al ganar más de un 15%",
-   "fuente": "El Economista",
-   "fecha": "2026-12-05",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNWmYzdWNORkd4ZG5OM3VZbnNEeHp4dzJaWHluSlg1emZPWEh4Y2F2ZEd1Zkt5V3BWdkhoNWtIa2N1MUtDTGRseUJqbDNqWEdQNDN6ZmZBcVFQVVljU2JOdzRPM013UUg0WWtWWmM5MkJTcGRaY1BrWHl1X1FoX05rWTNVSThrQWV0SGdHSUhSOVV6RV9UUlNGNEE0VDQ0OGZNZDNKTWZMSkdDUEI2dzJhQmJ2cnk5bUhBdE5MZ1ktWGxnY3RBNkF4NVR5QTNUN3VVLTV5TUxrT0s0NEZjVzcwSlJPVEw2ZDNOc1NuZ0pUMHlzQ3FQOEtUYXJqTTd2ZGZPUlhv0gHuAUFVX3lxTE40bDNzT0phTVZnRndjdEZkbXphWXMwYTlfQmx5bmU3eGxNOFZFQjFmd3JkbGJ6UDNEdklUTlBmSnk0cmNrQjA3amNfZkFaZkNTNFZCU3NvUDVSSE5yV0pib1R1NkktSjllaWNXNklqWjAzNldvV21aNUszY0xlNzFIZmFINUtlR2xIN0E0WmpkMnFJbmI1SW9BR2g1WnBMVWJaZ1VucGtPNGxVVnF6cVNrNkxPcGZrQThPNWdyYWJWVHA2S2RvOFRVTGpQLUx5dDZzV29aZlVxOFExLVlMVVVMUWZUX3hBZ2UwbkEtQlE?oc=5"
   }
  ],
  "tes": {
