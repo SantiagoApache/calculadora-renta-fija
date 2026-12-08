@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07",
+ "actualizado": "2026-12-08",
  "indicadores": [
   {
    "id": "trm",
@@ -75,56 +75,77 @@
   {
    "id": "usdcop",
    "nombre": "USD/COP spot",
-   "valor": 3492.49,
+   "valor": 3498,
    "unidad": "cop",
-   "fecha": "2026-12-07",
-   "detalle": "Precio del dólar en el mercado (último dato); −138,40 frente a la TRM",
+   "fecha": "2026-12-08",
+   "detalle": "Precio del dólar en el mercado (último dato); −132,89 frente a la TRM",
    "fuente": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/COP=X/"
   }
  ],
  "noticias": [
   {
-   "titulo": "Salario mínimo de 2027: así sería el aumento del sueldo y del auxilio de transporte para los trabajadores con la inflación de noviembre de 2026",
-   "fuente": "Infobae",
+   "titulo": "Presidenta de la Andi se pronunció tras conocer la cifra de inflación y su efecto en concertación del salario mínimo: 'Exige especial responsabilidad'",
+   "fuente": "El Tiempo",
    "fecha": "2026-12-08",
    "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOX2x0RGVSX2xCOUE2TzNNMl9zalZzcGxxbDZfMElHeGFvZURNRWlKWnFUdnJsZlFMdGNTV2c5OTVscXB0ZXFJMENMT3AtRTl0MWRSNDhzRDgzaWkyZHNQZ2pBYW02TFpwTHRZTWdMMUFZNnBrSTZ3SkxkbDFZNUlvSDE2cElIY0FZNHFSQkx5ZTNHX2pfNnp2VUNGMk0wWi03ZlJodXc1d1RwUGlFZ0xRd0k0cXFMT09ZREZLcGNxaTJzUTU1Y3I5TWM1ZERDbHdlQzNyT2dEZEROUzZVN1FjLXhKY3B4T2pnemRULXlDSEZmTTFpbVozc0JuVDFjYUsxYXZOS25UVE5kbVlDTFlLWEZyWlNDZ9IBsAJBVV95cUxNbGl5Rldfd1cyalNQc3RHTW5NaDhnMnY1WEVaOVNiVlg3OUp4SmptU0tOZWpENTc4MmJjYnJrQ2psTUd4WTVIQUZGUWtSaW05WmxvWmgwRXBuN2trSU5mTDhtRW40YUp2Ul92UmFnb3g1ekxlN0tlenVJTm5zQUJHcE50VWszNEhrSTdmeTNZRm1va3ZjUWxIWEdFUjFUZUs1ZFJMM0NuT25mSmtSYWtsZDJtUlZjbzhxU1JXTDRBZXBrOGc0aEZaRWJvUHc4bU5FRkUxMGFuM2ZtTTE0X0FvX3RNS2IxdU5taUdBN2xIYW5vLVdCVWVpRTljc05HYWJnOTRxNThRTXJVLVgwb1RPek05eXVPeHdyWnk1dDNlLUVMQi04eHUzc0l1NnBEeDJC?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNVmZIRjBDclZNZWh6LWItVC1Lbl95N0NtY0Uxd25LR2lBRzhXaFBjaTZLSUN3N0p1Z21VM0g2T1BDcXppTTNhQTk5T19lV2ROYWpwRFdGR3RuVkU1SGV3Q3RXOExaYk0zZWJldDlDUVl6bEFFTTJzcXpmbVBfbEhqaHRnNnNycERpb1ZFNXpUWWRBMEVwYUxKMHU3NHZBMFdVRHZZMWlTLW0xa0Vua3VDblJTOHFkNTZscG93bkd0eC1mQjkxWGlVUTdQM1VSc21QeTRqUGdTem5wMmF5d2xYQ1h2Z2NQS0M2SUxud1JBalhkaFU2d0RYbEUwVkVzbUtyWFBHMjJhOFRsZ1libXRVZHpoLWlucjNaNlJ5SGdmcW04aFN20gGqAkFVX3lxTE1WdGZNVHdnMmppc0RkamRzNl9aRE9NMXhhck9BSjQ5QjdWb3lOU2RLcXpBNnVBVlFRNTRqTk9HdUdUQm9tWWg0QU5QVkhlTTJYcTFUOU9QcEhRSXA0SEpfdldTQlc0MXJ6RDRDZFpJTTBFa3hvdXlrM1E2UkdKOUZhRnRsQmdaMXFsX0g1YWdqeFh4bk43b1JlU2gtY1FEczBYSm44UEdsQW5Cc3o1UlJpekZsUndLM3pfd2dkQktUT1RMS2prZmc0dG84QXVuSk5jRnRnQmFRbkp0NlY3QWQwMzB2OTgwb2R0alJjM0FVdHQyMWlGV2xpWGREUWhTWXMzY0U4ZDE2MHlJcER5Q1RKNHRhYWs0Z2gxNXNhVjBwbE5RNWR1VE5Bd0E?oc=5"
   },
   {
-   "titulo": "La inflación acelera hasta el 6,6% anual y marca el piso del alza del salario mínimo en Colombia",
-   "fuente": "EL PAÍS",
-   "fecha": "2026-12-07",
+   "titulo": "Colombia: Moody’s “no ve espacio” para subir calificación soberana",
+   "fuente": "El Economista",
+   "fecha": "2026-12-08",
    "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOcHc5cnlBQ2lRM2ZHREswQmdCdzNCcXFwM1F1eTZfa3hlUmNqejVTU29lYnpUNEE2Q0h0UWhiNGdxVUhVTUZSSjhvOHBldWdncDFZZi1IeUg0VE9PREFDaUNiem5MeTVreDlQcHFoSDZqUVdOVUh0dUxPd1RHZGtMUUszZW8wX2dfYzlYMVJMVG5YVXdBS2JFdHJmNENwS2ZydGdlQnEzZ29lQ1V3QTBaajVQWUswNGROMnVIS2ptOGoxQzZxaXRQNzhGcURZa1JpQzdPR2xLdElWRU1NRFQxZzBxUThDeVVNYzh5VUgwV05ScUnSAfMBQVVfeXFMTnB3OXJ5QUNpUTNmR0RLMEJnQnczQnFxcDNRdXk2X2t4ZVJjano1U1NvZWJ6VDRBNkNIdFFoYjRncVVIVU1GUko4bzhwZXVnZ3AxWWYtSHlINFRPT0RBQ2lDYnpuTHk1a3g5UHBxaEg2alFXTlVIdHVMT3dUR2RrTFFLM2VvMF9nX2M5WDFSTFRuWFV3QUtiRXRyZjRDcEtmcnRnZUJxM2dvZUNVd0EwWmo1UFlLMDRkTjJ1SEtqbThqMUM2cWl0UDc4RnFEWWtSaUM3T0dsS3RJVkVNTURUMWcwcVE4Q3lVTWM4eVVIMFdOUnFJ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPd3AxeGVXeVAyU2lvNlBWQnlEUWljd2xtS0FSNHlzcjZOSWRDZjQ5XzBLdXowZm1vNWY4OVZCYVBnOVFyUEZUcHVpNnVEZ0R6MEF0NGpXaktadEdzbDQxMWdqdmlteUcwUWM3Mm85MlRMTWl1X2NXMlFqa0ZnTHBkWWUxWnBDYWd0MzExV3p5THE4aVNmdWE4N2ZHeTZjcDJ6Q0piMG1CWEpRd3dmSS05OWZuY0o3Ukt3VlI2bGdR0gG-AUFVX3lxTE93cDF4ZVd5UDJTaW82UFZCeURRaWN3bG1LQVI0eXNyNk5JZENmNDlfMEt1ejBmbW81Zjg5VkJhUGc5UXJQRlRwdWk2dURnRHowQXQ0aldqS1p0R3NsNDExZ2p2aW15RzBRYzcybzkyVExNaXVfY1cyUWprRmdMcGRZZTFacENhZ3QzMTFXenlMcThpU2Z1YTg3Zkd5NmNwMnpDSmIwbUJYSlF3d2ZJLTk5Zm5jSjdSS3dWUjZsZ1E?oc=5"
   },
   {
-   "titulo": "Inflación en Colombia llegó al 6,62 % anual en noviembre y superó la proyección del mercado",
+   "titulo": "Colombia registra inflación de 0.37% en noviembre",
+   "fuente": "El Economista",
+   "fecha": "2026-12-08",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWklzT1RZeEwzbXhkUTdhNC1QTTRmMkxQbk9Tc190eGduTTJCYmhuUTJEOGhmZXRrVUxzcDFNbmhPM1psMTlLVkdKcmtvNkZDNzRDYjQ4WTNERTFqd1dLSldSdUh3eUZWc0V6UFhhNjJBd1NsQWxCcFI1aUJaTzY3eUdJbE1WUnNUOVBkZ1dSN2xteTdsbHpscG9QTWh1NWs1VDhkelhFNNIBrAFBVV95cUxNa2tRVzBla21MeTBPeDl3Z2J4UGZCWFUtaHlUOU9ZRjFUOGJINVpzYU5GNFZUZnpXR3Z6TUlfMEhXRHRsNjk3LUJReWRrNjFGY3ZaelNFSjFDdVQ4SFo0bWl2VmlNV3EwLWtrZWNQZklPMW5Jd05FT2NscGJfdmZwRE1LYTR0aFFxS2JUbUNFUURaWmZwVHZZbm8xYm80TEVWSGlOTEprWXhtU3Fu?oc=5"
+  },
+  {
+   "titulo": "¿Cuánto subirían los arriendos en 2027? Esto podría aumentar con la inflación del 6,6%",
+   "fuente": "Caracol Radio",
+   "fecha": "2026-12-08",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWXhUWVZDWUpELTdfTXBDNC1mWGpZWEtEa0w5VG1qSnlnVVFyYjhPWjVBb0xGRnVBZ21UTUJ1ZVgtV0tSSVZvWTFqNHlSTmo3czZGVWs2WFJaV0FObklXNEdCeTcwbVVtcmFhZkdZSDBGQkFFMW1pRm0xaUpNSGNuRHpuT18xTVNrZy1FZFk5WnFoS1d3cWNEUEhzN3VZemtxUHl1S3ZWVVFDLTVEN1p6dnR0bHFMNGVM0gHMAUFVX3lxTFBmUndDR0J2SnVtN0J3eHBuRE9aRXMtbm02NWhEcGVlbFk5WHpBVkxZMFZXaE9tM0tfSFNvNHpxSGttNmlQR0JRQUpfQXpNY0VScVE2eVhOVURzYm5sal80OTFpSDhBaS1INW9oYWxlSmpGTFI1VmRKOFBBN3BoM196RU9WemlaVDBKeExPcEQwX3NPUlhyRXRrX0xzZ2RQZzc5VzRQSndDUURlMEtTWUlhY2NKOWhIR2RpbGFIbm1QYUpqaGhhQkw5bEJ3eA?oc=5"
+  },
+  {
+   "titulo": "Salario mínimo de 2027: presidenta de la ANDI advierte sobre nuevas presiones inflacionarias",
+   "fuente": "Caracol Radio",
+   "fecha": "2026-12-08",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSE4xN1dCaU4zVjUxOHkzUFo4aGRGRWVCV2F5MURfejU4VnQ0WnFiMWE4cld3N3RGSFN5bTFHbUQzNTNDZWYybzF3b3hUWjJIZkgtNVlxb0R6c1RBWXBBYlRpUGtkbl9VaGJxZllnTlFFTW1CMUtEcU9vZ1dUVERlZUVHV05pbU9CNGk3d2N2bGI1ZWtXT0JYa1o3R2lJWjltT3NwMlFCV0MtVkNHd2hMZXBEZ1c5UklabnlMbWlLN2UzcXZu0gHYAUFVX3lxTE1fdkV3TUIzQUk3Y1FsMFJCU2Y3alV5a1FUbGRabXk1a0RSSnJqNTNBUmJCWm1MTHVmS3hhM3BCUS1wYnRWQ0RyRXdELXUyaGR4UGg5cUhHcE9xbVJ1eFctck5MckplM09wX0dTU1puMndKZ2ZpQjdEMkhPdkM3ODVvcVVYX3ZHQ24xZVc4Uk55M3ZLbm92R3oyWWpGOW9kLXN1M1JwTjNpUHhJMFQ3S3hCRjF2LUpUYzZvaXBiV0FaOURiVnVZcTk4M18wbFd5Nk5udVBuSEVKQw?oc=5"
+  },
+  {
+   "titulo": "Confirmado: Salario mínimo en Colombia debe aumentar al menos este monto para 2027",
    "fuente": "Valora Analitik",
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-08",
    "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTlAyRW5wMEZqSndnX1ZIYW1GTzlQSVpqZmZOTGxGdW9ZUXVzZndIUGRaWmNOSUJpVndYR1hxTmx2R25ucER5aU1OTXlCWGJzSDN2RklVMFJ2bHlUdGlpUUphcHJfTFRVLXdtVlRfQ2hOazBPVEM4T1BtSFlLSTdUeUw4Y1BNRm1YUUpVaDVqU1VKYUExZVlyT2JGZTF5RVp3dEk4RzZUTDRPeTZaY3p4YTBtSl8wQnJTOFRheNIBwgFBVV95cUxNaW9hRWdrVzNTQTIyMmM5RnRMbkw4bXlHS0FMcEFBbllkU3NWTjRVelBYZWNFOU9ubTRUNTF3VGlaajlValpDcm5oT3FYMkxUdFpsRUNmbzF6X1ZXR3hQMkNYd2xiWWhFTV9sN0hyZlJIOFZGYlpFZF9yUFp1ZGxpOS1YUDJ4MThzcmJNbi1xQWp5bVI2QndiTC1tX1RxelltYXhFc0xFcy1pZVQ5NEQyY1dSa0dkNFVCcXJXNXRLa0JQZw?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSkxMNVpkT053aFB1aDBidG9KMlpOclh0OFVqSy15dUJOb0FIbllDcV9sM1VDRmx1ZFcxNTJOZS1qZXlxb0VPNVlSWXdBTVdMRWNvckR0cWRvRXJGSlQtRExNWE15MXFJaS1vbG9aMWhLTnpVcTJMclU3cy1Ra1VWVUs3THdINDFrVnRUVFJwSDRQWEUxM1ZUWlZ4bVVPRENMLWFUYmdaRHJaV3J5U2dOSjQ3RdIBuAFBVV95cUxOY3Jxd2lpc3NnVF92RWtBOW9NUDdvNmFHMkVqTE1rVnEtNkc4UmxHZldmRlBsaGx1cVppSllmcUxqYzIwcmg5RHljS293UEFadi1fdkdqckJ6YW92aEdKX05Wc1Q1eWZVNXFhdXQ5Zk95ejRrSTBuNE8wSjktOW51c0Y5TDhuOGJUZTRUMVk0T2RsOXBRMzNCMXVsVUNDNF9NLU80MURlY0RhRm5hV1hvRTZIeV83aHhO?oc=5"
   },
   {
-   "titulo": "Inflación en Colombia volvió a subir: DANE reportó una tasa anual de 6,62 %",
-   "fuente": "La FM",
-   "fecha": "2026-12-07",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA0bW1KMi1uOFpob3V0cFNTZWF5bERoRUVqQVkwSENGX05lUWhuU1daSk9CSDVYZkY1Qnp5c1JFS2Jtbm9zY2pmQXVJRERvekRkWkVyeEJHVXNwMGFXTnNvamk3VWtFanhYVXYtT0dpRVE4a2NrWk9HYkRZUUM1d9IBfkFVX3lxTE9CN0Y4YThfWS1GWmhGQ1FnMUFTbXdUM1RTbjJad3ZyVHhSbnpxNk8wcTFreXZqZ194aWRWTXROeG84cjhSOGNDXzhvSFdrT1paVDAtZXRWZUhWZXNvdDBWc3M3ZGhUMGNVWDFGcm5UaW1wYl9oM3NNa1dVaHhtdw?oc=5"
+   "titulo": "Datos de empleo de noviembre no impedirán que la Fed suba las tasas",
+   "fuente": "El Economista",
+   "fecha": "2026-12-08",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX3hXTkRPOC0zOHFKQXVCMVNBRWtHTDN2V2lLT3BETklaOWsyY2ZIdnJfOEk4WHFPVEdIU3ZfOG9IM2xnR09KV3FMSjlQTVBhcmkwOGhkR3VnMUF0WkgtQWtualNYQUN0bWR6WVViSzIwWm1lczU0d3VaY2NFOWpMMTZuSEtMOEFTdWtLelRGMmJjT2l5UU1wY2JmN3ZwNl9lem5ma1pZVVJRdnhFWTlLN256MNIBswFBVV95cUxNX3hXTkRPOC0zOHFKQXVCMVNBRWtHTDN2V2lLT3BETklaOWsyY2ZIdnJfOEk4WHFPVEdIU3ZfOG9IM2xnR09KV3FMSjlQTVBhcmkwOGhkR3VnMUF0WkgtQWtualNYQUN0bWR6WVViSzIwWm1lczU0d3VaY2NFOWpMMTZuSEtMOEFTdWtLelRGMmJjT2l5UU1wY2JmN3ZwNl9lem5ma1pZVVJRdnhFWTlLN256MA?oc=5"
   },
   {
-   "titulo": "La inflación en Colombia sigue su camino de subida: esto dicen los datos de noviembre",
-   "fuente": "El Espectador",
-   "fecha": "2026-12-07",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZzUySk1wanI5TUFSOHlYamxzakJQdE53ai1qN3MwM2p4THZGelBHS2ROTTAxY0pld3lWdDU1WEdoMFh6cmZEeFVnd1NxOFpqeURaNjRBcFN5bl9zNWNsYzdKUWRhV1ZrRmxUTEdHdHdpSDhYb1Vid0plRVBDaGExWnp0UDYzREhicnNONDVUTUJYaXJwbnBPaFJmbHA3bGYwRmhpcm9UR1ZzX0JBOXEtMkxmaUFsQTFyZVpjSVZtclFsLVU5M090S1cxVEc1dEZQYU9F0gHnAUFVX3lxTE9VV3RaWW9pd2RjT194X2hOd2R0N3RlaGU1UXhPRnd5NWhzV1hybEExMUZrZHZUcVhabm9OY3Exa0VGSGN1NTJxT0NFOTJmVEd1Zkw0WFk4TVNLR0syQUFORzdhel80OGtIdjE3ZmZYb1VMYlExMEk1X0VTZU1NMlk1WmdRcGUtYndyV3pkaURodjIta2hnU1RMalpkeU5mX25PWjhRT1VxbzhGN3lBM2NvRHpVTlpzdWJneVgwR1VybExPRUg4MTlmWXo4aEdUMkQtMEIweUk3Q1l1WVN4Q1JsblVXR0dQOA?oc=5"
+   "titulo": "La Reserva Federal se dispone a subir los tipos mientras Trump vuelve a la carga para que los baje",
+   "fuente": "EL PAÍS",
+   "fecha": "2026-12-08",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQNTFZc0RZY1dLUU1renVmZkwxN1RIQUlpV1RvMGdtTTN1QnViZXZsTl90WE5fdVlDMlZCVV9qYlU3UF96UC1jcE43bjVqY0c3SGFoTkhQWW9UU1FaV2FQUnhURUpnWWdqSEl6LWl4bzQwVlUtbTA4alRqeUVNSFVEbU9ubG5iM0tnM3VWdTRnaVFuZ0JkMjhtRUI2eVozckpBcnU2Q2VwOE9hTk5ybU1xdmxLMG9UZU1Ka0M3RjRzcnhyemkzejBvMUUxT2xTUWRxQzBEWUFpUFFuUdIB7gFBVV95cUxQM1pENzZBYkkyN252Nnp4Z2pCdl9qci1CRnNGZldGTjRDblB5MURPQ296aS1VSU15MFhQNWpMOWpiN1lIWUpfYk1TdmpzanBoZ25qYk0xdFR2OTJFcjkwV0R5d2lHbnNlR0pFNDk3aF93SVZ3U2F3eGVyRHlWbVZLWlZsSkdUaXd4bW5UZU5NSTduZEF2bmR5QUpYdGlpUmwxSk5xMnBCcVRjWUdsUVhvdm5WQnM4RFExSkc5VktzQ2hBR05ORUx5dTc1YmNwVUxfRFJsb01IZjFYejl0eGc1YTFma2NWWFp0c0hBZkFn?oc=5"
   },
   {
-   "titulo": "Precio del dólar en Colombia: perdió fuerza y así cerró el 7 de diciembre de 2026, Día de las Velitas, ante las expectativas por la inflación",
-   "fuente": "Infobae",
-   "fecha": "2026-12-07",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaldIaFdrSTIzQ19QcW5DQ0hHQ21ZdUtmVGZjdmF0bHFLcW1aS1hnbEVhTEFzVnFqbURVaVZ0MjlrY2szNU5qQkViR1lDTDFwM1VYSFRZR2pWY1JQOF9MdDFwX0VzZEFHeU9pZG5BdVd5SVNEcE8tNVl5YlA1T3N1bmN1dXJEb1FiSkxSc1NQdDJOaE1mckhjYXQ2TE02T2J5NVpTQXE2RGNtazI4SjJQU0VVbGxNbF9h0gHTAUFVX3lxTE9jSWJPZk5mSXhqeG1EUWlrQkFOSng3U0FuVU1oQ3RwMmZvRjJseFZRZkZqNlU1eXc0Ulp1RkhCejNkN25sLXJsb1pfSlJ5Y2pkOHpJR1AzaDlNZ1l1U0pNOFdKZkdLRUtGdGpaX0gxcHlsMWJzUWRmVkowU0N2X2F4Y3hMVGRZWlBVUWZSRmdXYXF4d1pURFpES1o1RnE2bEZwbmlYYzFPc3ZPT28yN0R3dDQ4RUF0NXQ4U3V0SkhkdndOYTdMUFdiMnhYSlVJR003VjA?oc=5"
+   "titulo": "Petróleo bajó ante perspectivas mixtas de la oferta",
+   "fuente": "El Economista",
+   "fecha": "2026-12-08",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSGViaXJHUl9vWWp3Yzh6X1Y3ZHZOeS12cjlsZ3JSZ3lwcGpKUEU1M1hwSDBQdExmSmVxYWpkZ3h3TVJJNWw4ZXVEVjd1ZTdmRjhhS00zZTZDbEplbElCemRPSEgtMEtxVlFGX0QwT1B0OWxaSkdabzY4M1BETEFaZGZadUdwaDRLZzRVcWhTSmpvV011bF9ybmZVUXFjUdIBowFBVV95cUxOSko4SmM5QmVfODRDeDc5N2s4MW5CY2FKbUhvUlRLa1BjQXVBaDdjRXlid0gxZnh6b0FORXNfb3VkZi01RlFJdEg3UTEwazJqQmRVcEVoTkcybDB4NjBzdU9SNFZhY3B3eDVqbTI0Zm5BWHNVSWZmZndWYVUzN2VCaFlpX2JsYWR1NTJ1RmM3YkJncUxpOFQ3QWM5TTl5YzlSRC1v?oc=5"
   },
   {
    "titulo": "Precios del petróleo bajan levemente pese a los ataques en Oriente Medio",
@@ -146,27 +167,6 @@
    "fecha": "2026-12-07",
    "ambito": "Mundo",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbTBnOWttZU42SFQtSzNsRnkyUFo1aWp1UUhRdnZYWTRENlBhMHlsaE9rRlhtVWt6dXJaZXkzRzFKNkxLeVNsdmdodnVNSnU3eXdMdkNEU2pRVDcyUDFNZTFmMXpNWUI4TEZWMkJsSU5IaXBSR1hFWEZYelpuZzZVMl9iVG9kSlhxclIxS19hbkUtaUdReGYtUGxZb0prRzZsVlRSZGdmMlVjR3c3TXhjcWhOdDB2RFZiNkUzU2lvajFBSVpzY3fSAdMBQVVfeXFMTS1mcHdERmQyU1pPc2lEdlJyWVZyYXZoQWRKalNSRFZsWmdLaW4tcWFONjhxNGRTUzg0UmloWkFjb3ZEaDdLalNjOGVJTDRFOFgxVHlmeXpLajZVNExDaEJLb2hIZ2JxRl9yVF8telJDR3NsMmNQRVBlVEg2R3lsMFp1VHBRanF6R1dGQnlsVjU0b1JYNEtldWVDUW11bTJTVklIRFE2UVNMMEExa0NvY3k1Zkt1NFRneGR6ZU5OMjJyakVJdm9Obkg1TWhJYm5tYWRiWQ?oc=5"
-  },
-  {
-   "titulo": "Tesla cae cerca de 12% en Wall Street tras el fracaso de las negociaciones para fusionarse con SpaceX",
-   "fuente": "Infobae",
-   "fecha": "2026-12-07",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQ1pMRzVEbTFVQUZ3Y3p1eUo1WDJMZUx6VVlCTGYtakNqT2RMbUU0WGJra0htNERITWRuRDR3N1lJa1YwUmZ0cWRITTF2S2t3bE5uWWFiTk9uRGltcF9lWndobDZFN25MNlU1WW1RMlNMYTdDRUpQQWpMdkVZalJCeFJNcDg4N0lWQ1NlN3AwM3YzRDJDWlpfb0hhdVlhTzhZQXBpMzRNa3lLdHlRQXUxX0VEUTFHWVVpNW9iN01WZVQyRTY2S3dieGhJSjFfUXBXZjlJZ3JVSHpuX3ZDUjVuQ3A2QnDSAf8BQVVfeXFMTzZ5TTlWaTdxNTBIMEpGSHpPYmpSYUNYVTJUUjZjd3l4c3g3S2RNbWtNeGthdnFIY2Vudm5Qb0pvcWdlOEpoWXhIZmhGdk9XdmJ0THNISVlUaHJpQ285eGVZeER6NFJpbEJ5eV96ak9ydXF3azRwQXlfdzJycHZEWnlNNDl5SzNZZ1JJRHptZjhGVzI5cEIxdnEySERmXzV4SU9WMW1kSjhZSDdIRk43WUp6UFpKQWRSM3J2clI5VzM0SUZCUFM5RkxKazBCWl9MQTN0a2JLZlcyanVHYkQ0UDQwNXpVanJ1WC13Nk1pQjBfbEt1Q0QzTWpMeXdGa1JJ?oc=5"
-  },
-  {
-   "titulo": "Peso cae pese a descenso del dólar; mercados aguardan decisión de tasas de la Fed",
-   "fuente": "Forbes México",
-   "fecha": "2026-12-07",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNY2xGSGRQVUFrTzNKSlhFUkkzdlJLNjd6VnBRUzVlaFV5dUJ6cXF5NG95SWhGb3pMSDJwSlo3MlZ0a1lEM3JuLVZxRGNYeElXdkxBRGdKd0FaNGJiWVVRRWRUSWxuYnFjLWR4UHRpMU0xZkh0TmFoUDdmalFjbVM2SmtxMkRmM2treUwyTnJ0RHF6em5iYTZMWnFUakFzbkV1dmhDc1VR?oc=5"
-  },
-  {
-   "titulo": "Trump arremete contra la Fed a días del anunció de los tipos de tasas de interés",
-   "fuente": "Forbes Centroamérica",
-   "fecha": "2026-12-07",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVUhXaFNQX1R0U1FEajdrNnFnaDkwTUpFVG9rM1pqdUgxRXN0T1NwcERqY2ZkOURlcl84VXVTZ0FFSmxfQVU4b3YweWZCc1IxWHpIS0VFMTB3MlVPUEZGM05mQWNxSHFGb1BRcFlsTTdHNGV1S25NZ0trWWh2ek5CUFBBRUJhS005c0c2ZzU2dFpQSEltbVNCWndFMUtjcEFNai0ydnRsZENPT1RvaEFmU3E4VmZZUU9qOHlwc0JtaGZFQQ?oc=5"
   }
  ],
  "tes": {
