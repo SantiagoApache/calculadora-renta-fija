@@ -26,7 +26,7 @@
    "nombre": "Tasa Fed",
    "valor": 3.875,
    "unidad": "rango",
-   "fecha": "2026-12-08",
+   "fecha": "2026-12-09",
    "detalle": "Rango objetivo de fondos federales",
    "fuente": "FRED (Fed de San Luis)",
    "url": "https://fred.stlouisfed.org/series/DFEDTARU",
@@ -75,98 +75,98 @@
   {
    "id": "usdcop",
    "nombre": "USD/COP spot",
-   "valor": 3504.11,
+   "valor": 3487.88,
    "unidad": "cop",
    "fecha": "2026-12-09",
-   "detalle": "Precio del dólar en el mercado (último dato); −126,78 frente a la TRM",
+   "detalle": "Precio del dólar en el mercado (último dato); −143,01 frente a la TRM",
    "fuente": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/COP=X/"
   }
  ],
  "noticias": [
   {
-   "titulo": "¿En cuánto cerrará el dólar en 2026? La Ley de Rescate Fiscal y la Fed definen la recta final | El Colombiano",
-   "fuente": "El Colombiano",
-   "fecha": "2026-12-09",
+   "titulo": "¿Quién va a pagar el convenio de pasaportes con Portugal firmado en el gobierno Petro?",
+   "fuente": "CAMBIO Colombia",
+   "fecha": "2026-12-10",
    "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdmdnNkt4NjRjeVhmSGVyT0JIeUI2VEpOdWl4OUJQZ2tjNjlOdW9Ec2FGQ0FMamZZRkpWdW1qVW5YUzZpbkdLblZWdEdERHg0R1NWbm8xb0UydjZ5QTlmaFEyWENhNzFqak5Yc21xR24yWF9Jc2hMc0piRVlPSU1lWDk5UFBieWVsM0VFNkpsaVJtY2xCcEkyVUZ2WHRCd9IBowFBVV95cUxPWEJGQ2dsRDJrWHpOQ1otRHBaLTJoXzkwSldfWGJmczJzaXdSeWQ1a3hZTnFVN081MVNISzlkSVRIUEM1WE55TElGQjJYMHBqNjBmZkljYTFUb3JabFdHY3hYbFZ6aHBqRzVVNVBxdHFGWUpONmR3Ukd2UHBtY3o5SkVtMFNnWXVqQWFsUjlMUnU4YkRNRFZwRXlHbUdidUtqVjBv?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQMnNSQlQ0aEZDSS1PNEZqaUF4S2N6QVM0VWxKa29sNnU1cE56VEVucFl4M0ZBZ1BBQ3Z6MEdOTUtDWnR6bVFnQ2RzN2ljUmxyMEsweXFQNDRFdnBNeU03cWNwRTBReGRZb25ZNGFZUmVLWkZuVEhOQUNKMUpEa2Z0SE5vZVdYR3FuU09hbFZRdnZhWWI1OXRJU2tkQmYtNy0xaVNuR2FJUnRkT1hWZVZOQWVaZ2V1SkN3bGV4OGtYQWh5ZWdncjlZTlQyQjlLR0t0VzNnNlR2MlBhV0tiU2ZlODZhX3lNWkNGbnZGZDVfQ0hQemo4emlfZDVVa094dk0?oc=5"
   },
   {
-   "titulo": "Inflación en Colombia: estos son los alimentos que más subieron y bajaron de precio en 2026",
+   "titulo": "BanRep advierte que deudas de colombianos con fintechs y comercios van en aumento",
    "fuente": "Valora Analitik",
-   "fecha": "2026-12-08",
+   "fecha": "2026-12-10",
    "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVEMzTzd5UVgtQmw5SFNTM19JX0ZJc2pMWThoWkF1clZ5YjdsQW1zN1NjY0lsaThyRml2SEtPeVR3ZnFlOVJ0dlc0cE5UY1pOMS02aEpYamxZTzdmT1NfQ0FJdHhqckhraVI1ZXRGdU1hZm15TW9iNmZaUGZRczN1V0x4ZXJuTlFuVU5SaXUydFpJeElnSkZFVzNCWFZSMHFZWlZXdXBITTVib1FvYUlSMDY2d3JMMmRJTVZfXzhWY9IBxAFBVV95cUxPdG1JTkhfTGJDM3ozS0M5Zmd5N0pBN0FqblpPaDBPZkNjenBBcEVLQlpCa2QxRHVTdkpnYmYwSHhYYVI5eXN6ZE00RTVtR0ZEdDdXajlHS0tfMjBuMmFVREh4cHliWXlNTkl1VGlxNzllU0lTMEZVd1pzRlkwaTJ1TkxxZVBYWDRSSENfTjNlZk9HTi1oUDkycklUajZkQm5VN191QlRCdXp0dVdqZ3QydnZLbVhjVTJoNzRIMjFxd0RLS05l?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc21IUjgxazY2c3NPR3ZpTzJhS0ZaTFJUWUhjUjk3d1BXMmFCSnZMcUlKQXlNV0lxNDBmbEpaZ25vV3hIVXdpZjJ5ZVQ4d3JlSzFyaTc2QlozMk1TdHE3YTg4emUySU9QM2VmeFpxUU5hNUhaU0FJdTc3eF96ck9FNFlJTUV6aUt5SjcwSTEwZ3RBcTJHX3FDdGRLX3BENDRJMXdoNXlRQ2I2YTRldkNjaDdEMNIBuAFBVV95cUxONHh3SmVsT0FtaDVNdy01SXpSWlhvRXY2NlNqbVlocjJsQzE4dHJvUjlBQ0pPaUdQbkE2NDZkbEJlMWpIWVFNSUtuSHFNeFJDa01JUGtnQXd4TFV3MlhIdVQyNVZpZVJCWi1wTS1UY1lGSjhzdk0tbklGNnNTR3F3bHBRYnlCbHNPOTVOVXhBczh2bjV5bFVYNExYcGxYck1BNDFtMDhLQ3Z1QnR0d3ZYLVdRQmNEV1g2?oc=5"
   },
   {
-   "titulo": "La inflación vuelve a apretar el bolsillo de los colombianos en la recta final del año",
-   "fuente": "Forbes Colombia",
-   "fecha": "2026-12-08",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNa0NsOGp6bnhzTTd2TzE1a3Y3bmtVSFVWR0JMbXRvR0wxY2plZVhpMmRRUTBOYk9DQ2t5eWNoUHgwbGRnb0d3QmNuUlhRaTNQdFlhbW8yZXEzSFFUZGV6UHYzT01leFBHTUxDenFTZmo5ZWVxX0RBY0pLV0VObC04TXdEYWo2WUF6QnRaeVByWXpRVzgzdmRtSkQwS2VWOWUzVVl5LWpQVnFmYnh4Z1lnaFJIbjF4NDJVQlhhYk5jSXU2bTlCYmdNYy1QQXNuN21wRkE?oc=5"
-  },
-  {
-   "titulo": "Dólar hoy en Colombia: cotización de cierre del 8 de diciembre",
-   "fuente": "Infobae",
-   "fecha": "2026-12-08",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQM0ZpSUthb1VNSTJLcUhBc0N4eGdvMGVfV04zZ0VfN0lEUUJtTGRmNXN0WVVNaklXOUZDTlhDeG5CckpDeWpHdi02dDU4Y3VZZ1QxalRCaGhYWUtaSzFNR0dWVXZ5aGlWb0o3bWN2SDBZR3pUZzN0ZnFxSUxiOTU2WlY2MEhFTnRoQkN1Q252aUprOTN3elkwbHpqZm4wdi10NVBCVEhySWhUQdIBxAFBVV95cUxQTUdkTmRIWU5sLWJqWjhERlNwUGxWN3FsNWNKUFVhSnpzZmVPREliWDdsNVBuZ3NCT2c0anBOTVM0eko2aGlSc0Q2dTlmN2drTi1qZVdaXzVXaldnNUJNWklDckJ6ZzY1XzRxLVhxTFhOVXZoOGtWek1KOTh3MXQ0VjdzOHFCTXU1eGgtWUx3bTdja1l5cnB6QTJnRko0MTdMVjRsYUxITVhsc0dDYlRIWmJ0ejQteEFSMl9PNmx3X1ptMHlp?oc=5"
-  },
-  {
-   "titulo": "Hacer mercado, salir a comer y pagar arriendo: los gastos que están detrás del repunte de la inflación en Colombia",
-   "fuente": "Portafolio.co",
-   "fecha": "2026-12-08",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWF9FZ3hiUjlpa0lLVnFVdXpzWXZ2OWJ2VTlMUVhfTjFkVTMyMm9NQmprc2FhbkE2cV9rUzk5NkhtYVJWeVNwc0g2blZPMHJSTDN3dFRNVjllZmxPSzgxZnpSSVhTQk5ZSVB4TXkwZzVnUEw1b2JfaDZCVTd3dFYwV1BLbWhicXhGamRISS1SZGM4cjNpOE90ZHdfQjhJNF9fRnduWGh1Ny10VEJUemlYRUR1bmViM2ttLTEtMDdjMGNlb3dOdzNaQ0Z30gHPAUFVX3lxTE12eWo5cXRGaVFybksyQzctQXZwLTNzZm1PY0NHclppLW1lbExhX3JOMXJGazduVGxvejYxeGJHN1FBaUxDeldNdlhPemRodGN0S0VRMDBrdm0yYXF4UklEQUFZQ0NRREt4ek90NGNmakR1NmJvdUsyc1ZVbEtGR1h3Qmp2aUVDZFJyLVZNMF9tRVlqdkgxeWstUWlZdEpmaWtFd3R4ZXp1ZDJwZFd3VGxVdHhKa0VSVDdXZHd2d1B1ZUVTVXkteUUzNU9HdGhwRQ?oc=5"
-  },
-  {
-   "titulo": "Las lecciones que deja para Colombia la quiebra del banco Ueno en Paraguay",
-   "fuente": "Portafolio.co",
-   "fecha": "2026-12-08",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORlgyWEN1ZnJoSi1sbWlzRENBMXdtbW8zaG1nUG9wTnJ4UjhOanNieV9sRXNkdzE3RjcycUpWRjZvOEdKVnRrODJLUDY1UEppUVlUTFpVT2lmczcxLU8yUUo2VG1pYTBEZEZmbTYzeGVIaXNyWmFNczRSdDVGMGR5UFhnWGZxdkhwSElBOEJMWDZ1UXBLMmZLTHRnX3ZlY2NPS1ZmVF9ydVFiVGt6aHVKWGRMVmVyRkZOYnNjS3lfcUFHTVnSAcgBQVVfeXFMTmxGM3NyVTdMUEFOSWRrMzJWZHMyUHlZY3d0VEVlYlZhUU9RM0JvSUQ4UkcybUlMa3k3ZVZHWEdYMjZQLXFmTjY4ZkhnbW9sam43Rk1Ya1VtMWFnOUhKbno0bDg5cmdjZWNIS0Z4N01TT1ctbUZqZFRqNG9XejByTmh2Q1BfcnhYWDZ1V3AtUl9vbEgwUWFZOEd6V1Bxb0YtaDB6NzI5QnJ4Y3BCSVNuRU9YUl95c3A0RHB1NEoyb0FVb2ZUc2V1SnA?oc=5"
-  },
-  {
-   "titulo": "La bolsa aguarda la decisión de la Reserva Federal sin perder de vista el temor al sector tecnológico de Wall Street",
-   "fuente": "El Economista",
+   "titulo": "La Fed volvió a subir tasas: ¿qué significa para el dólar en Colombia?",
+   "fuente": "El Espectador",
    "fecha": "2026-12-09",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQZURRRjJ6SU5qcW1hbDJYamtiSUtiaFk4QjR2emxJSEpxa2I3N2l4UEdpSzRMTllMdUw2Q3pseERZSkN1dHhQUk9jVzI1OWFNSjRfYkFlSHo3Q2FlWHZkWW9TWWgxSnQ4QlJydHJ0S1h1SHFjYWUzR25TOWlncm14N0dSSkdNYmNKc0tDUHZKd3hUSEY4OUVPUVlQbWNBN216dElpVWlJQnhhZkFjQkJqc3dmNGgwZkl6ckhOaWNHWXpmWGJxV2U0ejhaMXd0VnJFNW04VkhmNmlTemx0LVdqX3R6cnpUT2R6LXdLM1pPRXJTdGx1NEVqOHhRbGc4MVR2b01OcWNVdG1rMTkwYlBuNkI1MjRMY2s5WUxmd0VkU0vSAYsCQVVfeXFMTS1idE1mWFhfWXJ5dlAwM2ExYmJIN1JfSktZMUpScndHR1U5R05DU1lXS0Vpdzc3anhxamdkdUE5N3dYeWRWUHdHeTRkV3FUcWVKYk1yVGJ5bnFYWTcwS2RfanBMdnc3dU1ybDFkZS1xLXo3N3FWUmxKR0tWaFpFTUdVZUlXak9WN09DY0g5eXRiSDVTWFpab2tBR2twbFhROTh5dmwzdG1WY29PMC11NXBIc1FCdTRhbElsN091Ynh2ZEFKQnFYVVE1ZGhSdVJhejB2MDl5azVnLVhnaHlpZFN5blo3cVNNTnU2WEI5d2JzV2NCZXFFNmZ5bUhSWkZUcEpRcllGRjhrXzJB?oc=5"
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSlBLNmxPbi1uNzZ1QmpDWHRpQWtXcDdVRXp5eHpSU01JMl9hbTBvOThVcVBtVlZKNVpmVEdER2NCRXZPTkt2NTZLR1BXZlRUUGxaM0ZWWWllbDVaLW53TXdfM0E4WngzcnpmMWh6Vjc1dlNvdjRoN3dnaVRqNGMtdThoa0x3bjdhS09hMnJlXzdrdDNxdXJFcExEbk9UdUZQdm5PMlZIem8xaHF1Y3JSbEZpYk9ZT2U2ZjBzc9IB0AFBVV95cUxORDdXRy1ZazZQbTBrc09RWms5ZEhRWFpQMlF2MUxwSGVtQ3ZsSkppcDZZWFpnM0RFMHc3a1gtY1BFazNtRmR4M1I3X3JhaklyX0lCQjVEdU5tMmVQNEUzRHRWMWg4RVFVbl9UTmwzV3JjQ1ZsclFuQ0F6NTFGQ1Y5VHhyUFZ0V1dzVzdYYWRSbGhjMHo5OG1wT1JfTGJDR2lPY1JNYjRTa3M1OTVmYjRUYURnS3FnT2NqTFVIVlI2dV9mNVlKM25GX0EwYm1KOXRz?oc=5"
   },
   {
-   "titulo": "Supermiércoles de tasas: la Reserva Federal de EEUU y el Banco Central de Brasil darán hoy señales clave para la Argentina",
+   "titulo": "Familias colombianas perderían más de $100.000 al enviar remesas en dólares durante diciembre de 2026: así podrían evitarlo",
    "fuente": "Infobae",
    "fecha": "2026-12-09",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOVHd5WjNSY0gtLVBoblpUU1RDVkxNSWJmUkhTdFZLUU1aOWZaMmRfUnRQR2c1b2ZMTjVsOU9zNGxTa2Npd3FkeEFhZzl1MFlzNDNhN0FqdjY5OENMUExUTmo1V0VkZnl2RDJTdDFTcmNMMFQtWFRCaEEtUjE1MjNRbnpITTk3RldiY1VIaXZ3a3lDQ29XSWh1ZkNNRlN1X1lCS1B5Mk5LZm9pcGV6QWtCdWktZWpLNzVCa0lvdWJaMEczRG9XT0dVelJZdENERUZSQlhZMm5HejNPdTlOaTY2cFZsMXZ3clV6SkU5UUdCcDgzNjRKTjQ0Qm930gGUAkFVX3lxTE9EUkVVdV9aRjVjbGhobVh2Q1BuREV4MTJiSXZzYmhsZHBZQXJBNWJlTkswUUlkV3owUlZwUW1odC1UQk9BdVN5OHpIZWY2RW9fNkJDMTdOT2VWaFpNUnlFRXZvdTRsUUx6VklERDFuOWhKY1VUN3k1TFp6RW00WHBDRTFFLXlpTk1EZ29ZS2xWZG9qdVd5eFA2UGd1MlFPd0xHQUhWZS1wVFB2TE1EY1lxNFQzZ3llSU9FY1pHZnJ6U0Z0UEp2bWctMVJMdmpQaUFDc2NUZXFCcF9VMkFDcGdTTF83b3piREl4eERCU0JXNG5TckpneHpYMTNDTWN2QTYteVU2WVp1cm83djRvQTZvUXZDaQ?oc=5"
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPazl2SkhEVVJMSV9uNFVZeWlhVnUxR1B4UkNUMG5rdFdOZzBJNUVmSHF3cy16cndZRWo0WTM2dGRoQlgza1VpT3Rja1loSGRUdVJrTjRfbE82SmdMTTJYaUNFM3EyYVdNSkVHckJ1OGtNQWVVWGo4enY5bjRNQWRVUTB5SW9lUG5Fdm9WMHZVdHpMbF8tbkxuWVRvaWVpaEYtNkNoVmh2aFJxYzJjLVB4LVpmWFZndEpEZ2xra3JzMldOMFRaZ2JPWmpLemxUblh5RjNxUWpyNVFYendxSG82YXI2S3h4QjIzNzhUalNFS0Z2cGFVWnhwMtIBkwJBVV95cUxQQnB4ZHVHZ3BKTjV5ZFJnc3pVQXZsUFVIQjVLZ01xS0ZGaVFnVHN2UVlpanpWQUhlTjBoY2FlX0E5eXdMb2p5SExwQXU4QVpqdGNyU0hSRkVoaWxCbjZzcFVFVjhHRVhxNEpaWkduU2NQa0dnY3lBem51T2hDN3pORDRKV0JsSWQ2Z0NHSGdYRzV0ZWlMc3dkMVRfcGJLVXJKams2cURfYzZFTUlkZmM4aTdEUXJ2dWRpdEgxVXNWX1BVUHpRZ2pDN3BudDlqLThBVGpod0dTRmI1Y0FnbE9sS1hvaU02aEgtSHBpZnREWmFINDRGRzVQVzRBbWthZzlqakdhZFZJYVBPRHVhU1V4bk92WQ?oc=5"
   },
   {
-   "titulo": "Trump insiste en que la Fed debería bajar las tasas: “No deberíamos frenar nuestro crecimiento”",
-   "fuente": "Bloomberg Línea",
+   "titulo": "¿Subirá el dólar en Colombia en 2027? Esto implica el aumento de tasas de la Fed",
+   "fuente": "Caracol Radio",
    "fecha": "2026-12-09",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMG5WOXNOQlVZMVc1SlJZTkYwbW1TXzVXeXdXZmdsU29oNmF3TUlHV1V1amEtQ0hIMDZJZ2hvZXJaZXVyY1JVY3R0ZlBvcFJ1VWFhOU04SzE2RUF4bW9oc0JHMnFmcm5QV1RMQWUzbjNLREotblNBODV6eFNrajlqd3Q1OUROS19UakI5OS1TQ3ZxTzdjRkZjNTFZTVY2RmtlekU2MXJpRTUzdzB1dEQ0d1BiNzBlVEZwbTFraWNkSnFQS2YwMjd3Tm9RUGh6VktoZVNaQVVxRzdSTGV3RkHSAfIBQVVfeXFMUFNDRkRNdWl1cE4zMVQzQkxmSS12V3l3NnFlMk1nblIyYzh0MG1LU2RkaWZNX1FKQW1rS3pOQ0N6OTlNdnJwRzdnSGZtQW81cV9BSFlhdVhZVlR3YnpyMGFFVUFBeFdoNGVPLTV6Sk1tVDFidzJrZjRPckMtdTNlNmpVQnE1c1BFYzdMS0w0YjV6OFZQeHlEcU5ZWDVQMDdkcW9fMVctY1BpWnhXWVQ3RldNQllyUTdDbzZOWWhIckw2WW1fck9sdUx2UFNnclo2dmxpWVoyZG40bU9IRUh4aF90ZXZwMnNPakdzYXpuVzZ4d1E?oc=5"
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSWRNZU42U3Zud1d0T2d0SWgwUmZjcUxidG5ISlloalh2cS1NSHdqQURqTmYwRWROb2p4VzY5RzZCR0Z2cUxpWl95SUlpMTViQ0dzSGpPWmdvdHdVcWpSZTNKM1FIOEYyQTNMU05MdWdVUkNFRzNGZkRYMlU4bkFUbE1KUndRbWFPOFVBX3VEbTFzQlV2eHk3c0YtbXExNGFWcU13bVN1clF0YjZ2Q05KMXNMQdIBxwFBVV95cUxObDFkSkhSckdiS1g3OEQySFZhaHc3clZuQTh1THc0Z2ZTLWJGUVoxSy14dmd4UFNwdkt2ZmZrWGVYX2YyMW93eWh2UjBsNG5mMHhyVzVfcExUWG5iaTliYjZCRzZVYVlTSGFyQ2ZfZXVtTERTTFVtOHdHUGZ1M1pERHRZSXltWDdHTFpOT2ptd3h2SzU0TllkTjRCNnJYaGN0RFZ4aWdsVWRrYUN6c2M0Q2ZubDROMkxYck9LZDlqYmw2dXRTZzdF?oc=5"
   },
   {
-   "titulo": "Menos margen con la Fed, más riesgo inflacionario",
-   "fuente": "El Economista",
+   "titulo": "La desinflada de la reforma tributaria ya va en $ 29 billones menos al año que el plan original",
+   "fuente": "El Tiempo",
    "fecha": "2026-12-09",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQX0t1dXQzZ3FDWkU2N3Y5Y2ZaeGMyUXZva3g2amFodE5vbkJPTGZFYUZnaXdETmdjNXVlOU1JMjFleDAxd09rUUhsclJ4NVJSV0p2bkszNzBsb05MNlljTnBKUlQwSllicDR4d0tzOUw3U0tYeWxrczFmTkFYaXNyUWtxUFRrQnV0cFRNQWY3dm1yT0p5U1Fj0gGcAUFVX3lxTE9NVm9CR3F5TEVQY0t6SENRTXVIZnZtdzFQRzcwRXRFSDMyZEtHZGt0VFVfcEFHUDdsUzIzQlBSVHBSYVlIM2lzd2NsVmxxSExjVUs5VC0wYl9iUW9wc1J0UDI4MTk1WkJLeGZZaEU0MzVzRnNqY1BzY2wwa3FSRHdyYThEZjNsdEZYd2Vjb1RVNF9ocnpoc1N2djRPcg?oc=5"
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVF9OZEpQYVU3bERqbVRJSmpmaHRVcFZxbjNBdDNNVmtETmNtT2NQbjVyVXVLVUdGMHh2dF9MaWdsNDVRV0stZENhdXdCZUFCQjJfVW5nS3JpR2xReUJERnJTOVRvV1F4OWM5aFJFN3p0ZWFJOFMtcThjWDZVaS1oTGlsaGNJa3NPODhxdjAyZjJpVUlZcVJxT2dmOW9pZzUyREdlWkVKV0pLMEpLOEhSdFktb1pndWNHQWVVRk1xaG1PaGV1QTdXZ1RLQ3ZQcEFlU3RKM3AxbllQczZL0gHiAUFVX3lxTFA4UUE0ejBwZ3dOVGdsQk9ZZlNwY1E1cDllRlpGWXVybVpnN21SR3BIaEpJNUVHbk5xWTRVamYzQXE0bTBOUklDam5Vc2ZSVWp1VDg1c1o5M0Vlek4wTUNZbUUzREw0WXZpVmJGY0RMSWpEcG41aDZfQ0ExSEljbTJTVExfT3hEdUdKaUY1RXpSOXVWY0ZJWjFyZkk2MjZzdl9lV29NczVCVmxwRlpLME5BYnhiV1NQTlJqRzBDYWNNa1RSTVBpN3pSNDFEaTN3eTJjaWpESXdTaFNlazZJem1qTUE?oc=5"
   },
   {
-   "titulo": "Los precios del crudo con ligera alza en la jornada del martes",
-   "fuente": "El Economista",
-   "fecha": "2026-12-09",
+   "titulo": "¿Más alzas en 2027? Lo que viene para las tasas tras la nueva decisión de la Reserva Federal de EE. UU.",
+   "fuente": "Revista Semana",
+   "fecha": "2026-12-10",
    "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNS0pRN0RHXzJJeEFOZnMzUnd3Q1FBWnN0RUhncmdIUWthZGpBN0lZbE9zQjZ1RDRaSUZsUFVGZVJrbjFEenJnSFc0TUhPRkVxVU9nSXNnWVowNTcxMExsT1N6SzY5RnlEMk1mZlVKUXAzVVlFV3cyck1kVjc2LVVfN3dwOXYycC1TejNzZ2tIcFR6NGg2UjJ0djBaNldVeHNHenNHcNIBqgFBVV95cUxOc2FwdFpGM0tQTmJCRHJ0RFJzeWJaOHJzdDdwZXRHVTJ3MzJUN1NLWUs0SEt1WUt6NkVkQzdENllsbHhIdWlnQXVuTlhMMnpIS0lPR3dfbDU1RHBTSTlROTdlYXhmU2syUHQyd0JPdkhlUkk5b2dmTDFBanBfZ21vM2ZnUmdTcVE3RmI1WXdxVUdIblJQeU1laTBZeXRFaGtBTXVxakpIczNxdw?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQbHFSRU9nTmFoNDdVNlphdUpiR00tc3paUVE3dlhKYzAwNXV1b1QtVndZd3ljd3JLdnZvalRlSk0wVnBBNGlmRnpFWFlpR01STFZkd2ZIejVJVERwR0EzRlQ1TnVCSFczaURqdVlSd0tpc2FrT0hNVXhTbUJ1aTZZZlFhYVJVVHgzODZSSmNtVVJyQUZEM2V6SGFMbGplVFhXRC1TdndJR2xWYzBjc1VwWmJnTGFzSV9XTm5CZkQ5emNlcmt0QXQ5dXhpcWM2WjZoaGJXOG9TSGFmcWl5elJaZDNKRmhDNVV4Z1RXakNRWThua0Jp0gH6AUFVX3lxTE1nTUlZSXpEOWFLdzRQWVg3NlAycl90UjRoX3haNFhTTUtHRy0zbmlNcjNzaGFIZmpzMEN4RTJpbk5KMkNKbFFMckVCSnhDcXByTFYtN3RCY2R5OGJfb1gtYWdPdnBtMHVEN09ySms4UzVFVGVhN2JOVXl1bWRRNjM5RHBuVTVPbndFaXdOSkZfOHNzaWdmTWMwMlpXRHBLNTZJWHhGYzlYUmlUNzVYNW9USm9lTXF6MmVNWEhwYUx3Vm4zbTBoZWtRcWRxNzNBdl8teVVjME40VFdoa2JVM19YbDlFV0NhTEQtcTJLNUhSX2RnLUl1Sk9oZ1E?oc=5"
   },
   {
-   "titulo": "El oro bajó atento a decisión de la Fed sobre tasas",
-   "fuente": "El Economista",
+   "titulo": "Cómo reaccionará Wall Street tras la mayor caída del PER de su historia",
+   "fuente": "Expansión",
+   "fecha": "2026-12-10",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUENaTmVOOGlUOEJQQTYwM0dvQTE0VzdhWGUtaGVqRnBKLUtGaURKR3pRTVZZRzBsbTN6QU5sZEF4b2laYW00Ni1MUkJaSkFzTFdMOTU3dGFqOWtRU0FSeU9idXNnbVNONk1LanNLRU4xQjRSUmFybkVIa0JTZS0zc1N5a1AxTVF4S2lONXgxZG5RbmREMlZuWkdRdFRXYkdi0gGgAUFVX3lxTE1MQ2x2ZV9nRzY2emdwMVcxVmpCX0EtYW80RzcyZlJsUXhzcTg2R3E3Umo5RndEb1dYSGdFUGsxRVE2aFRhc1lrb3ZaWGxHSmdweVp4ZGhTQ0M5ajlrSTNKUmlubm5nRVp5UWdXeUtXb3J0TG9Razktd2dwZGhWeF8xSWNiUDhWLWw3UmNHUVpOVjBNZ05aT3ptRU9xNGFYbWw?oc=5"
+  },
+  {
+   "titulo": "EE. UU. busca impedir que sus congresistas compren acciones en la bolsa",
+   "fuente": "El Espectador",
+   "fecha": "2026-12-10",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSHhtRmRwMVIwLS1mM3N6OXJDa2VaTnBycng5ZWlWb0pCem85Sk10cWZ0WkRuTm1PYXpuVGNBZVp3bmFtS3dydFpPWkFUWXZtb0QyZERPQVJONC1uNUZXQmhTM0N5M3l2Skx1LWowelNXdDZsOWIyTGhlQ2R4cWExOExNQ2UzNFFlT2E0bFcyRDc5M2wzdFNFNlgxLTJCdk1IU1lJYm91X2MwbEJq0gHAAUFVX3lxTE9mTVE5a2poLXJkelJrN3VwTjFkeUZPY1RYclpGZGlFbXhsM2hWNV9qWktfTFFLN2d2c09uclRqUGVBRldFOUhIWmlMTktyQVZpeUtsYlVlOEpGbzNwR3JMUTFhZkRoMEV2UnZ6YmxQdHVENDVpY202V21ldjlWYnZlUXBreGcxc0c3ZWwtdzRaR3RCMjVMREJPS3ZySi1TTHF5Y0ZaN0c1akVQelBYc1o5QmZEMV9Ea0ZBTDVHa0U3dA?oc=5"
+  },
+  {
+   "titulo": "¿Qué implica para tu bolsillo el reciente aumento de las tasas de interés de la Reserva Federal?",
+   "fuente": "CNN en Español",
    "fecha": "2026-12-09",
    "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNW1mMFRBMXppVlc3Q1ZjenRCWUJzaThYRVBDSFdTd1FqRkVVbnBFVmF2ODJONHJFbDJOdGo3WVZkdmZRaXZzeW9ZdU43UnJVMUtudUFrRHJacHNfUjJZYjcxajVCNWUwLWFsejZEc18xOGRMRHdfaklZNGpMQjhScjRtQ2lobDdDSFF0U2JWZFVoUG9sZVY5VFV3Vm9rQdIBowFBVV95cUxPb0dVa1pZTlVFUEFHSVVsM3VuR0M4RFZ5ak9mZmNYQWR0b3F2MXBHbENMenBOV0txZmZza3BoYW9YOE9vZEtQeDRMNEg4czBmYmtDekstSFRTVTF3NUoxV21TU2FUSWRGNUFPTm9xaHMzamZVb01ENUhfcmpkX2tKSnV3SkxLbHFwYmRGRzc0ZU82b3JLb1VYeGJyZXFnSzhuQksw?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEcmNTcVlLVWVrRnZnX3ZOU21YR0NWakFIb2N1WFpEeHVtSzRmeGlqSE1DQ2hET0NOdHhXTmNJeUxpZjJLWmtHT2F4NV9VSF9LbTA4ZG9rZ1B0Nk9zeUh1Zkdhenc2UlNVZjNka1lhWk9yOWNPcEs2a0F6TTZVYms?oc=5"
+  },
+  {
+   "titulo": "Por qué la Reserva Federal subió de nuevo las tasas de interés en EE.UU. pese a la firme oposición de Trump",
+   "fuente": "BBC",
+   "fecha": "2026-12-09",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9WdjJWdzlBRGFldHdlMy1udDhmNVJMV1Y0XzhxMldPY0xnaUFmYkpMS1hvVmhub1VvRGhSOExTMVRueU1neDJoYzhlOXZBZnpUYlVhcmRmTi1zMmFW0gFiQVVfeXFMUGtaS0gwQjRBNXZyQkxWLXhDYUdNanl1WXowclBNV0s1U056cUk0ejJiOXhxcVdGelBCRWI2d25PQUUwQ2VzRHNENjBtbkwxM1VIS1FsUnltM1daQUZGRXFrZXc?oc=5"
+  },
+  {
+   "titulo": "¿Subirá el dólar en Colombia en 2027? Esto implica el aumento de tasas de la Fed",
+   "fuente": "Caracol Radio",
+   "fecha": "2026-12-09",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSWRNZU42U3Zud1d0T2d0SWgwUmZjcUxidG5ISlloalh2cS1NSHdqQURqTmYwRWROb2p4VzY5RzZCR0Z2cUxpWl95SUlpMTViQ0dzSGpPWmdvdHdVcWpSZTNKM1FIOEYyQTNMU05MdWdVUkNFRzNGZkRYMlU4bkFUbE1KUndRbWFPOFVBX3VEbTFzQlV2eHk3c0YtbXExNGFWcU13bVN1clF0YjZ2Q05KMXNMQdIBxwFBVV95cUxObDFkSkhSckdiS1g3OEQySFZhaHc3clZuQTh1THc0Z2ZTLWJGUVoxSy14dmd4UFNwdkt2ZmZrWGVYX2YyMW93eWh2UjBsNG5mMHhyVzVfcExUWG5iaTliYjZCRzZVYVlTSGFyQ2ZfZXVtTERTTFVtOHdHUGZ1M1pERHRZSXltWDdHTFpOT2ptd3h2SzU0TllkTjRCNnJYaGN0RFZ4aWdsVWRrYUN6c2M0Q2ZubDROMkxYck9LZDlqYmw2dXRTZzdF?oc=5"
   }
  ],
  "tes": {
