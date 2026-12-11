@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10",
+ "actualizado": "2026-12-11",
  "indicadores": [
   {
    "id": "trm",
@@ -77,13 +77,27 @@
    "nombre": "USD/COP spot",
    "valor": 3531.01,
    "unidad": "cop",
-   "fecha": "2026-12-10",
+   "fecha": "2026-12-11",
    "detalle": "Precio del dólar en el mercado (último dato); −99,88 frente a la TRM",
    "fuente": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/COP=X/"
   }
  ],
  "noticias": [
+  {
+   "titulo": "La Fed anticipa más alzas en 2027: así podría afectar al dólar, las tasas y la economía colombiana",
+   "fuente": "Bloomberg Línea",
+   "fecha": "2026-12-11",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNOXcxUFNSbVNUT0gyNjU3R3pzb3NHNXd0aGVxWEVGVmtuT0FFWkd5bzdkcUxGalBLZnJoZndMOHBudGl0X2R1UEhXVmJmeGRLajdZZVVESVFvR3ZIVjc4bXdGVl9uQU4yR2hNZzk3TkFNMW5Fbl9KS0RMQUhnck5xZklMNS1BSkJ2LVBvZGh4NUpkc3M0Q0hlZ0hvRGRjZG5yeFFJUnZtRFd5MVg0cWszM2NCcE1QNUVDQmpNVFhKUGFIN3BHSG84OG5WU09rOWhuc1Vwd0h6ZVFEWTF1dUxIMUZoVWNsQdIB-gFBVV95cUxNNVY3SkZqbk9QSFVCU2w0Vk85TW1pMWtGc0JBU0FxWE8xOFlLTDlCUnE4dWJIRXh0MjJLZEhMQVZ3M3ZCT0tDTWlzMnBGWlFDSUcxY2xnSGVvRi1ObFBFRTNTcnpsbGVTWXZHRmRiRkVzQlo0TkJGbzVGUDFmRkJXc3lfVGhib3JaZE52R3BsY1BnMG9ZWWcxWlJhcE56bDZKbVpVMEgzY2xiV0NERVRpU2N5RnItM3g2cEVkWi03N0otejMyM0hyb3VwblctcUJkeFNRMDV6eS1oc0ZpWC1kRU5KaUZaUWpEZjNmREh2RXZxUXVMRkc3a3NB?oc=5"
+  },
+  {
+   "titulo": "Galán propone acudir a Estados Unidos para enfrentar presión fiscal y reducir dependencia de nuevas tributarias",
+   "fuente": "Infobae",
+   "fecha": "2026-12-11",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPN2JBRF95cVAyZlNWcXRielowVU1yOFkwTnhxY2steE1nai15ZFFJYzhfaHFONXVscUZEUEFNRlhLUlRJX1ozRElPX1RZMWNpa1NRODRfT1JxRVhpN3BlY0l5ZzhoZWFZa2ZqbEMtM1F3ZmdPWGRLSGVMa2gwRTBoME1KOEIwejBrd0JLMGUxRGpob0JKNHBMQTBFWnh2LXpoWUZ0dG5LQzBSbkZacndvc0EySFM5MFdER2t1NWk1QzNFbFlMbXNmSFVycU1vay1pUWsyVFBSMk9aaVk0UkVtOVBfMlA0dEN1ZlVZMdIBhwJBVV95cUxOM19rNFAtRklqd3gybUh0MkpWRkJVellGT19xQUtwcmVlTTNudnZMRTd4MUw4eGpxYW96RTlSclc3SXNFeVg4eXhJSGhFSUh2VU8xY0N0RDQzdkFIamN3aTZEcG1ieUI0djlKOGxXYjNOQXc2U0xMdjBsaGtXY2RJTzY5a0xDT2lLejJnYlJTbWR2dWJzQmNCaDZzR3dpQS1maFBpa0F6TnJNRkNqZ2VONWY1Z1BLcWR6WnJmcU5aelhyVUp3TEZCa1ZVSFRKTlhUeEFfUFhGdWxZQlVkVEdqb1VycnJQUWxPaFZJTTB1UFVleXA5UVlWTGJoRVV1R00tNXpEb2ZpUQ?oc=5"
+  },
   {
    "titulo": "La deuda externa de Colombia llegó a USD 252.902 millones en septiembre",
    "fuente": "El Espectador",
@@ -113,60 +127,46 @@
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOY1VWNmk5WUdBcVliMldGVWRSYTRESGNidGNvdXlFYzBkYm02aVktWUtvNkdxTWxCcVZfa1hZeFBLVkVnRDBvbS1vWW84ZHlCRWZzV1EzTlNQWVZvUHlPRlhIVVk5cnBVNW1pOXZQbW1OMmpWN3ZRcHVmcGkzVkFITmRjOTU1WWhGMjRTM1MyVXAzS2I0aEQtUHp2empjblRZYUdJcllRc2ZuZnB6YVA4T2w4dlBDLTh6S0HSAdQBQVVfeXFMUFpmS1FldFZ3bXVQLXZ0Qi1XSDdQeE1COGppdmt4cm5XR2xPc0syMXZzb3JiN1lLMENjd0hoTFFEbmZ0ejlPOUtrb05XaTRFcDJpUHNSTWJLQTVkOEdLZ0g0QVA5YWdXaXdqNGwwVTMtV0o3WlJfcmx4dVRWcTZxVVlhZEM3UWt3V1RCaVhVYWVBTkxLUlNkMi1DYklSUkFOeGhoU05PaTR6Yi1YaUFaaHZmYkp6UWF5Mk9Ia1puN05zcXdhNTBialBOMWlLVVMwMHlKRzM?oc=5"
   },
   {
-   "titulo": "¿Cuánto subirían las pensiones en 2027 con IPC de 6,6 %? Así se calcula el aumento",
-   "fuente": "Caracol Radio",
-   "fecha": "2026-12-10",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSDJwWlhuYWVXOFVaYk53cXEyZGRPcDVoWjRyMUFlQ21jdXN1bGpLeTNaQ0VXZmNWOWtLVjJCTGJpSldMaFlBdXRhdVRpNFBvWVVNeE1DSnZEa0QzVXdyTUVfRmVuTXJVLVA2eUk5SEVaS3ZZdlAwc1V0R0xzZ3J3WktIUzJERFpJY3dBWkQxdDRlaEl5MjQzS0Z2NGk4eERrTVcwSXBacU50NDExYVZlRllB0gHGAUFVX3lxTE5VZFB5Vlo0WmRRdUhTalRqZ2Jidm4yTUlsa0JsbnR3UGJsTW9IN2VBLXBUbWRsNURWS2dlLVcyZlQ3UjBZNVVSdXc2MDBXUkdXQkV3OWdWMlpzTVpJSEgxc3NfUklMeDA0MFMzc1MzYnVoVmVCLXI4TTIxNUxleV9uS21uSEl5U0lzcmtDa3VZbmdscjZUTVZvdzlCYmtYVU9YdW5WMldlNVJxRDJiLWR4OUlocHpMbGlVdUpWcU9XTE1KZ1RyUQ?oc=5"
+   "titulo": "Comisión de Valores y Bolsa propone flexibilizar reglas de Wall Street para conservar mensajes de WhatsApp",
+   "fuente": "Bloomberg Línea",
+   "fecha": "2026-12-11",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQ1NvRFYtWTc2R3J3ajlhMHJSN1lDazFMSS1MQ2RlZndpbUZyNVp1MTF6OUJUalNBSDJMOG14Q283Nlp6NXRsN2NRbGZmb0JyNEo5UHJ0MjBVVnk4czc5ci1BaW0tcHVoMW55MWNFLWFvOEstcGlMWmQxZHVFMjl5OERPczRLYmIxemdlT09RSFNXQU5CU0pRY0F4cE5aQXVfc0EzQ09oN05jczJMU2tZbTBBLV85SVRxNFc2YjVyUkUyakJvdEkzSU1EQUlXYUptT3pPeVZ1NHBvdG5PWUhicNIB9AFBVV95cUxOd0pPNjdqZEp6LVJXUXlvRkFwTWZqQ3M5eWI2d1Mwb1NIQkNWQjVkdHNjdkVLOS1XTUptSlJLbVREeEIxVWJTZnJhcTVfZHlxaTVxSkNpRFRvcEhnYzJFUW02cWhSaUJTWV95dzVRMi1BNVh1TWRlS0JkczdVcVhZdTFQaDF2OWJERDhLYUtadWdUVUFaM3dwanpGbjhWOTN2NFlrZXk1dm5BbUhMNU5NX0cxd3pWbTFkZWZHdXJlR2lSMG9yMVg3NzN4NHc0dl9lWXZER1lUN2JqMnFOYkRSeVBqeHViNE1qYjJORDNEaUNFbXQ3?oc=5"
   },
   {
-   "titulo": "Dólar subió $45 y cerró en $3.531: ¿qué hay detrás del fuerte repunte de la divisa?",
-   "fuente": "La FM",
-   "fecha": "2026-12-10",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOXBNaW83a2wwSk1PWWo0LUlWTnMtT1I3WTRKd1RwLVBQTW9vNl9tclZ0bW5IcXR6MVlqNzRabzZUYkdjbEVKTzh0bXpvbEg0R3hYTHFMNUtaR0pDbm1kT2dMT192aXBrVUlULWJwWUpwcnVqRTF0VjlhVVZCRkdnWVduM25NSkprQ2tzU2hmTGdRc25qcU1KRGxBa9IBmwFBVV95cUxQcmlvdk9IcmNpYjJkM2k2RlkyRDRrMUJBQmgyOWQtUlI3ek9oXzFWbkNodjNjbkJmMEx2cFdnYmF5ZG4zTi1fMFFsYkNPN1dJYzdWMzZibVBxRElnUnpad0MxVEJOanpkVnd5cFdycGtMM2VraGtQSFM1VWMxMW9td3N4M0lWeUpUZUJPM1JEM2JIVkp3bUJQS014aw?oc=5"
-  },
-  {
-   "titulo": "‘Resbalón en Wall Street: Dow Jones y Nasdaq caen más de 3%; BMV pierde 2.2%",
+   "titulo": "Fed pinta Wall Street de rojo: Escenario de tasas elevadas ‘tira’ a las bolsas a nivel global",
    "fuente": "El Financiero",
-   "fecha": "2026-12-10",
+   "fecha": "2026-12-11",
    "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPS3BZUV9SbjZLWVQ5WUhicy1MN251dUNKMHVlbW1wWFI3YUhXMGlMNlpXbklza05ISWJBYzE2empJUWxSeVhubEwwWlVnZXZBZUpwYUlJYXFyZmF6STBJb0R4RTloWS12S2hMODVJQXVuS1VSX3ZpSXNtODRsNTNXUFVkVm1ZbHR6a1JFcmVwWlRROTlja3FNcUZ0U3Y?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdkpPNmk5Q2RrbGtvcThUWFlXT0ZQTFIxd3RVeXZ0d1ROeU1lLThfWWFsU0hETzByNVNOcG9iTmk2di04SDZKa3Vwd2g1UFd0RlhsWkpiNjZjVTZRejRHNURiU2RJRGJKdHkzejBjMU84UGRQWldoUHphN2JDRnlMQWUwRzA0TkM4WGp5Vjl2eXVVaTlsdWp6OURadHk0cWtxNVE0Vm9KWnIyTGpiSEN0ZGVEdm5OdkdjNC1oTkFOTU1JRXo2Z3RQTExWaWFpa3JnY1BmOHo0N1U1cjQ?oc=5"
   },
   {
-   "titulo": "Dow Jones se hunde 1,610 puntos (-3.2%) y el S&P 500 queda al borde de la corrección; el Nasdaq cae 3% por la Fed y la IA",
-   "fuente": "El Tiempo Latino",
-   "fecha": "2026-12-10",
+   "titulo": "La geopolítica y la economía desinflan el precio del petróleo",
+   "fuente": "Expansión",
+   "fecha": "2026-12-11",
    "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQakFfQldNMGdiZ21ZRUdMZ0ZvNkpsX05qbzI5TWp6eE5IT2VrVVFtSFc4UUdEbmJabV9malBIZ05CMExfQnF6ZTI4YUJsTWlvYkZmMHRJS25MWXVBUXY4TTlIU2tmelp1cGVwQzB3cUZtOUdrN01GUWxWNjZwaDdabXF0Mm5ibFE1ZXh4VTZsVU1XVWV1YkhxSmFOek9CRWk1dnk4NGhXSVpJQmttU29XZjZnbmVuUWFPLUJPbk9kRmpDWkNoakpqbElzbDhWRV92ZTFWUm5SZXVneHZoVzNvcjVFUWFfYnU5ZnJaYzVDV2Q5WkFVX0E?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQc1pBSHU3bEZjazFMY3lneFNYNFBSZjByTHUyRktPN2MxdENkbTRkN3hld1VtdzNRcVJHV3pXSU5RZnNGZ0xOdWR6N3E1S1FnXzVFQUdQWlA5aWtRZi0wRUVyU3dvUmwwa1hrTnFKQ3VONFhVMkkxTjg2QnRRbXJrSVJ0cUY4ZzlqdFpVMGNab0V5SFJOOWhYT9IBmAFBVV95cUxNbUxMTVg4SHBBRlNqQzhjY2RWX0dvOTN2TXFITHpGbEhrei1hSE45NTJBbDUxdHBlb0xzZGsxNUxsRnZycWtKZjRwZHRMZE0yeWFROTBaNHh2cmhaWXl6eFRVUXJUajhFcm5DQUxrLWVjWXdNUlBoVE5wcm9TODdVbkVRU3BBWDRxR2RnMXpQX0J3M29hazluVA?oc=5"
   },
   {
-   "titulo": "Fenómeno El Niño: Midagri niega escasez de alimentos pese a las lluvias y apunta al petróleo por alza de precios",
+   "titulo": "El petróleo desinfla su prima de riesgo geopolítica",
+   "fuente": "Expansión",
+   "fecha": "2026-12-11",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb1kxSUxoTy15U3c1TVgzTE4tdFhYZHA2ay0zNG5nTG1kODh3RkF2a1dNR2d2TzdSbWozUEl5NGUyaExNM1VLYlUwVEp6N3BOWlBWTkJ0bEwxU2RkdHVjZDZOUmRIOWZMNmUydzRKNEpiODRSbDI5eU05LWNUU2xwQ1dfV3V5RUJISXF1SGlnMy02eXBGNTZpWlN5OU1qLVpjUDRzNkFNeTBoaG8?oc=5"
+  },
+  {
+   "titulo": "Las bolsas de Asia se tiñen de rojo tras las caídas de Wall Street entre dudas por la IA",
    "fuente": "Infobae",
-   "fecha": "2026-12-10",
+   "fecha": "2026-12-11",
    "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOcWtxRm1PWGZwX0dwRmlTeVZZNzNKVS00RUFVQkxoTVEwd1NGeHBEaFhQdnZjYjd0dGV2c0hPTWZwWkQ3dlRDVXNNX29uMHRyODQ3em1QVWF5bWtMS3liZ1F5VGc4d1dVRFhpWUxoS2ZtT1U4Tlc3VXdkbDVubENHRUEwbnR5d1ZqX001Q0JkMVA5aUV6UHlnOUhURHJxazluZmZ5WnR5d2hJYmx0Wm5RRGFpVDc4QTBpcVBva1RPOWFhbThid0xPcm9laGJQcmdlRzl6bklac282ZXBJUzBqa3J4T1VSQUnSAYICQVVfeXFMTkNsZ3NYUnhkT0hON2NhZDFJUTV4LVZlNDhhRTVPVEhmbDR1eHRrV3ZSM3pUUXN1dUN4WjZBcTdMMFRmUzBXOUlqdmQ3Si1qZHg1UUVraHNaQURjMXFXcWtfVzFLdzQtLXEwb3BTUDYtRV9yS3hpdlkzeGp0OFdJSTZ4Ti1KUnVSV29aQ0pnSHZMNEZHUXZoLWxlVzd5endmeWFaT1BacWtJSkJJd0hIMk5OVUU2Q243cjRVTHY0WnExRW1FelhGUzZUTDNERTJFeXl6Z3JOcVJjZkZYNkZ0R0RLZGdKMGJLNzlsS1Y5aXgwcUNTY0o2ekNlb05ZRWNVRnhn?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQN0M5M1FzRmV4RkJjU1hoeHhiNzY2M0pCNFRiVlcxeDlJd21YdTJMa2NiYVREYlFIcGdaSVpnRm9oSGhjOWZUYzB3b0RLekZNa0Njcm9ZVFUxLW1TWmUxa0FCbUdNM0I5T3NKLUctc0xFbF9DWnVwZ1M0TXpuNTVlZExrdWMxRWlpeDJkZmdMZk5VeHpVbFZMQjRGdHcwZENTbnMwek1Ca3l2azQySTFTem5UZGlXSWtPNjAxUWhRZjkxNzE2NHg2N3daRElMYjBJNnRPLWNPZVTSAfMBQVVfeXFMTmtFdWZpaEVzR2ZQa05CX1luMWpodEVUX3pGUGF4aktja2Q0Y3lfNy1XZHloYkxrRWd0bUFCVjdGMUlFb0daSzRmOHdlZjJwc3ZSVWswZW16T2Jfb05Xb0tuSXZhXzhlV0EwUW1haHRMRE8yOUFEVVhxSDZUclNIdUFWcDdvTWR0QS1DSlY0VWU2NEhsSTRJakdPRHJ0WFFXOWFNV1NzUV9QdzVGOUc2WmE2QzdieDJxQ3ZvRDhQVmVwOC1TTGhEMXdQOGxHT2ZrcWFTZTdBZ2xZODY0Skw4Uzgya3Bjd1BBNW9mZWZheERqdGlj?oc=5"
   },
   {
-   "titulo": "Wall Street pierde la red de seguridad de la Fed con la presidencia de Kevin Warsh",
+   "titulo": "Warsh ve endurecimiento simultáneo de tasas entre bancos centrales del mundo",
    "fuente": "El Economista",
-   "fecha": "2026-12-10",
+   "fecha": "2026-12-11",
    "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQU1EtRm9KR1d5aC1OdTJEN0VjS2xraDdEakFxT2h5aW1KWFdCVk9EMWFmWk5OcnpHSUI3dlk4ZzhlTXViWWJtWUNpVFVqZTdHYjdLRDFWa3RGVl9fNzd4WktLT2IyUzdCSWpZRFczNnpld3FwVWFmYko1anoyT1NhQ1Fqdk8tdzFEdDV0ZTZtVW4tMlBRTy1HRHRqeE4yb2ExNnpUdzlYYmM3NkpueXNmaDVTRHEwNXkyZENaeUxka1BMUk5fQ0d0a19pOTlBWWNkbUVRaUM0YkxNQlU5RUdoZ25LdEdXYU1CX01TRHZkYm5qOVHSAd4BQVVfeXFMTXVybHdHbEtCSWdrOWxMYnZiR1otczhnaHFRc1BiVEI5SWhZUEc0dnF3eE1rYjRiNkdUU1NMQmc2UnpSdk50R3p4ZTk2MkhrVzlqVUhXSEFWOWZUODY1aWNKSVVDQU5veTBNTGxLVmlodmZPeDZFV0xvTkpGSTRTUkxXS3FGMDBIbWRmZ0hmbnRLSHRJVHlmZ0dCMGpiS3QxUmtVMWRaN3NKNk12WmREcS1nT2xIUTc2MlJfc0ZObnZmZW9uekNkT2JCOUdtM0JhQUkxZ2U5M2JlYVEyRjJR?oc=5"
-  },
-  {
-   "titulo": "Sube la Bolsa porteña pese a la fuerte caída de Wall Street y el riesgo país se mantiene estable",
-   "fuente": "Infobae",
-   "fecha": "2026-12-10",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNTN2YXVnUGpHWFhqdVRzeFNsT3lPdEdDRnF5NWthN1I2TGloaUxzOTREcE1ZS3NfS3pialpEaUlBZFRCaW9XcDFObHpiWDhyeWZMVm8yN0hQT2hFMWtEZ0FUNUVyS2g1WFppeUUyN2s2VEtGemtXMUE0SGVJMHpwblVnN3YteEh2YXNlUUEwUFNLREhtWmpQcjAzS2xhNmh3NE9EVE11UEJleTJxRkRkeE1tbU1CVkU0bWhDQ3dTWjIzckJUdk9FVFh2S25rZ3dzUWl3U1BySjDSAfMBQVVfeXFMUENQMjUybHFIMDZySWRtV1ZnLXI2Y2c0V0l2dF95M250LXlROWdhMzdaWHUtOXhHOUEwRUV2dnJjWUxIcnpBR3dLUVJBeGJ6aTNXV25rM3NlTjBfZ0E2WGIyUzMzazNxY0tsOFNKUHhBWi1SaHR0X1FNdGdNZnZsTFVneFJSeHo0MkxpTVhxa3BydEVTY3FONGFJazFDd2l5WWNyOWVBNzZDWFRvTGpEYmlhY3V4V2o0RlR4MEZRS1ZvZ1Z1ZXZLLWF5dldQdTl1N2czV1d2Ymo0WGt0V0FFSVd0VHZwbXNmSVJiSzlJVHlmanlV?oc=5"
-  },
-  {
-   "titulo": "Dow Jones cae más de 400 puntos en la apertura tras el dato de inflación; S&P 500 y Nasdaq también retroceden",
-   "fuente": "El Tiempo Latino",
-   "fecha": "2026-12-10",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxORHZUaEdjTFRZQWVxbG01aEkwVzNtaUhZTS1vaVJ3eXE0QVkwdmZHb2N0a19CZkNnVEdFSDQ5MlZGYVF6VGRabERmZ205RDVkYzhzOVNpM09mTng2b0hDcGFhdWdGdDJsR2lLSVd0UDk0ODAtUnJ3Q3lzQlZYSG8tQ3NOYWpPbmNOaEVzMjBxZnpVRGxfeXgtYmlSUGhUakVHV0ZiSjVsVVJfaTZmRjBXSFlYQk9EV202YlhMVUthWkVnQVI3QXNMWDI4R3JPLVpkcVhMMWtDdHdsN3BVUEhwQ0JJRUNYYlZLeHJVMQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeTZqQ2N2WUpiTDN1TndsSHdHdXgxLW54aERmUlg2bE1nTmVYMFRYcjdBNkFNMV9DYW9laHRiZWZPdTFHZUZlSFF2eDh1LWhMZTRVSzRFOWtBTk44bFk4Rkx2TVJWMkpRRlJEUE56UEVrem40SUNwd0FPZkFkWnc0X0ZYQU9nd1FiRFZCb2ppNFZYRGc4LXhwR2xqTUFfZDFzZGVCd3hpdF9FZHhvZEp2MWxDRkk5b2J5Zjl2Q3RhQmxvX2hxQTNiNnV1eVlVZ9IB0wFBVV95cUxQUkdOQThTQVFRR3F3VDJOUUZhTTIybURvZTdrVWwyUHhueUE1YnduMFhadUUwRzBfcGFobHZMVWpGd1ZkZ2lMUmZuNkVuSkx6VUNxTXFZbXNtNHdjNWRUUGd0QVhPd1hsNkhIY1VLa1E1b0tkNDBYVEIzS2V2a3pYdTdJTF9BWm81dTdNelJCbzFkYW44ZFdjSjFCWG05eWFtMGhGRGtxT3lOcjBtOEdqaTQ0N0NlRUJ0T2FWcUpOTkxBOXlCRk9feU96TEtQanFEQmZB?oc=5"
   }
  ],
  "tes": {
