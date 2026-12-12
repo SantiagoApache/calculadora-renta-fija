@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11",
+ "actualizado": "2026-12-12",
  "indicadores": [
   {
    "id": "trm",
@@ -85,6 +85,27 @@
  ],
  "noticias": [
   {
+   "titulo": "Hacienda usa a Fitch para pedir la Ley de Rescate, pero la calificadora advierte que el ajuste se quedó corto",
+   "fuente": "CAMBIO Colombia",
+   "fecha": "2026-12-12",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNaWlRUklQaS16ZkM4bjFidEpUSnJ0cHIyYzQ3S2JrZ1B6ZXIyQWk2aE5FeEFjMlFTeVFfemhoTmxVMWhnalY4V2xUUGNvRzZSMlFoM1hvMjJwdVJOZGppbTk4VGwyRk5wT3dJU1ZXd00zNk9YazE1TUZKRXNKb0xoNFNNczk3Q0xTNlYxUTRDMFFXUmpEVGdTNjZ2Z2JiS2NhRVl4SjFhRjNwZzNFMFEyU3BadU91eV9yQUZ6emZ3elYwU1ZsSE50WkRHT1BHRXVydC1IbXN5a0ctQnFISzBv?oc=5"
+  },
+  {
+   "titulo": "La inflación vuelve a poner contra las cuerdas al Banco de la República",
+   "fuente": "Revista Semana",
+   "fecha": "2026-12-12",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWVRmTkVRaTdfZXNxR21oMHZodDdwTXJUSF90UEZjc2JuZGttekpCUWNFYUdsT2ROZGN1T2gyWVE0NUoybzFXOXZkcEVmaHZ3SXlmc3FIU0ZVRFhBV045Znpfd0J6d0lhT0lPTVpQdjBGdlo3NXVwdjg4bzlHMEJxbVhKVndidmJNdDhyV1FrYXoyTnR1MDQzdkM0cWFBNWlHUjgyQVVIU19YRXN2S2tXZGdYLUhaaFdQZk9BRklEcE4xVHNVN3Q0THp5NzVKeW_SAdQBQVVfeXFMTThGVjh6WE00dGJ6U3d0TGdaSXJxUk5BbVNjWHpnaEx6anFjSkFVN0NBV1NOc1BpbUxMenJidUFscHlhVzFPbVlEVDN0SHZQTnZ2c2VoQjV2bFlRbGhqSUVQbHVFSmx1aEw1LUI3bWVuRHRsanc1dGhybk5iZ25OZjhBREU5RnFEV2dPUWUtcTA5ZDVvcDJFZDBZTVJaYlh1SzAzeVpKV29qYURPRmVDNTF4ak4tSFJmY0dnSTZrQU1USE4xa2lsNUFpbjRDUHVSZFVXbmc?oc=5"
+  },
+  {
+   "titulo": "El polémico artículo de la Ley de Rescate que pone en alerta a los expertos en pensiones",
+   "fuente": "Revista Semana",
+   "fecha": "2026-12-12",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOd3hZTXNwcURfeEJ3cEVFck9KRTZpTHJMdWlWX2lHWnlVZlA3MFFjVldzZzdUbTllN2NBUHAzQ1RvLVh5WHcxZ3R4TEdNVzdKXzVQdlNEYldDRnRGTWVqMkU3VkthZkp6LUY2cGJPbTZMc0Y3b3VLYTY0QUhCTDl6WGpJWV9WWW9xXzVoWVdsUjJPZlh3Q0R6dnItSHVnc1lCcFFKeG5lNldtcWNxSl90ZDFIV3NUa2pfUWpjQnc3NTNWSGZQeHh2R3NmNlJ6Q0h5Zk1taVJuTk15YUM0VjhPRzR3NUZSUdIB6wFBVV95cUxPYWFXSm9ES0M1WDRwOFFYT3dkV1kyWmlubHY2NER1Tjlkb0UwM18xamZNeFNBZzdLaGsxbE1EVkl2Q3JReEwzV2hUNjJRaVZjQ3MzdnV1VFFleXBMdHRzbmZveEZGUzUzX2FWaW9pbFJWT2pBRWxWOHpyRktQVEVGVzFrUDNOZG5SbmRCdkUyTE5aQ2hFNHViaC1ubWxPR081VGFoOTRhZ2FNZ0VDQkVuV3ZHcHdueWc0TnJOdG9vUGJsUElBYzBFX19xUjJwV0xxXzhFZ0dvRzZUenpoVThJNHdSQy1QYUVLMjJV?oc=5"
+  },
+  {
    "titulo": "MinHacienda pide al Congreso aprobar Ley de Rescate y advierte qué pasaría si se hunde: “Acercaría la economía al abismo”",
    "fuente": "Revista Semana",
    "fecha": "2026-12-12",
@@ -104,27 +125,6 @@
    "fecha": "2026-12-11",
    "ambito": "Colombia",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdnR2QXF1Y2xVZF9iaHVDeFRBLU5KQThYQjJaQWFhdGFqSmsxWGFTaTc1RG92M3FuYlBXaTV6cDVWdnF2Ykxlb2JYelRDd2taR0ZlbUNmM1g3R2xkMTliUHhhWl9PdGZ6NzgyeVZqSXdZZUJCSEtxekV6OWVJaG5vOXpkUEhnMkNPTjVJc1c2MUdXWUwyUnNHUzhaRUJHbjdUQ1BaMnVKd2N1VnZZd3RsMWhCUnRnZzQyQlYzbTh6Z21uWHJmVC1uSV9MdFprRDA0a1Vj0gHTAUFVX3lxTE92dHZBcXVjbFVkX2JodUN4VEEtTkpBOFhCMlpBYWF0YWpKazFYYVNpNzVEb3YzcW5iUFdpNXpwNVZ2cXZiTGVvYlh6VEN3a1pHRmVtQ2YzWDdHbGQxOWJQeGFaX090Zno3ODJ5VmpJd1llQkJIS3F6RXo5ZUlobm85emRQSGcyQ09ONUlzVzYxR1dZTDJSc0dTOFpFQkduN1RDUFoydUp3Y3VWdll3dGwxaEJSdGdnNDJCVjNtOHpnbW5YcmZULW5JX0x0WmtEMDRrVWM?oc=5"
-  },
-  {
-   "titulo": "Tras calificación de Fitch sobre Colombia, MinHacienda dice que reforma tributaria es indispensable",
-   "fuente": "Caracol Radio",
-   "fecha": "2026-12-11",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNXNQb2MxR25fVVNRcXgwc05CdTNIbVpVNjFfLVZHTGowQjVKYS1NMExfOTYtMkQtdXFjYWZNYlYtUkVLblQtZ2FzdGNUeTNtYm51NWlHam1CRjlVTDJfWGlvQ29FbS03WkRNelVfODdvTnpNQnJ2bVNkcHd0dTY2NGZYYVA5VnR6ZERMZHhlVzdDYk1HV2RpTUNnYXVZaXFvbG1hM181VDVMa3R5TUxqWjBoUzNkQ2puTFBWLVdHSmIxclh1SW1LSTVkTDFpUdIB4gFBVV95cUxQRFJ1RFFvN3A2RW5sa3RBbW5iZlI0bVp0LWpvYWdZQlFrZ3FtVnJ1cHZfSnQ4Y2NELUN5OUxlX3Z3Tmk3d3ZuMUg2Q19XdEZZQ0pKaTYwU0VpaUpTSFVfZnd4VVNPYXFaWVd4OVpicGtjZmpCSGJ4eFpiTnM4XzBvWEg0SHZrODhFeG5NY09LeUhJVEdkekZBMzhjdlhWNFBtTlczSTRrNHNqaFFtckxVcnVUbDkxZGhYVEdRQnJDcTlocEYwWm1zUXFWSzlyV00yNXZqTUNFNlFNbEp3WndIRWh3?oc=5"
-  },
-  {
-   "titulo": "Dólar hoy en Colombia: cotización de cierre del 11 de diciembre",
-   "fuente": "Infobae",
-   "fecha": "2026-12-11",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTVZEd0pFMXdia0lNZWczOV80V1pUVEJBYmNpajdrX0JUWHhLMnJUZzJOVWI1dTc0V3ViZXhCY1dETVFNMHBENTM0Q1B2cWFqdUNqdDJ2eXIyeXV0OWotNWRxbkRYWGRFWVVWbnNfNlFIeTVFZ0d4Y1FjOURXLVhNTDJWc3psdWpCekV1US1nYndWNzUyYUMzQlFRdHpFRWxPdll3NHFMNzZDZ1HSAcYBQVVfeXFMTTd0dFFGMlpSZlpxWEZ2T1dBdEUtSWdvWnk1Mk5yWjR5OHRrcEIxNkQ1eHl0aXR6c1plM0VmNFEyVElpT290Rkx1NnRoc3NIalBNRDBmLWEwdzNqMzBYTXExb3R4TUl4ZWNRSnZVcl9hOVdFcS13TnF4WmdwSmZKNDMxOEY2ZkJyZFZYVXZXTlZnck43U0I4cVhYX01uY1c3M0hRSDY1MnBaMHRRUmdDYjJ2RzlqeC1FbmZ0MmYyM0xrWGxwNGx3?oc=5"
-  },
-  {
-   "titulo": "Minhacienda presiona al Congreso para aprobar la Ley de Rescate ante el deterioro de las cuentas públicas",
-   "fuente": "Portafolio.co",
-   "fecha": "2026-12-11",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPenlUbjRySnRlM0w5LWJUTS1fVWpUSGU0ZUQ4OUJhdEZ4Tk1aNEZPekNSSnE5MkZPOTBrWFVMRC1UV2lpUjMtUWNnaFdwRmJFTkwwZXFKVzNzSDhpWWFPZU9MQnRIaGs1amFQN0MyaFRSV2JzSTVfcThoNTcwcUlQMktUMzg3M0dobVU4LV9KNFlFdUZ6aV84X0Y5RWVaRmZrc2ZCNzQ3NjlhUzhBd2w0dk1tTDdoZl9IQ29iTFVOdGtzVWtQa3dfQ0tlalN3aFV6T3ZiNklIU1JGR0NfdThURNIB5gFBVV95cUxNVW90M0pPWXowVHV2QVFBdjRvTnh5NFQwWUxVeExwcXRnVF9CbUNBUExsMGZEME1sMTJNakx6OFYzNVU4SEZXS1hiVmpKRWpGTWFNbnpDc3N1aVZoWTlXZWtrOUtWc1B1ekltZTU2Smk2cFByMHAyUmhTU2tPZzM1R3BLTkJqYTFqT2Fkc252WUhNd1B0eU5sTlYtQVBhY3NVcXFrQnNnRkNUV254SmR3QnhOMlJpam14OU8weloyajJIUnZaU0FyQ0hGVWwzcEJaYk5JMlFoNzktVmtvQXhBWS1hYmdhUQ?oc=5"
   },
   {
    "titulo": "Wall Street busca nuevas ganancias con derivados cripto vinculados a acciones, petróleo y oro",
@@ -148,6 +148,13 @@
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTjVDa2JMSDAyaHlqZWh2dDdUZ05DakRVUFU3RmxXSmdvc2FSNFk1WTdaZ3piMEFxRHV5Z2FOalpPQzlQNTNCUl9TbWdxd2VmMU9haHA0M09IbmdGaER5TmdVZW1ZRmhJUnVjSVRHTVdXdl9IU1JWTEhyaV9iZlBlX2pHZkZodw?oc=5"
   },
   {
+   "titulo": "Valor del petróleo cae tras llegada de nuevo primer ministro de Israel",
+   "fuente": "Caracol Radio",
+   "fecha": "2026-12-11",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYTRPUERzTXF3UzVhUE0zd1dSQ1BCNWw2SkZpdTRuM2pqY2xKVWc1ZUMyLXpoN0FDWXhhR1ZjR0JVLXVQZkczb1VBaDRCdG9DZllHdFB6S2YxUGZrenV4QnV5QW4yT3d2TERlRU5LUlRWSFZyVmJ4Smd1c05GWmlxZHpsU001THpXYU12eHIwVlg1enZmRzl0RExHQzUtcXR5SFNiN08xWmbSAbwBQVVfeXFMTUhvTm52Ui01VU9qNmxxX25ESXpkaUdobV9lSUFVMjdtUms4bElkbE1ZSnFNUWI0VTVsTFJPM1BsNGVGUWtENzgwa21oaG81RVNXWDZLRkhNUkNTNW9KNDFwQVdaRWsyQ0RJd19GOW1mUTlZTUVPczhRVVpOOUNaZUpLVXBLQklPUXAxOFEtYTZ1WEljeUxZSzk5OVhUS0xWVUlLOTRkTmxqWEpSdkhwNTJZS01NU09TM2NsTUI?oc=5"
+  },
+  {
    "titulo": "Nasdaq sube 1.1% con el rebote tecnológico y el desplome del petróleo; Dow Jones cede 0.3% y S&P 500 gana 0.3%, pero la semana termina en rojo",
    "fuente": "El Tiempo Latino",
    "fecha": "2026-12-11",
@@ -160,13 +167,6 @@
    "fecha": "2026-12-11",
    "ambito": "Mundo",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT0VEdFlVa2J0MHhXOHlLUHYyVU1Zdmc0UUdqRkFlZm9fWWMxQ1Y1U05zVW03cHZUbUR2LVBzZDJfSlNIdWphek5uR29mdWpuMV91SExEcHp4TDhoT2FDV2lQT0JEV2s1X2p3UjdHUm1QOWN5eXZIZGMySDZKMklGeHpJTFU2bENfek5IeGcxMm1lVHQ2Zkx2UDB5OVRuTUNyV2lEUThHSFRtNDVMWHJFYmRlRGnSAboBQVVfeXFMTkdIc3Y5c1FZVWJXNDI5RG5VRDhZQ1JIUFZVQ2hLMVpXSlN5RlhIV0hxbnFFMDhrbWlBY1o1LUpMb29hYVlqb0JPc28xbEx4eHN2czZRdEE3MnhDOUF5dmw3S1l3VXU2a1JNY2ZiVV9peEVXSVhIdTRKT3RKMnRKSG9TUllha2dVY0pqdWkwNk9TT1dfd3RGUUk1d19CQ1hMeEdqSmFDOGtBRmVHclk1eWFoYjJ1REJ1X1ZR?oc=5"
-  },
-  {
-   "titulo": "Wall Street se recupera ya que la caída del precio del petróleo impulsa el repunte de la IA • Mercados",
-   "fuente": "Forbes México",
-   "fecha": "2026-12-11",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSWphTVM5cjJLN2dlaVdUSEFtS3g5OFNCaWhEZTZ4Z2pOM3lJYmo1WVFCUU5pQlJMQkhERTk0dUJkTHFiVlpKcTdTLTU1Zk45UldLbFBaNE5vYXlPNHZyTmp2YzR6cGVFTmQtNGpRb2EwQS1rR0VjTWo3ajBiRS1yb2FlVGp5YnVxWWExR3RVN0hBZzliZ0hXaEptZ05acWdMNGlYNFZLeFZ5X05SZmRCQ2dyZjM?oc=5"
   }
  ],
  "tes": {
