@@ -24,13 +24,13 @@
   {
    "id": "fed",
    "nombre": "Tasa Fed",
-   "valor": 3.875,
+   "valor": 4.125,
    "unidad": "rango",
-   "fecha": "2026-12-09",
+   "fecha": "2026-12-11",
    "detalle": "Rango objetivo de fondos federales",
    "fuente": "FRED (Fed de San Luis)",
    "url": "https://fred.stlouisfed.org/series/DFEDTARU",
-   "texto": "3,75 – 4,00 %"
+   "texto": "4,00 – 4,25 %"
   },
   {
    "id": "desCol",
@@ -75,98 +75,98 @@
   {
    "id": "usdcop",
    "nombre": "USD/COP spot",
-   "valor": 3531.01,
+   "valor": 3483.35,
    "unidad": "cop",
    "fecha": "2026-12-11",
-   "detalle": "Precio del dólar en el mercado (último dato); −99,88 frente a la TRM",
+   "detalle": "Precio del dólar en el mercado (último dato); −147,54 frente a la TRM",
    "fuente": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/COP=X/"
   }
  ],
  "noticias": [
   {
-   "titulo": "La Fed anticipa más alzas en 2027: así podría afectar al dólar, las tasas y la economía colombiana",
+   "titulo": "MinHacienda pide al Congreso aprobar Ley de Rescate y advierte qué pasaría si se hunde: “Acercaría la economía al abismo”",
+   "fuente": "Revista Semana",
+   "fecha": "2026-12-12",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxONVkzb0Zrd3ZIR29jTHBDUlIyR1Q3dllUZG5xTXBsWFZYRThwMWw1ZXdScFBDb2tfcHRvRk1MMi1fOV9ScTZpaTRSb0lKU3I5OFoyanhoUzFYbUc3NC1BN0RvaXM5R0IwcXgxTnVOcFpWRlREWFJwNTZmSDFZYWI0clRKcjI1VVpCS1lCVUlxdFNPT3ZUUVhfd04td3pfZFhIQ0ltSWtsXzVJbkk0YWEzdVRaX1JXeU9UUHVpQUJSU1VZb1dTZERKcWtMMllkeUptQWhPcy1iOXFTV24xQWc1ZUtTT3ctQnlwekFkWVd1ejQyMDB2RTZXdHp2dWZsRnI1b1BYU3dSbGxHVTF3Y0HSAZMCQVVfeXFMUGtqZWwyc0pGSXprMmpyeFhyRHRobzlhdHNYa3g5dGVXdlhqRTZuY0lSX0QtZVh3emNPamROTFFwQThuWDZkOUp1ZXVOQ203TmV3eGdIdUFSNDdVN3p0SFBEYVREV255LTZidGtxYnR6cmktSmRGVXptLTNYNzB0TGUwV2VUQnFscmNaUEZFZWl5eVRpQ0NraHdqNFV1ODkwUTNqWGZCWEJIcWVnWjYwSmRKU3drazgzR1lndUYyWnZhU2ZJZlZFcUt1TDZOa1FqaTg1VWNob1VTR0k2cHJaMWZOT3N4Y3NTNXVxMml2X1Y0ekVMNWpSMmFZcE9QaVpRalFNZmh6R2xBUVhyd3dDbzh0LXM?oc=5"
+  },
+  {
+   "titulo": "La Ley de Rescate es la respuesta al 'mayor desequilibrio fiscal de la historia moderna' que confirma Fitch, afirma el ministerio de Hacienda",
+   "fuente": "El Tiempo",
+   "fecha": "2026-12-11",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQcUVWVjhTMTVtWjhSZ05vblVybmtZVlhSNkdiNG44RWFJVElSSkFfUERqWTJJcE9RWE9BcEtIZndaZ09ua2VtRmkyV2Y5VHhMVk8yYXI2ZHgwOEdoT3BVTDQxdWxxeDBscTBuSVhXclVuZVJyRXNyUXQzRDJHdzBGNjhTdk5xV1JuX1V2NXFjcFQwalh0UU1yNllHaXBfQ1hkbXFLcWhxclFQQ01EYU5zUXE5dUthTjR6V2NzZUU4WTNSNWRjTmdNUThZNmh2cThiZTAwbHVzTTNfOGo2ektreXRIM3h3djRxVXVCbFlkczJDMWdIdG9ROTdxaTRJWVowbkc1WmZWVUxxazJz0gGSAkFVX3lxTE44S1VxX3E5LXNXVTlrdjdvdlc3LUI0TEtqRVNuVGhLLUhPOG9zN1NxVkdDTTRJQjNjTV9GYTZTR2VsV0VMMW0waks1YlhHaTlmdDgyNWVJSVV5TnN5LWhDa2RKemM0RmFRTFVCUE9iZWVReUFicV9EYnBqMFFadUY2WXVqcl83UHJpc01jVEdhbV9tdzJWR2RIRGxwdDZWcHNrc05JclRvUHJybkRldGhMQ0UxQmpxd2w0TThwV25VeEtDSWpuN21WcjBHUGR1bDVKRkFNS1RzWmFIS1hkUmpxS2ZBNDI0RkU0eVQ3d28zMjN2a3VNMFlIMUQ4bGlYS3R1RFZxS09SZk1kbWdiaVdZc2c?oc=5"
+  },
+  {
+   "titulo": "Divisas de América Latina recuperan terreno tras la caída del dólar y el petróleo",
    "fuente": "Bloomberg Línea",
    "fecha": "2026-12-11",
    "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNOXcxUFNSbVNUT0gyNjU3R3pzb3NHNXd0aGVxWEVGVmtuT0FFWkd5bzdkcUxGalBLZnJoZndMOHBudGl0X2R1UEhXVmJmeGRLajdZZVVESVFvR3ZIVjc4bXdGVl9uQU4yR2hNZzk3TkFNMW5Fbl9KS0RMQUhnck5xZklMNS1BSkJ2LVBvZGh4NUpkc3M0Q0hlZ0hvRGRjZG5yeFFJUnZtRFd5MVg0cWszM2NCcE1QNUVDQmpNVFhKUGFIN3BHSG84OG5WU09rOWhuc1Vwd0h6ZVFEWTF1dUxIMUZoVWNsQdIB-gFBVV95cUxNNVY3SkZqbk9QSFVCU2w0Vk85TW1pMWtGc0JBU0FxWE8xOFlLTDlCUnE4dWJIRXh0MjJLZEhMQVZ3M3ZCT0tDTWlzMnBGWlFDSUcxY2xnSGVvRi1ObFBFRTNTcnpsbGVTWXZHRmRiRkVzQlo0TkJGbzVGUDFmRkJXc3lfVGhib3JaZE52R3BsY1BnMG9ZWWcxWlJhcE56bDZKbVpVMEgzY2xiV0NERVRpU2N5RnItM3g2cEVkWi03N0otejMyM0hyb3VwblctcUJkeFNRMDV6eS1oc0ZpWC1kRU5KaUZaUWpEZjNmREh2RXZxUXVMRkc3a3NB?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdnR2QXF1Y2xVZF9iaHVDeFRBLU5KQThYQjJaQWFhdGFqSmsxWGFTaTc1RG92M3FuYlBXaTV6cDVWdnF2Ykxlb2JYelRDd2taR0ZlbUNmM1g3R2xkMTliUHhhWl9PdGZ6NzgyeVZqSXdZZUJCSEtxekV6OWVJaG5vOXpkUEhnMkNPTjVJc1c2MUdXWUwyUnNHUzhaRUJHbjdUQ1BaMnVKd2N1VnZZd3RsMWhCUnRnZzQyQlYzbTh6Z21uWHJmVC1uSV9MdFprRDA0a1Vj0gHTAUFVX3lxTE92dHZBcXVjbFVkX2JodUN4VEEtTkpBOFhCMlpBYWF0YWpKazFYYVNpNzVEb3YzcW5iUFdpNXpwNVZ2cXZiTGVvYlh6VEN3a1pHRmVtQ2YzWDdHbGQxOWJQeGFaX090Zno3ODJ5VmpJd1llQkJIS3F6RXo5ZUlobm85emRQSGcyQ09ONUlzVzYxR1dZTDJSc0dTOFpFQkduN1RDUFoydUp3Y3VWdll3dGwxaEJSdGdnNDJCVjNtOHpnbW5YcmZULW5JX0x0WmtEMDRrVWM?oc=5"
   },
   {
-   "titulo": "Galán propone acudir a Estados Unidos para enfrentar presión fiscal y reducir dependencia de nuevas tributarias",
+   "titulo": "Tras calificación de Fitch sobre Colombia, MinHacienda dice que reforma tributaria es indispensable",
+   "fuente": "Caracol Radio",
+   "fecha": "2026-12-11",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNXNQb2MxR25fVVNRcXgwc05CdTNIbVpVNjFfLVZHTGowQjVKYS1NMExfOTYtMkQtdXFjYWZNYlYtUkVLblQtZ2FzdGNUeTNtYm51NWlHam1CRjlVTDJfWGlvQ29FbS03WkRNelVfODdvTnpNQnJ2bVNkcHd0dTY2NGZYYVA5VnR6ZERMZHhlVzdDYk1HV2RpTUNnYXVZaXFvbG1hM181VDVMa3R5TUxqWjBoUzNkQ2puTFBWLVdHSmIxclh1SW1LSTVkTDFpUdIB4gFBVV95cUxQRFJ1RFFvN3A2RW5sa3RBbW5iZlI0bVp0LWpvYWdZQlFrZ3FtVnJ1cHZfSnQ4Y2NELUN5OUxlX3Z3Tmk3d3ZuMUg2Q19XdEZZQ0pKaTYwU0VpaUpTSFVfZnd4VVNPYXFaWVd4OVpicGtjZmpCSGJ4eFpiTnM4XzBvWEg0SHZrODhFeG5NY09LeUhJVEdkekZBMzhjdlhWNFBtTlczSTRrNHNqaFFtckxVcnVUbDkxZGhYVEdRQnJDcTlocEYwWm1zUXFWSzlyV00yNXZqTUNFNlFNbEp3WndIRWh3?oc=5"
+  },
+  {
+   "titulo": "Dólar hoy en Colombia: cotización de cierre del 11 de diciembre",
    "fuente": "Infobae",
    "fecha": "2026-12-11",
    "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPN2JBRF95cVAyZlNWcXRielowVU1yOFkwTnhxY2steE1nai15ZFFJYzhfaHFONXVscUZEUEFNRlhLUlRJX1ozRElPX1RZMWNpa1NRODRfT1JxRVhpN3BlY0l5ZzhoZWFZa2ZqbEMtM1F3ZmdPWGRLSGVMa2gwRTBoME1KOEIwejBrd0JLMGUxRGpob0JKNHBMQTBFWnh2LXpoWUZ0dG5LQzBSbkZacndvc0EySFM5MFdER2t1NWk1QzNFbFlMbXNmSFVycU1vay1pUWsyVFBSMk9aaVk0UkVtOVBfMlA0dEN1ZlVZMdIBhwJBVV95cUxOM19rNFAtRklqd3gybUh0MkpWRkJVellGT19xQUtwcmVlTTNudnZMRTd4MUw4eGpxYW96RTlSclc3SXNFeVg4eXhJSGhFSUh2VU8xY0N0RDQzdkFIamN3aTZEcG1ieUI0djlKOGxXYjNOQXc2U0xMdjBsaGtXY2RJTzY5a0xDT2lLejJnYlJTbWR2dWJzQmNCaDZzR3dpQS1maFBpa0F6TnJNRkNqZ2VONWY1Z1BLcWR6WnJmcU5aelhyVUp3TEZCa1ZVSFRKTlhUeEFfUFhGdWxZQlVkVEdqb1VycnJQUWxPaFZJTTB1UFVleXA5UVlWTGJoRVV1R00tNXpEb2ZpUQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTVZEd0pFMXdia0lNZWczOV80V1pUVEJBYmNpajdrX0JUWHhLMnJUZzJOVWI1dTc0V3ViZXhCY1dETVFNMHBENTM0Q1B2cWFqdUNqdDJ2eXIyeXV0OWotNWRxbkRYWGRFWVVWbnNfNlFIeTVFZ0d4Y1FjOURXLVhNTDJWc3psdWpCekV1US1nYndWNzUyYUMzQlFRdHpFRWxPdll3NHFMNzZDZ1HSAcYBQVVfeXFMTTd0dFFGMlpSZlpxWEZ2T1dBdEUtSWdvWnk1Mk5yWjR5OHRrcEIxNkQ1eHl0aXR6c1plM0VmNFEyVElpT290Rkx1NnRoc3NIalBNRDBmLWEwdzNqMzBYTXExb3R4TUl4ZWNRSnZVcl9hOVdFcS13TnF4WmdwSmZKNDMxOEY2ZkJyZFZYVXZXTlZnck43U0I4cVhYX01uY1c3M0hRSDY1MnBaMHRRUmdDYjJ2RzlqeC1FbmZ0MmYyM0xrWGxwNGx3?oc=5"
   },
   {
-   "titulo": "La deuda externa de Colombia llegó a USD 252.902 millones en septiembre",
-   "fuente": "El Espectador",
-   "fecha": "2026-12-11",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxON1B4SXZQeTVDN2JTbVB3aFMwSHB5OHJDRy1GWWZuYmd2akZYN09CSmxOUFVSSHhKbEhEYi0wLVlYc1gtZHFjNFRIX2ZoRlBLMG1TTWV4VnFmbVlYcmZMYTRfdFgtYWtyczdpNUZuSkowRkUzWW4yc3R0aUFCeV9WRjhhbFFoNTBDbHQ5a3JieGgyOE1qRFV1b3FDb1RZVmJJU0QtNVRCLXZYQ2FsTkZfY3pScmZkaDN6UzhOcXFDSVg4UdIB1gFBVV95cUxPWG5uSFJ2eHo5X0hGbjRxZTYzUThpUXpDdWNwV09RSDVIWkJfS1JwODd0NGw3LXR3bzR0U0piMzIyUjU5UTVtelFHdVllc3oyYTJUZ0NPbXZwck16Y3R6alRweVJLNVBLU1BmLUFlc3UtZEVweVNOZ2RfZnV4WlRBc2ZhZ19FUjBkQXdza3VPVXFIbUlHY0JqTTdmVGxkM0V4eThmN2lpYkR3SW9YbV9WM1B5eFByT2RrbXVWYVAyY0NKeHU2aGc3UFI2MlA2SlpVTWd4MVdB?oc=5"
-  },
-  {
-   "titulo": "Ministerio de Hacienda acelera acuerdos con partidos para sacar adelante la Ley de Rescate Económico",
+   "titulo": "Minhacienda presiona al Congreso para aprobar la Ley de Rescate ante el deterioro de las cuentas públicas",
    "fuente": "Portafolio.co",
    "fecha": "2026-12-11",
    "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPN1pQbjB5WU0wbDBfX2J0TVIyUFlTU1dSRkU0YUxvZzlIRVJwTnhncnFuWWlCSGV2ZmdsWXBqTkFfdWVsVnBzWTlpTEpDSHZoNmtUaXJiQ19ETjBvWEtPNWV1MUtOLW0tcTBlcTE5a2pGOHhRUk91clBULURTbzJxbkZfelVudzFiNnRMWUFJQUV6R2pTQmJnNW5namJMX29FVVAyWDcxQlU4LTg3REROU2xuelJCTWFSa2E3TUV0U2stb3BYOE1PSktpZEtZWjI0cTFOdG9FZTJMYTN5T3Vtc2FiLW54d9IB6wFBVV95cUxQd2luTjNCV0sxem83Qk0zUHlvSjhldFZTZ2ZlQ2tjaWpCekdCZXRpWEg0cV9DLVJtMXh5SmZ4dkVVa0d2T3NkaUZVbDV0cVkxODlUMHpTN2lHVkJHaEFYb19KX2dmOXczeS15RF9vS3dnYzc3bnlVZU1xbmdNRUcxOEVhOWgxbEUtaFZseExvZXlna2paM1I1NzVxaUo5RTdFUURGUm1sWkgyRGFlVTItaHM0TU1CVkZhS3hNY0ZoNmZjZXlDSkhKZnNzNHdOOFlGMzJhWjA4NGVlRFJ2UlNnZl9yMWpMd2FZYkow?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPenlUbjRySnRlM0w5LWJUTS1fVWpUSGU0ZUQ4OUJhdEZ4Tk1aNEZPekNSSnE5MkZPOTBrWFVMRC1UV2lpUjMtUWNnaFdwRmJFTkwwZXFKVzNzSDhpWWFPZU9MQnRIaGs1amFQN0MyaFRSV2JzSTVfcThoNTcwcUlQMktUMzg3M0dobVU4LV9KNFlFdUZ6aV84X0Y5RWVaRmZrc2ZCNzQ3NjlhUzhBd2w0dk1tTDdoZl9IQ29iTFVOdGtzVWtQa3dfQ0tlalN3aFV6T3ZiNklIU1JGR0NfdThURNIB5gFBVV95cUxNVW90M0pPWXowVHV2QVFBdjRvTnh5NFQwWUxVeExwcXRnVF9CbUNBUExsMGZEME1sMTJNakx6OFYzNVU4SEZXS1hiVmpKRWpGTWFNbnpDc3N1aVZoWTlXZWtrOUtWc1B1ekltZTU2Smk2cFByMHAyUmhTU2tPZzM1R3BLTkJqYTFqT2Fkc252WUhNd1B0eU5sTlYtQVBhY3NVcXFrQnNnRkNUV254SmR3QnhOMlJpam14OU8weloyajJIUnZaU0FyQ0hGVWwzcEJaYk5JMlFoNzktVmtvQXhBWS1hYmdhUQ?oc=5"
   },
   {
-   "titulo": "“No se soluciona con reformas tributarias cada 18 meses”: el llamado de Juan Manuel Galán a Abelardo De La Espriella",
-   "fuente": "Revista Semana",
-   "fecha": "2026-12-11",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNb1dIQ0dBRTFJalZ6Mm5yUXdPQ2NMLThMY29yMXFiYXJ0Zm5pQ1l1elJ3RFQ2MmdfTUh1YjhQbFRxTmVGckZJM3ZZYWVHZ3lpQzN6S1BjZUE0cElFX2k5ZTNxcjJJdE52dEk3cTZEanB1RmxCZ0VmdVNNODlaX095M203SjB2YVRwM1JQWDROSVNPN0dDU3N4LXZNQjZYbE0wUDhKSUN0YjF0clM3REV3QUFkSW1iRGViem56cUN1TU1CbWFlbkM5UUNHMkFDNWFYeHF0VFNidnhhN2lhSGFhR3JnS0FpM3FYMnlmSktueUZJU3Z0eWI1VDFsTFVBTGZ3RWk2SzYxa9IBjAJBVV95cUxPZXphdlpRQ010V0dtR3dseGtuT29KZnRTOHVoeDNlcnhJSElUV1lCS2dZeVBJMEl5WDVZTUVBTWJtN2dTT1hJVTZfZ3lOOGtQNy1vajNIMklFdGlKLUdmd21XcThlUEVPRHdLb19WTEdKdjdaV0x6SVRlQzdTMDZ0WndlNUoxLV9zTVBST2xBSVIxX01oZHV4MXhTaHcydE1yb01CSXZheHJLcEVSOVJEWU13Nm1jeU1oTzB2MFpmell0YzdZV1pzbWh3d2FVREdEOFJ5M3JPckRPZHg3UVllXzU0SjVnRFdXZHBNSTVNOWJpU3IxZ1lBZFdDLW9ldkE1MDBhSFdZZVoyQTlt?oc=5"
-  },
-  {
-   "titulo": "Precio del dólar en Colombia: volvió a subir, se puso más caro y así se compra y vende el 10 de diciembre de 2026 en las casas de cambio",
-   "fuente": "Infobae",
-   "fecha": "2026-12-10",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOY1VWNmk5WUdBcVliMldGVWRSYTRESGNidGNvdXlFYzBkYm02aVktWUtvNkdxTWxCcVZfa1hZeFBLVkVnRDBvbS1vWW84ZHlCRWZzV1EzTlNQWVZvUHlPRlhIVVk5cnBVNW1pOXZQbW1OMmpWN3ZRcHVmcGkzVkFITmRjOTU1WWhGMjRTM1MyVXAzS2I0aEQtUHp2empjblRZYUdJcllRc2ZuZnB6YVA4T2w4dlBDLTh6S0HSAdQBQVVfeXFMUFpmS1FldFZ3bXVQLXZ0Qi1XSDdQeE1COGppdmt4cm5XR2xPc0syMXZzb3JiN1lLMENjd0hoTFFEbmZ0ejlPOUtrb05XaTRFcDJpUHNSTWJLQTVkOEdLZ0g0QVA5YWdXaXdqNGwwVTMtV0o3WlJfcmx4dVRWcTZxVVlhZEM3UWt3V1RCaVhVYWVBTkxLUlNkMi1DYklSUkFOeGhoU05PaTR6Yi1YaUFaaHZmYkp6UWF5Mk9Ia1puN05zcXdhNTBialBOMWlLVVMwMHlKRzM?oc=5"
-  },
-  {
-   "titulo": "Comisión de Valores y Bolsa propone flexibilizar reglas de Wall Street para conservar mensajes de WhatsApp",
+   "titulo": "Wall Street busca nuevas ganancias con derivados cripto vinculados a acciones, petróleo y oro",
    "fuente": "Bloomberg Línea",
-   "fecha": "2026-12-11",
+   "fecha": "2026-12-12",
    "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQ1NvRFYtWTc2R3J3ajlhMHJSN1lDazFMSS1MQ2RlZndpbUZyNVp1MTF6OUJUalNBSDJMOG14Q283Nlp6NXRsN2NRbGZmb0JyNEo5UHJ0MjBVVnk4czc5ci1BaW0tcHVoMW55MWNFLWFvOEstcGlMWmQxZHVFMjl5OERPczRLYmIxemdlT09RSFNXQU5CU0pRY0F4cE5aQXVfc0EzQ09oN05jczJMU2tZbTBBLV85SVRxNFc2YjVyUkUyakJvdEkzSU1EQUlXYUptT3pPeVZ1NHBvdG5PWUhicNIB9AFBVV95cUxOd0pPNjdqZEp6LVJXUXlvRkFwTWZqQ3M5eWI2d1Mwb1NIQkNWQjVkdHNjdkVLOS1XTUptSlJLbVREeEIxVWJTZnJhcTVfZHlxaTVxSkNpRFRvcEhnYzJFUW02cWhSaUJTWV95dzVRMi1BNVh1TWRlS0JkczdVcVhZdTFQaDF2OWJERDhLYUtadWdUVUFaM3dwanpGbjhWOTN2NFlrZXk1dm5BbUhMNU5NX0cxd3pWbTFkZWZHdXJlR2lSMG9yMVg3NzN4NHc0dl9lWXZER1lUN2JqMnFOYkRSeVBqeHViNE1qYjJORDNEaUNFbXQ3?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQmZWOGdGVzVSX2g2QnFQZ01aWnFiNUhFekpfSG5sOENaNjZwM0Fwa3VkWmhtWFNvcWVIalZuZjhTdFNRMlExYlBwTFJ6QkY4N0JKNm8wMFA3dUdxZXZ5MThwRjZfeTRja0xTNTN3ZFZlVFlKWC1XRUloek1nQ2N0TnlaODJVX3pUdlFySmNDaFRTZUhHY2tubXNYaFpUbmg3dUZBVnA2VGhlTHJlMng4aVFBcEpjMHFXR1ZTYXV1VlZuNW0xbzRzTWVjRdIB3wFBVV95cUxORW9VTTd4a3dyamkxX2FuWjd1UlFJcnRVaHpPOFMwdTMwT2M0eTNieHV3N0JXOHFZdE9NT28xYno4aldUek9hZUpiNFZFemo4dkNjTHpYV1I3X24yX251NzBhU1B5WDdnMVNfOGlzTzBWWFIxb05maVRpZW9NRW1tQUNLbEV1d1VIZGtzOXIyQXR3TXMwNVk2UWhvaGRZS0pJVkE1QXRGOERWRzNpQmFwUFZIdGxFYmZyZVlCVjFJZXp2ZHNvZ3dBMlBQM0g1OU4zTGRoRU4wWXhhTDdUamxz?oc=5"
   },
   {
-   "titulo": "Fed pinta Wall Street de rojo: Escenario de tasas elevadas ‘tira’ a las bolsas a nivel global",
-   "fuente": "El Financiero",
-   "fecha": "2026-12-11",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdkpPNmk5Q2RrbGtvcThUWFlXT0ZQTFIxd3RVeXZ0d1ROeU1lLThfWWFsU0hETzByNVNOcG9iTmk2di04SDZKa3Vwd2g1UFd0RlhsWkpiNjZjVTZRejRHNURiU2RJRGJKdHkzejBjMU84UGRQWldoUHphN2JDRnlMQWUwRzA0TkM4WGp5Vjl2eXVVaTlsdWp6OURadHk0cWtxNVE0Vm9KWnIyTGpiSEN0ZGVEdm5OdkdjNC1oTkFOTU1JRXo2Z3RQTExWaWFpa3JnY1BmOHo0N1U1cjQ?oc=5"
-  },
-  {
-   "titulo": "La geopolítica y la economía desinflan el precio del petróleo",
+   "titulo": "La rentabilidad de los bonos que gobierna el mundo",
    "fuente": "Expansión",
    "fecha": "2026-12-11",
    "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQc1pBSHU3bEZjazFMY3lneFNYNFBSZjByTHUyRktPN2MxdENkbTRkN3hld1VtdzNRcVJHV3pXSU5RZnNGZ0xOdWR6N3E1S1FnXzVFQUdQWlA5aWtRZi0wRUVyU3dvUmwwa1hrTnFKQ3VONFhVMkkxTjg2QnRRbXJrSVJ0cUY4ZzlqdFpVMGNab0V5SFJOOWhYT9IBmAFBVV95cUxNbUxMTVg4SHBBRlNqQzhjY2RWX0dvOTN2TXFITHpGbEhrei1hSE45NTJBbDUxdHBlb0xzZGsxNUxsRnZycWtKZjRwZHRMZE0yeWFROTBaNHh2cmhaWXl6eFRVUXJUajhFcm5DQUxrLWVjWXdNUlBoVE5wcm9TODdVbkVRU3BBWDRxR2RnMXpQX0J3M29hazluVA?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeXlrS21oN0w0TnZEeGYwTnNsUVlNTTVyNTcwLXB5bjZ4WXpXU1lpNVdWRnItUzVna2k1SFZRZC01N0NLTnNZdzZEcmxjNEx5bVZNZHV0ZUxPUUVCbTZrcHFTRm9hT0NsOUhidlBTaXF6MTQ0c3ZCUlFJaDd3WmlFTmxCbXJWMkdmRm5hQ1RPNUFiYk9ZM0s4RGxlRDktSXVJbXfSAaIBQVVfeXFMTnl5a0ttaDdMNE52RHhmME5zbFFZTU01cjU3MC1weW42eFl6V1NZaTVXVkZyLVM1Z2tpNUhWUWQtNTdDS05zWXc2RHJsYzRMeW1WTWR1dGVMT1FFQm02a3BxU0ZvYU9DbDlIYnZQU2lxejE0NHN2QlJRSWg3d1ppRU5sQm1yVjJHZkZuYUNUTzVBYmJPWTNLOERsZUQ5LUl1SW13?oc=5"
   },
   {
-   "titulo": "El petróleo desinfla su prima de riesgo geopolítica",
-   "fuente": "Expansión",
+   "titulo": "Wall Street cierra una semana turbulenta mientras las tasas de interés y la inquietud por la IA sacuden los mercados",
+   "fuente": "CNN en Español",
    "fecha": "2026-12-11",
    "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb1kxSUxoTy15U3c1TVgzTE4tdFhYZHA2ay0zNG5nTG1kODh3RkF2a1dNR2d2TzdSbWozUEl5NGUyaExNM1VLYlUwVEp6N3BOWlBWTkJ0bEwxU2RkdHVjZDZOUmRIOWZMNmUydzRKNEpiODRSbDI5eU05LWNUU2xwQ1dfV3V5RUJISXF1SGlnMy02eXBGNTZpWlN5OU1qLVpjUDRzNkFNeTBoaG8?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTjVDa2JMSDAyaHlqZWh2dDdUZ05DakRVUFU3RmxXSmdvc2FSNFk1WTdaZ3piMEFxRHV5Z2FOalpPQzlQNTNCUl9TbWdxd2VmMU9haHA0M09IbmdGaER5TmdVZW1ZRmhJUnVjSVRHTVdXdl9IU1JWTEhyaV9iZlBlX2pHZkZodw?oc=5"
   },
   {
-   "titulo": "Las bolsas de Asia se tiñen de rojo tras las caídas de Wall Street entre dudas por la IA",
-   "fuente": "Infobae",
+   "titulo": "Nasdaq sube 1.1% con el rebote tecnológico y el desplome del petróleo; Dow Jones cede 0.3% y S&P 500 gana 0.3%, pero la semana termina en rojo",
+   "fuente": "El Tiempo Latino",
    "fecha": "2026-12-11",
    "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQN0M5M1FzRmV4RkJjU1hoeHhiNzY2M0pCNFRiVlcxeDlJd21YdTJMa2NiYVREYlFIcGdaSVpnRm9oSGhjOWZUYzB3b0RLekZNa0Njcm9ZVFUxLW1TWmUxa0FCbUdNM0I5T3NKLUctc0xFbF9DWnVwZ1M0TXpuNTVlZExrdWMxRWlpeDJkZmdMZk5VeHpVbFZMQjRGdHcwZENTbnMwek1Ca3l2azQySTFTem5UZGlXSWtPNjAxUWhRZjkxNzE2NHg2N3daRElMYjBJNnRPLWNPZVTSAfMBQVVfeXFMTmtFdWZpaEVzR2ZQa05CX1luMWpodEVUX3pGUGF4aktja2Q0Y3lfNy1XZHloYkxrRWd0bUFCVjdGMUlFb0daSzRmOHdlZjJwc3ZSVWswZW16T2Jfb05Xb0tuSXZhXzhlV0EwUW1haHRMRE8yOUFEVVhxSDZUclNIdUFWcDdvTWR0QS1DSlY0VWU2NEhsSTRJakdPRHJ0WFFXOWFNV1NzUV9QdzVGOUc2WmE2QzdieDJxQ3ZvRDhQVmVwOC1TTGhEMXdQOGxHT2ZrcWFTZTdBZ2xZODY0Skw4Uzgya3Bjd1BBNW9mZWZheERqdGlj?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOZTd0bzRNRWhmZXRFRDBBTHdlbTdZMG1xa1dma1MtSDBUbkFwOHJHYlRwU05ZZ19RazREM19tZHQyXzd0Z1prSVBxbmZvLVMtWWVERGQyazllYml2clFqZktoaEg4ZWxUUjljbkpCZ2lReS00cGZLV2VxOVEweEZEUTdOeGViUlJIbllOanhkcFlqTFBsblAxMUp3VzhpZV9ycS16amsyRF9HQkxGeHFCUk5VODFSR2F1SlV5R18ycEIyY0J0Q2xPdG9mZW9hT3A4MGpqRThBUER0RkY0Tk1BdHJOOEk3LTQyUmFFTlFFbVVzczdJSDY1RUMxOFgyUlI4ejdCR19QeGw3RnFQaUpiS0UwYw?oc=5"
   },
   {
-   "titulo": "Warsh ve endurecimiento simultáneo de tasas entre bancos centrales del mundo",
+   "titulo": "Precios del petróleo baja con atención en el nuevo gobierno en Israel",
    "fuente": "El Economista",
    "fecha": "2026-12-11",
    "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeTZqQ2N2WUpiTDN1TndsSHdHdXgxLW54aERmUlg2bE1nTmVYMFRYcjdBNkFNMV9DYW9laHRiZWZPdTFHZUZlSFF2eDh1LWhMZTRVSzRFOWtBTk44bFk4Rkx2TVJWMkpRRlJEUE56UEVrem40SUNwd0FPZkFkWnc0X0ZYQU9nd1FiRFZCb2ppNFZYRGc4LXhwR2xqTUFfZDFzZGVCd3hpdF9FZHhvZEp2MWxDRkk5b2J5Zjl2Q3RhQmxvX2hxQTNiNnV1eVlVZ9IB0wFBVV95cUxQUkdOQThTQVFRR3F3VDJOUUZhTTIybURvZTdrVWwyUHhueUE1YnduMFhadUUwRzBfcGFobHZMVWpGd1ZkZ2lMUmZuNkVuSkx6VUNxTXFZbXNtNHdjNWRUUGd0QVhPd1hsNkhIY1VLa1E1b0tkNDBYVEIzS2V2a3pYdTdJTF9BWm81dTdNelJCbzFkYW44ZFdjSjFCWG05eWFtMGhGRGtxT3lOcjBtOEdqaTQ0N0NlRUJ0T2FWcUpOTkxBOXlCRk9feU96TEtQanFEQmZB?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT0VEdFlVa2J0MHhXOHlLUHYyVU1Zdmc0UUdqRkFlZm9fWWMxQ1Y1U05zVW03cHZUbUR2LVBzZDJfSlNIdWphek5uR29mdWpuMV91SExEcHp4TDhoT2FDV2lQT0JEV2s1X2p3UjdHUm1QOWN5eXZIZGMySDZKMklGeHpJTFU2bENfek5IeGcxMm1lVHQ2Zkx2UDB5OVRuTUNyV2lEUThHSFRtNDVMWHJFYmRlRGnSAboBQVVfeXFMTkdIc3Y5c1FZVWJXNDI5RG5VRDhZQ1JIUFZVQ2hLMVpXSlN5RlhIV0hxbnFFMDhrbWlBY1o1LUpMb29hYVlqb0JPc28xbEx4eHN2czZRdEE3MnhDOUF5dmw3S1l3VXU2a1JNY2ZiVV9peEVXSVhIdTRKT3RKMnRKSG9TUllha2dVY0pqdWkwNk9TT1dfd3RGUUk1d19CQ1hMeEdqSmFDOGtBRmVHclk1eWFoYjJ1REJ1X1ZR?oc=5"
+  },
+  {
+   "titulo": "Wall Street se recupera ya que la caída del precio del petróleo impulsa el repunte de la IA • Mercados",
+   "fuente": "Forbes México",
+   "fecha": "2026-12-11",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSWphTVM5cjJLN2dlaVdUSEFtS3g5OFNCaWhEZTZ4Z2pOM3lJYmo1WVFCUU5pQlJMQkhERTk0dUJkTHFiVlpKcTdTLTU1Zk45UldLbFBaNE5vYXlPNHZyTmp2YzR6cGVFTmQtNGpRb2EwQS1rR0VjTWo3ajBiRS1yb2FlVGp5YnVxWWExR3RVN0hBZzliZ0hXaEptZ05acWdMNGlYNFZLeFZ5X05SZmRCQ2dyZjM?oc=5"
   }
  ],
  "tes": {
