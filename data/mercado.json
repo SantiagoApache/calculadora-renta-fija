@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12",
+ "actualizado": "2026-12-13",
  "indicadores": [
   {
    "id": "trm",
@@ -85,6 +85,13 @@
  ],
  "noticias": [
   {
+   "titulo": "Colombia pierde expectativas de un mayor alivio en las tasas de interés para 2027",
+   "fuente": "Bloomberg Línea",
+   "fecha": "2026-12-13",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMzNaRWpEa1ZEZ0NSczM4N0Jmc21pMjNEdUN2YjdCTFhaUXNQYU41SjduanlxemZEYUtGVFl6R19DNDRmOUM0dzVpNi11QVM3QU5xX042cHRtRE9vTWl5Z3ZhTHN6UWl4RFRlaVhkTHdjVnVyOGJrR3dhMVhXbThYZTBJVEROTVBzS3NtNWlnYUZHNmVIblFKLWZKNGRGUU1SNG9peG9Ob0dVLV9WcjhJU2JFaTEtMUNhX2Yxd1l4TzB6NnN4azJzMEJHY1hfYXJobFHSAeYBQVVfeXFMUE8tMVJGV0haTzRmRVlxVjZ2TWNXR3UtVlBwMnlDTTdLUmZWUl9zLWUtV3hudVdzRURkMU1sMXBrVUJhSHRpWkRGVl93ekZ1a1VBcHoxbFc0Z0tIRFBZRXAxemlUVDFfczZfTEZacFlucHlLSzFRcmtwUENWRHYtaFp0Uy04VVlHLWNmTXF1VWczdVpLWExpSXhZT0EtaEhoS1UzbjBoR1QwWE01cWppQWVQS1ZOa1hZVlpGeHNpbld2ZUxQOTNzRm43RGpzSWY5Z3BMdzhwVnY3UTJtTE5fX1pMSXEtZ3c?oc=5"
+  },
+  {
    "titulo": "Por qué la vida se encareció en noviembre: estos son los factores que explicaron la infación de 6,62%",
    "fuente": "Portafolio.co",
    "fecha": "2026-12-12",
@@ -113,18 +120,11 @@
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdU5ZTnRqVkN0NVZyVDZrdkdCQUMxRmhvcVd0ckprTHdPdDN1eVVyX1Fwb09QaW5aNy1lNDlJN0VLZ2NUV2Zfb0RzSFRJNFlhU3dUSjFIRmlYV0lSc0FzUkFrNlFfLTZDdUYxaXBFbVlYVFJYbUtRYkpEZEFlYWVlSlQ0cjM2MFZGeXhyX0RpaDBIeHRhVGVlZ1l4VTJKUDRFWlZFUFRhaG_SAbwBQVVfeXFMTkhVSG16eFI5Q3gyMDlsblBaVUlIUGdQSWxnS0R6M3pzbHg5U0JHdjRCRHRrMGdIOHhuR0FKdkVianhkRXo3cnBnMUZpeEF0eXpPLUs1U0JMQlgwNG9pQWRSYkpmMEM5dmFzSXNYSU9rQVBFNklzZTZTa1l0VDg2bnpkUGFvRjFYdV9mRzRLNGplV3FtQW1mY2tJZkRsQU9oOUV0N1RZQkItY3lSaHlPQ2ZyQnkzd0MxdmtxdW4?oc=5"
   },
   {
-   "titulo": "El precio del dólar en Colombia bajó $16 durante la semana y se ubicó por arriba de los $3.500",
-   "fuente": "Portafolio.co",
+   "titulo": "Salario mínimo 2027: trabajadores ganarían solo $2.266 más en poder adquisitivo con propuesta de los empresarios, según análisis",
+   "fuente": "Infobae",
    "fecha": "2026-12-12",
    "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZkhCRERqSmdETk50QkdRVUMwcFdVR19SUHRIeUllUjlfUGpZTXl6bDhMRzc3Ni14VUxQRHlQVE9NcHhfdDB0bWlPU3p2UTU1TVJKQmx2emdGMGVMNEZyNHJyQUxqWnlsUlQ5eGI3bEZ1ZXJYSmptVWIxVVMtTGZCdHB6RHFzNmZjdFREdFFjbnduSGUzdktBT25Wa2JNRDhIVkdTcmZMWkxBTTVUVHZiU2NaU3Zqdm9DZElUU0plMlJHcmkwZ2ZyblhpX0plZncxOS1pTF930gHbAUFVX3lxTFBfRGxxSGJBdUh4QXJGNzFVM2FOaEtpekJJdGNacjd2ZnpKdWVPLWFCdlNNbVkyZWkzMDZWWDdtN3lEZ2t3LWNSNVZidkI3dE9faUdDZFd5VldJdTF3SUZJMFJQM001dmR4dGVETFZja0xUSVBMdjVLVXBqcUFQeTZyaHF0UVFaNHZDM1p4UVFCU09nV0dmNmRhdGgyS2tIYkdZel9obUhvd0xSRkdiX2ltTWVTa1BEYzhPMnF4Nll2UVBYTnRieGlwTDJTSjlUNGZldFhyRlZ4dTJPNA?oc=5"
-  },
-  {
-   "titulo": "Dólar alcanza su máxima cotización histórica en Colombia",
-   "fuente": "El Pais Vallenato",
-   "fecha": "2026-12-12",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTmZzLVZIYUxKT1pHQTRvOV9QRk5TT3d4MnRncFNKZ1oxSzVaQy1mOXVhUVFYa3NnbnpodFJpUHVjOW5EbUpfVE9ZZHNTNTJxSktQeGlfNm0xblotWjJ4SUdVZlhLQi15T2tWOUk0YUJUY0pqY2dGNTVaU1FZbzVqbW5SX3hZZG94cU1tWFdkMG9WRGc?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPcEtlUlBCY0gwdmsySGIyeHdhZGtPSi1QTS03X1FhT1FWdUY0QXpNOGNRcGpCNVRGaFBsOGE3d1p4YWdzOU5aNTU1emFIQTV5aDhmV2Fia3FPaFNzbFBOaVotdGFhSzg4TUxycTM0YTVjZVpSWDJvdVZiNG5NSXo5M0lwZjdaSE0tdXJaUnNxaXRWbU52V3Z0NmlIdWZHMDVPdkZaM1RqUklNZ21QNlZFVzFYNko5eF9mNERGU0RQRVlnd01rVTY3ZVg3cC1NNU9qNHc4bWNDN1ZZcUI1QnB6bHhRQ045bzRYSnZ3TzFtYXc4TzRCVE9ZY1M3UW5sUdIBmAJBVV95cUxOS21rSkZlR014LVNzaWJwUVBWb1o0ZkdPSFNQWkZoaW16em0zc240dFFzOE04bmlxcE1fb2xwMGxnUWpFMGhXdGsyUHM0bU40cXhwX0FLWlZTbE1fNGpLOFNWWlJPZkI5RVdGU1doRWJyakNZeU92OUc5azNkakUwam5pU3dkb1AtbE9qRHpHTVY1WVYzUlVZTVNudjFjSGRaQkNDaHFuUTlLVDlDbXJtX1lHbzh0SE9LZnoyZEJaelRSb1VIMV9OOVpRaHlZOEFLQnhvWUZENmMxd2liaVVibmR6amwyZnBuREhHc1RSZTRKWFdkWHpwZVg5d1liaEVZeWt2SzIzRy1VU2RRZ1pwSnJSZXZxUXlS?oc=5"
   },
   {
    "titulo": "Wall Street busca nuevas ganancias con derivados cripto vinculados a acciones, petróleo y oro",
@@ -134,11 +134,18 @@
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQmZWOGdGVzVSX2g2QnFQZ01aWnFiNUhFekpfSG5sOENaNjZwM0Fwa3VkWmhtWFNvcWVIalZuZjhTdFNRMlExYlBwTFJ6QkY4N0JKNm8wMFA3dUdxZXZ5MThwRjZfeTRja0xTNTN3ZFZlVFlKWC1XRUloek1nQ2N0TnlaODJVX3pUdlFySmNDaFRTZUhHY2tubXNYaFpUbmg3dUZBVnA2VGhlTHJlMng4aVFBcEpjMHFXR1ZTYXV1VlZuNW0xbzRzTWVjRdIB3wFBVV95cUxORW9VTTd4a3dyamkxX2FuWjd1UlFJcnRVaHpPOFMwdTMwT2M0eTNieHV3N0JXOHFZdE9NT28xYno4aldUek9hZUpiNFZFemo4dkNjTHpYV1I3X24yX251NzBhU1B5WDdnMVNfOGlzTzBWWFIxb05maVRpZW9NRW1tQUNLbEV1d1VIZGtzOXIyQXR3TXMwNVk2UWhvaGRZS0pJVkE1QXRGOERWRzNpQmFwUFZIdGxFYmZyZVlCVjFJZXp2ZHNvZ3dBMlBQM0g1OU4zTGRoRU4wWXhhTDdUamxz?oc=5"
   },
   {
+   "titulo": "Wall Street a la baja: Dow Jones y S&P 500 caen 3% en la semana; BMV resbala 3.39%",
+   "fuente": "El Financiero",
+   "fecha": "2026-12-12",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdDJBSHI3RUF3WVI5S2ZCMjdVd1N2Tks0U3JHbW9QSzlJQ0xpMnFUa2RZeF9mX0pVbGRzdXN5Q2NVN05RYUYtNmpNREJpZWJwLWl1bGFNdGNoVzZ5TUpkYVFNUjZ6MzFaT3RUMVZJc2todTREay16Z2tSSFgtcEJYWUpZWDJmaGd3TVFWVXRhQ2RPWm1iTndtbzUwcWU?oc=5"
+  },
+  {
    "titulo": "La rentabilidad de los bonos que gobierna el mundo",
    "fuente": "Expansión",
    "fecha": "2026-12-11",
    "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeXlrS21oN0w0TnZEeGYwTnNsUVlNTTVyNTcwLXB5bjZ4WXpXU1lpNVdWRnItUzVna2k1SFZRZC01N0NLTnNZdzZEcmxjNEx5bVZNZHV0ZUxPUUVCbTZrcHFTRm9hT0NsOUhidlBTaXF6MTQ0c3ZCUlFJaDd3WmlFTmxCbXJWMkdmRm5hQ1RPNUFiYk9ZM0s4RGxlRDktSXVJbXfSAaIBQVVfeXFMTnl5a0ttaDdMNE52RHhmME5zbFFZTU01cjU3MC1weW42eFl6V1NZaTVXVkZyLVM1Z2tpNUhWUWQtNTdDS05zWXc2RHJsYzRMeW1WTWR1dGVMT1FFQm02a3BxU0ZvYU9DbDlIYnZQU2lxejE0NHN2QlJRSWg3d1ppRU5sQm1yVjJHZkZuYUNUTzVBYmJPWTNLOERsZUQ5LUl1SW13?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVFF5amdRd0lNSlc5bmRhemZwX05Edko4anJmNGhsWV92dU14NGhhZy0xWHdxTTZDVDVBWDcyT2ZQeFM1di1QdjFpMTFqNEZtclNBcW40NFpoT2dmT1FmUVFCM2xham1MUWlQQ0JHTlpGZGQxcG04UHZuZEg3V01JOEpVVHdkcElGZ2xPb0FUUWktQzRSOHBZS1pYZEtVbTBxdGfSAaIBQVVfeXFMTnl5a0ttaDdMNE52RHhmME5zbFFZTU01cjU3MC1weW42eFl6V1NZaTVXVkZyLVM1Z2tpNUhWUWQtNTdDS05zWXc2RHJsYzRMeW1WTWR1dGVMT1FFQm02a3BxU0ZvYU9DbDlIYnZQU2lxejE0NHN2QlJRSWg3d1ppRU5sQm1yVjJHZkZuYUNUTzVBYmJPWTNLOERsZUQ5LUl1SW13?oc=5"
   },
   {
    "titulo": "Wall Street cierra una semana turbulenta mientras las tasas de interés y la inquietud por la IA sacuden los mercados",
@@ -160,13 +167,6 @@
    "fecha": "2026-12-11",
    "ambito": "Mundo",
    "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOZTd0bzRNRWhmZXRFRDBBTHdlbTdZMG1xa1dma1MtSDBUbkFwOHJHYlRwU05ZZ19RazREM19tZHQyXzd0Z1prSVBxbmZvLVMtWWVERGQyazllYml2clFqZktoaEg4ZWxUUjljbkpCZ2lReS00cGZLV2VxOVEweEZEUTdOeGViUlJIbllOanhkcFlqTFBsblAxMUp3VzhpZV9ycS16amsyRF9HQkxGeHFCUk5VODFSR2F1SlV5R18ycEIyY0J0Q2xPdG9mZW9hT3A4MGpqRThBUER0RkY0Tk1BdHJOOEk3LTQyUmFFTlFFbVVzczdJSDY1RUMxOFgyUlI4ejdCR19QeGw3RnFQaUpiS0UwYw?oc=5"
-  },
-  {
-   "titulo": "Wall Street se recupera ya que la caída del precio del petróleo impulsa el repunte de la IA • Mercados",
-   "fuente": "Forbes México",
-   "fecha": "2026-12-11",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSWphTVM5cjJLN2dlaVdUSEFtS3g5OFNCaWhEZTZ4Z2pOM3lJYmo1WVFCUU5pQlJMQkhERTk0dUJkTHFiVlpKcTdTLTU1Zk45UldLbFBaNE5vYXlPNHZyTmp2YzR6cGVFTmQtNGpRb2EwQS1rR0VjTWo3ajBiRS1yb2FlVGp5YnVxWWExR3RVN0hBZzliZ0hXaEptZ05acWdMNGlYNFZLeFZ5X05SZmRCQ2dyZjM?oc=5"
   }
  ],
  "tes": {
