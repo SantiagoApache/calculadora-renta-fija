@@ -26,7 +26,7 @@
    "nombre": "Tasa Fed",
    "valor": 4.125,
    "unidad": "rango",
-   "fecha": "2026-12-11",
+   "fecha": "2026-12-12",
    "detalle": "Rango objetivo de fondos federales",
    "fuente": "FRED (Fed de San Luis)",
    "url": "https://fred.stlouisfed.org/series/DFEDTARU",
@@ -85,46 +85,46 @@
  ],
  "noticias": [
   {
-   "titulo": "Hacienda usa a Fitch para pedir la Ley de Rescate, pero la calificadora advierte que el ajuste se quedó corto",
-   "fuente": "CAMBIO Colombia",
+   "titulo": "Por qué la vida se encareció en noviembre: estos son los factores que explicaron la infación de 6,62%",
+   "fuente": "Portafolio.co",
    "fecha": "2026-12-12",
    "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNaWlRUklQaS16ZkM4bjFidEpUSnJ0cHIyYzQ3S2JrZ1B6ZXIyQWk2aE5FeEFjMlFTeVFfemhoTmxVMWhnalY4V2xUUGNvRzZSMlFoM1hvMjJwdVJOZGppbTk4VGwyRk5wT3dJU1ZXd00zNk9YazE1TUZKRXNKb0xoNFNNczk3Q0xTNlYxUTRDMFFXUmpEVGdTNjZ2Z2JiS2NhRVl4SjFhRjNwZzNFMFEyU3BadU91eV9yQUZ6emZ3elYwU1ZsSE50WkRHT1BHRXVydC1IbXN5a0ctQnFISzBv?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQks0cHRvVzhkajdiSkFTbkpVSnZ1VlZRYzVRVnN6MDEzSnFLczR0ck5ISEt4Q1g0S0FPTFR2aExhNkkxdW96cEQtYkx2ZkpnZkJWZF9zeXd6N0lWTUJKU0VacVFVZklMWUFDWHg4MnZIaGFIQjNGRzhzaGxiVUo3dW1sYTd1dEpvMmc2dm0xaEZOa2lCLWlIWmlmU3FlUW02d21UM0h5UVJVazYybW16aUVKcERxVHEySnlUbWNSNWdxTmt6ZlV6UnVWaUgta3hNc2tiLU9VUWlndUE3UDBOTdIB5gFBVV95cUxOalVQSXBXTnZsenBPMEdvSFktb0t6QlRfUUhCNDFQLUx5bG5vNHkzR2VqVDBBMVpuRmh2b0NPUk9TYWdycmtlRzNFampGM213QWxfQVh1TnJoQmpDZVp3czFfOG9nQUgwSVNZTXp6SHl1QWdDaXdONzBHM1ZuMDIzSHFJXzZfWk41OEtRWW9mYkIxRTVnSGw3RVExS3B6b3BZVkt4SXdtTGFhSmZYSXd0SEhxeXZRNHZXOU12dElkVzltTWJndHRUT3M5dDV3RE9Ed2JyRS0ySXdHdDMtMGZuUlF1Nmp2dw?oc=5"
   },
   {
-   "titulo": "La inflación vuelve a poner contra las cuerdas al Banco de la República",
-   "fuente": "Revista Semana",
+   "titulo": "Arriendos en Colombia subirían hasta 6,6 % en 2027 si la inflación cierra cerca de esa cifra, advierte Oviedo",
+   "fuente": "Portafolio.co",
    "fecha": "2026-12-12",
    "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWVRmTkVRaTdfZXNxR21oMHZodDdwTXJUSF90UEZjc2JuZGttekpCUWNFYUdsT2ROZGN1T2gyWVE0NUoybzFXOXZkcEVmaHZ3SXlmc3FIU0ZVRFhBV045Znpfd0J6d0lhT0lPTVpQdjBGdlo3NXVwdjg4bzlHMEJxbVhKVndidmJNdDhyV1FrYXoyTnR1MDQzdkM0cWFBNWlHUjgyQVVIU19YRXN2S2tXZGdYLUhaaFdQZk9BRklEcE4xVHNVN3Q0THp5NzVKeW_SAdQBQVVfeXFMTThGVjh6WE00dGJ6U3d0TGdaSXJxUk5BbVNjWHpnaEx6anFjSkFVN0NBV1NOc1BpbUxMenJidUFscHlhVzFPbVlEVDN0SHZQTnZ2c2VoQjV2bFlRbGhqSUVQbHVFSmx1aEw1LUI3bWVuRHRsanc1dGhybk5iZ25OZjhBREU5RnFEV2dPUWUtcTA5ZDVvcDJFZDBZTVJaYlh1SzAzeVpKV29qYURPRmVDNTF4ak4tSFJmY0dnSTZrQU1USE4xa2lsNUFpbjRDUHVSZFVXbmc?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVXpIaFpaSVZ2bVNjNW93ajVNZnVJV1NneHFVSFdJZkxULVl3OWxobHh2RG1TYzYwamJQOUoxUW1rZDRUVm5XMjlGbFVZQTd6dHA2dEJ1TzVDdWI1NGxaNkJIc1dEVEV5a2FyVkdBYVl1SzJmUzlhVFYzelJjOFVITnlsbW5qUmJKX0tEM3ctdVRjTmVRTXJzdjVrTi1NdHFuam13Mm1HbGVZOVRxU1lBQzltc3hhZW5CUE5BWWhBdGJQbWhPcGIyYXZFREEyNU9NT2s3Rk1LbW1FRU9BSElUXzZURUY3ZDF5UUFrcmRR0gHzAUFVX3lxTFB6dGp6cTB1dF9DWGRuV2Z5YXlSTkZYaE02cXRHT0M2aXVwR3pTbkZZTVlVbkYtU3hteXBSLTRVM05ZQWtTLWVmYkoxVEpXSGJuT1pKVHZ0Q2lsclE5eU9CV051ZXRLdDZJUHRJR2RYbVd5LXZxVDNBVlhXZERHaEtQWG5BN05TZTRMSmxhR1gySUVJU0dIYTkwakpXNGJVQ05iSnh6STV6UXZURVJYaExaT1JOWFVCTWxTZXl3VGg3MmVKZWlyTnJxOWJnaVRMNUNzV2hmTVI4MEZYWW1DNTdwMjNVbjd5RlBSODF0VFlNSEh5WQ?oc=5"
   },
   {
-   "titulo": "El polémico artículo de la Ley de Rescate que pone en alerta a los expertos en pensiones",
-   "fuente": "Revista Semana",
+   "titulo": "Banco de la República: Precio del oro en Colombia este sábado 12 de diciembre",
+   "fuente": "Infobae",
    "fecha": "2026-12-12",
    "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOd3hZTXNwcURfeEJ3cEVFck9KRTZpTHJMdWlWX2lHWnlVZlA3MFFjVldzZzdUbTllN2NBUHAzQ1RvLVh5WHcxZ3R4TEdNVzdKXzVQdlNEYldDRnRGTWVqMkU3VkthZkp6LUY2cGJPbTZMc0Y3b3VLYTY0QUhCTDl6WGpJWV9WWW9xXzVoWVdsUjJPZlh3Q0R6dnItSHVnc1lCcFFKeG5lNldtcWNxSl90ZDFIV3NUa2pfUWpjQnc3NTNWSGZQeHh2R3NmNlJ6Q0h5Zk1taVJuTk15YUM0VjhPRzR3NUZSUdIB6wFBVV95cUxPYWFXSm9ES0M1WDRwOFFYT3dkV1kyWmlubHY2NER1Tjlkb0UwM18xamZNeFNBZzdLaGsxbE1EVkl2Q3JReEwzV2hUNjJRaVZjQ3MzdnV1VFFleXBMdHRzbmZveEZGUzUzX2FWaW9pbFJWT2pBRWxWOHpyRktQVEVGVzFrUDNOZG5SbmRCdkUyTE5aQ2hFNHViaC1ubWxPR081VGFoOTRhZ2FNZ0VDQkVuV3ZHcHdueWc0TnJOdG9vUGJsUElBYzBFX19xUjJwV0xxXzhFZ0dvRzZUenpoVThJNHdSQy1QYUVLMjJV?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNN3dqbzBwM2lNNU9tR3h0dng5djBQX3o2RnhLTTYzRVZxU29MSDR6U0JGMkJTSWRPdWwtVDFzSlBpQmxVSUVtamJqX2NpTC1SS3Nvc01jSG4wNjFxUWh1c0JDTU5OTHZDSWVqSkdzMzhlVERCckJoRl9Qc2NDcHFCbGRhSGxrZ2UzQ2pzREU1MG9xYkMzbHZ6UGxOSmUzWHJwNklDekQ0S183VXBHRWRDV0d5bzVhU1BzMlpIR2Fn0gHYAUFVX3lxTE9LMUdkNFBiNEhzUWNqX0VQd0UyZXFnbVl2ZlNLQXZkVEw5bzFtaFNzZmtEVmc2cElGTFBuN2I3ZXZLLW9ueTBmdUFiMC1qNVNETDFVT3plZmdWWW1Xb3BNVC1yVjNjdVVfX1hfN3BuU1BKY1YzMU44SVZKT2ozeE9tR25Xek84N0d3VHJBRGFGNE1EMjBkRVlzaUhucUNxM2JQVkR3S2MzSDU1RXE1akpGNG53NGZQQ0M4MjhtR2RaUXdUdkttdmVKcVZtSkc0RXEtYUozOG9GZA?oc=5"
   },
   {
-   "titulo": "MinHacienda pide al Congreso aprobar Ley de Rescate y advierte qué pasaría si se hunde: “Acercaría la economía al abismo”",
-   "fuente": "Revista Semana",
+   "titulo": "Cuánto puede subir el arriendo en 2027 y qué hacer si le piden más",
+   "fuente": "El Espectador",
    "fecha": "2026-12-12",
    "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxONVkzb0Zrd3ZIR29jTHBDUlIyR1Q3dllUZG5xTXBsWFZYRThwMWw1ZXdScFBDb2tfcHRvRk1MMi1fOV9ScTZpaTRSb0lKU3I5OFoyanhoUzFYbUc3NC1BN0RvaXM5R0IwcXgxTnVOcFpWRlREWFJwNTZmSDFZYWI0clRKcjI1VVpCS1lCVUlxdFNPT3ZUUVhfd04td3pfZFhIQ0ltSWtsXzVJbkk0YWEzdVRaX1JXeU9UUHVpQUJSU1VZb1dTZERKcWtMMllkeUptQWhPcy1iOXFTV24xQWc1ZUtTT3ctQnlwekFkWVd1ejQyMDB2RTZXdHp2dWZsRnI1b1BYU3dSbGxHVTF3Y0HSAZMCQVVfeXFMUGtqZWwyc0pGSXprMmpyeFhyRHRobzlhdHNYa3g5dGVXdlhqRTZuY0lSX0QtZVh3emNPamROTFFwQThuWDZkOUp1ZXVOQ203TmV3eGdIdUFSNDdVN3p0SFBEYVREV255LTZidGtxYnR6cmktSmRGVXptLTNYNzB0TGUwV2VUQnFscmNaUEZFZWl5eVRpQ0NraHdqNFV1ODkwUTNqWGZCWEJIcWVnWjYwSmRKU3drazgzR1lndUYyWnZhU2ZJZlZFcUt1TDZOa1FqaTg1VWNob1VTR0k2cHJaMWZOT3N4Y3NTNXVxMml2X1Y0ekVMNWpSMmFZcE9QaVpRalFNZmh6R2xBUVhyd3dDbzh0LXM?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdU5ZTnRqVkN0NVZyVDZrdkdCQUMxRmhvcVd0ckprTHdPdDN1eVVyX1Fwb09QaW5aNy1lNDlJN0VLZ2NUV2Zfb0RzSFRJNFlhU3dUSjFIRmlYV0lSc0FzUkFrNlFfLTZDdUYxaXBFbVlYVFJYbUtRYkpEZEFlYWVlSlQ0cjM2MFZGeXhyX0RpaDBIeHRhVGVlZ1l4VTJKUDRFWlZFUFRhaG_SAbwBQVVfeXFMTkhVSG16eFI5Q3gyMDlsblBaVUlIUGdQSWxnS0R6M3pzbHg5U0JHdjRCRHRrMGdIOHhuR0FKdkVianhkRXo3cnBnMUZpeEF0eXpPLUs1U0JMQlgwNG9pQWRSYkpmMEM5dmFzSXNYSU9rQVBFNklzZTZTa1l0VDg2bnpkUGFvRjFYdV9mRzRLNGplV3FtQW1mY2tJZkRsQU9oOUV0N1RZQkItY3lSaHlPQ2ZyQnkzd0MxdmtxdW4?oc=5"
   },
   {
-   "titulo": "La Ley de Rescate es la respuesta al 'mayor desequilibrio fiscal de la historia moderna' que confirma Fitch, afirma el ministerio de Hacienda",
-   "fuente": "El Tiempo",
-   "fecha": "2026-12-11",
+   "titulo": "El precio del dólar en Colombia bajó $16 durante la semana y se ubicó por arriba de los $3.500",
+   "fuente": "Portafolio.co",
+   "fecha": "2026-12-12",
    "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQcUVWVjhTMTVtWjhSZ05vblVybmtZVlhSNkdiNG44RWFJVElSSkFfUERqWTJJcE9RWE9BcEtIZndaZ09ua2VtRmkyV2Y5VHhMVk8yYXI2ZHgwOEdoT3BVTDQxdWxxeDBscTBuSVhXclVuZVJyRXNyUXQzRDJHdzBGNjhTdk5xV1JuX1V2NXFjcFQwalh0UU1yNllHaXBfQ1hkbXFLcWhxclFQQ01EYU5zUXE5dUthTjR6V2NzZUU4WTNSNWRjTmdNUThZNmh2cThiZTAwbHVzTTNfOGo2ektreXRIM3h3djRxVXVCbFlkczJDMWdIdG9ROTdxaTRJWVowbkc1WmZWVUxxazJz0gGSAkFVX3lxTE44S1VxX3E5LXNXVTlrdjdvdlc3LUI0TEtqRVNuVGhLLUhPOG9zN1NxVkdDTTRJQjNjTV9GYTZTR2VsV0VMMW0waks1YlhHaTlmdDgyNWVJSVV5TnN5LWhDa2RKemM0RmFRTFVCUE9iZWVReUFicV9EYnBqMFFadUY2WXVqcl83UHJpc01jVEdhbV9tdzJWR2RIRGxwdDZWcHNrc05JclRvUHJybkRldGhMQ0UxQmpxd2w0TThwV25VeEtDSWpuN21WcjBHUGR1bDVKRkFNS1RzWmFIS1hkUmpxS2ZBNDI0RkU0eVQ3d28zMjN2a3VNMFlIMUQ4bGlYS3R1RFZxS09SZk1kbWdiaVdZc2c?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZkhCRERqSmdETk50QkdRVUMwcFdVR19SUHRIeUllUjlfUGpZTXl6bDhMRzc3Ni14VUxQRHlQVE9NcHhfdDB0bWlPU3p2UTU1TVJKQmx2emdGMGVMNEZyNHJyQUxqWnlsUlQ5eGI3bEZ1ZXJYSmptVWIxVVMtTGZCdHB6RHFzNmZjdFREdFFjbnduSGUzdktBT25Wa2JNRDhIVkdTcmZMWkxBTTVUVHZiU2NaU3Zqdm9DZElUU0plMlJHcmkwZ2ZyblhpX0plZncxOS1pTF930gHbAUFVX3lxTFBfRGxxSGJBdUh4QXJGNzFVM2FOaEtpekJJdGNacjd2ZnpKdWVPLWFCdlNNbVkyZWkzMDZWWDdtN3lEZ2t3LWNSNVZidkI3dE9faUdDZFd5VldJdTF3SUZJMFJQM001dmR4dGVETFZja0xUSVBMdjVLVXBqcUFQeTZyaHF0UVFaNHZDM1p4UVFCU09nV0dmNmRhdGgyS2tIYkdZel9obUhvd0xSRkdiX2ltTWVTa1BEYzhPMnF4Nll2UVBYTnRieGlwTDJTSjlUNGZldFhyRlZ4dTJPNA?oc=5"
   },
   {
-   "titulo": "Divisas de América Latina recuperan terreno tras la caída del dólar y el petróleo",
-   "fuente": "Bloomberg Línea",
-   "fecha": "2026-12-11",
+   "titulo": "Dólar alcanza su máxima cotización histórica en Colombia",
+   "fuente": "El Pais Vallenato",
+   "fecha": "2026-12-12",
    "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdnR2QXF1Y2xVZF9iaHVDeFRBLU5KQThYQjJaQWFhdGFqSmsxWGFTaTc1RG92M3FuYlBXaTV6cDVWdnF2Ykxlb2JYelRDd2taR0ZlbUNmM1g3R2xkMTliUHhhWl9PdGZ6NzgyeVZqSXdZZUJCSEtxekV6OWVJaG5vOXpkUEhnMkNPTjVJc1c2MUdXWUwyUnNHUzhaRUJHbjdUQ1BaMnVKd2N1VnZZd3RsMWhCUnRnZzQyQlYzbTh6Z21uWHJmVC1uSV9MdFprRDA0a1Vj0gHTAUFVX3lxTE92dHZBcXVjbFVkX2JodUN4VEEtTkpBOFhCMlpBYWF0YWpKazFYYVNpNzVEb3YzcW5iUFdpNXpwNVZ2cXZiTGVvYlh6VEN3a1pHRmVtQ2YzWDdHbGQxOWJQeGFaX090Zno3ODJ5VmpJd1llQkJIS3F6RXo5ZUlobm85emRQSGcyQ09ONUlzVzYxR1dZTDJSc0dTOFpFQkduN1RDUFoydUp3Y3VWdll3dGwxaEJSdGdnNDJCVjNtOHpnbW5YcmZULW5JX0x0WmtEMDRrVWM?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTmZzLVZIYUxKT1pHQTRvOV9QRk5TT3d4MnRncFNKZ1oxSzVaQy1mOXVhUVFYa3NnbnpodFJpUHVjOW5EbUpfVE9ZZHNTNTJxSktQeGlfNm0xblotWjJ4SUdVZlhLQi15T2tWOUk0YUJUY0pqY2dGNTVaU1FZbzVqbW5SX3hZZG94cU1tWFdkMG9WRGc?oc=5"
   },
   {
    "titulo": "Wall Street busca nuevas ganancias con derivados cripto vinculados a acciones, petróleo y oro",
@@ -162,11 +162,11 @@
    "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOZTd0bzRNRWhmZXRFRDBBTHdlbTdZMG1xa1dma1MtSDBUbkFwOHJHYlRwU05ZZ19RazREM19tZHQyXzd0Z1prSVBxbmZvLVMtWWVERGQyazllYml2clFqZktoaEg4ZWxUUjljbkpCZ2lReS00cGZLV2VxOVEweEZEUTdOeGViUlJIbllOanhkcFlqTFBsblAxMUp3VzhpZV9ycS16amsyRF9HQkxGeHFCUk5VODFSR2F1SlV5R18ycEIyY0J0Q2xPdG9mZW9hT3A4MGpqRThBUER0RkY0Tk1BdHJOOEk3LTQyUmFFTlFFbVVzczdJSDY1RUMxOFgyUlI4ejdCR19QeGw3RnFQaUpiS0UwYw?oc=5"
   },
   {
-   "titulo": "Precios del petróleo baja con atención en el nuevo gobierno en Israel",
-   "fuente": "El Economista",
+   "titulo": "Wall Street se recupera ya que la caída del precio del petróleo impulsa el repunte de la IA • Mercados",
+   "fuente": "Forbes México",
    "fecha": "2026-12-11",
    "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT0VEdFlVa2J0MHhXOHlLUHYyVU1Zdmc0UUdqRkFlZm9fWWMxQ1Y1U05zVW03cHZUbUR2LVBzZDJfSlNIdWphek5uR29mdWpuMV91SExEcHp4TDhoT2FDV2lQT0JEV2s1X2p3UjdHUm1QOWN5eXZIZGMySDZKMklGeHpJTFU2bENfek5IeGcxMm1lVHQ2Zkx2UDB5OVRuTUNyV2lEUThHSFRtNDVMWHJFYmRlRGnSAboBQVVfeXFMTkdIc3Y5c1FZVWJXNDI5RG5VRDhZQ1JIUFZVQ2hLMVpXSlN5RlhIV0hxbnFFMDhrbWlBY1o1LUpMb29hYVlqb0JPc28xbEx4eHN2czZRdEE3MnhDOUF5dmw3S1l3VXU2a1JNY2ZiVV9peEVXSVhIdTRKT3RKMnRKSG9TUllha2dVY0pqdWkwNk9TT1dfd3RGUUk1d19CQ1hMeEdqSmFDOGtBRmVHclk1eWFoYjJ1REJ1X1ZR?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSWphTVM5cjJLN2dlaVdUSEFtS3g5OFNCaWhEZTZ4Z2pOM3lJYmo1WVFCUU5pQlJMQkhERTk0dUJkTHFiVlpKcTdTLTU1Zk45UldLbFBaNE5vYXlPNHZyTmp2YzR6cGVFTmQtNGpRb2EwQS1rR0VjTWo3ajBiRS1yb2FlVGp5YnVxWWExR3RVN0hBZzliZ0hXaEptZ05acWdMNGlYNFZLeFZ5X05SZmRCQ2dyZjM?oc=5"
   }
  ],
  "tes": {
