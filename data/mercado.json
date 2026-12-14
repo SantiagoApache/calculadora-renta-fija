@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13",
+ "actualizado": "2026-12-14",
  "indicadores": [
   {
    "id": "trm",
@@ -75,15 +75,43 @@
   {
    "id": "usdcop",
    "nombre": "USD/COP spot",
-   "valor": 3483.28,
+   "valor": 3520.45,
    "unidad": "cop",
    "fecha": "2026-12-13",
-   "detalle": "Precio del dólar en el mercado (último dato); −147,61 frente a la TRM",
-   "fuente": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/quote/COP=X/"
+   "detalle": "Precio del dólar en el mercado (último dato); −110,44 frente a la TRM",
+   "fuente": "ExchangeRate-API",
+   "url": "https://www.exchangerate-api.com"
   }
  ],
  "noticias": [
+  {
+   "titulo": "De la Espriella tiene en sus manos dos decisiones clave para que las tasas puedan bajar en 2027",
+   "fuente": "Bloomberg Línea",
+   "fecha": "2026-12-14",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPekVfdHFVZWtjZlJPMm44YzlSVHlBRWxRZ0NLR0ZkYWlDZzJBcTNZU0pVdkY3anlSbnVOa2ZxYnlkbGFoWjdzQzF2RXFvT0xFMG5sQTNZcUJ3LWp4bGY4OElobDdtRzh5MDdsbjR1eUhRSXo1V1BvR0hldW0wR1k2XzRsWWhXQnhjTE5abmpxaGgwaXZleUxiUllkeGlKRXZyamgwSk91dGxZWWZWZXZEaUhuTzhxSzkyY0FmWTVGTmhRRDU4d1RKVV8yOUlNcnZpNk9UM2IwNjdxM1JHU1hhUWtDZVDSAfgBQVVfeXFMUHdVWDVMTkpPMVJmVG1mVWxmbU9lQmJTZUh1bERwMTM4SDBLbklKN05vc0IybjVKOUk5bGxSSWVOV253clJXRXF3YkdZWnFNQjIzX1VMU2VmLTJlZjQyamh5VTZYaHpiVmxZUjdBQXJXX1VlM1N0d0F5UFI2bzZlYjE5RmxXWGxnSWpSY3h2QWZfV3RHRXlsR3ZEWExmZG5Kc2RqY3VwamUzQXFCNnFMNXphaThjVjdtOXBFNFQzTlYxS3lDVE15dTlKeUgxdDdoSHlnZ1dfaXh0amdndmZmejAwZEFZUEhoblN0SzFValNQUDhVdGlLWW4?oc=5"
+  },
+  {
+   "titulo": "Extranjeros retoman apuesta por la deuda colombiana mientras fondos de pensiones venden TES",
+   "fuente": "Bloomberg Línea",
+   "fecha": "2026-12-14",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQcTBlMzBUS3Vka0dFWDJxa0lnWURwSFVlTGdCemdiZWVfV3UzVG5DVFpxanRMb2dqU0dXTFJWN2hwd012MndRdnZ5SFN3dXM3dHpMOEhSNlY4VmVaaFp1QVc2T2VhWnlubzBMX2J5TTllbUlkNnZpc1dvQXkzOHBwR2FHU195aV9mOHBpVFdIWXdQelM0SmJrSFJRQnJsS3hWZVhxcTlhZ2lHdnJTbGFYaUtTSlBYNUUzQnpxN3VGaE5xekREVUowUWFFOFR5RXEtdjdpemlhekhnOV95VjFCWE1KU0xzVVpF0gH8AUFVX3lxTE5EZmJkZGdUclZSaHJFNTF3YnkzM0pSc2YxM0NKem5xS3d1emlvc0Zxam5fand1U09FOTFlUWdzTldPZlM0Ync2TTRMSlZmQjJMYlhPUEw0WFRjNFJVNHBMSU1fVFcxbmdVNTJVQ3FPYWloSlQwcGZ4cmtTYXpCMnY4UV9TZDJRS0hkWWdEZnlOUHRRYktaamtOQkE5QXI0TmhoN3dNaHZEXzRuNXhmV3h6eUhySnBtVHBmT200UEhMV2RhZzlmaHdjWTZKbEdTcFkzRnhWaEJnZ1R5Y2pTOHVZWDNMYkpqcmdDSld3MWpVeURMeHFYTTRpVm1Rbw?oc=5"
+  },
+  {
+   "titulo": "Salario mínimo: ‘Podría darse concertación en las próximas horas’, dice Jaime Alberto Cabal / La entrevista de María Isabel Rueda",
+   "fuente": "El Tiempo",
+   "fecha": "2026-12-14",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQazZvcFp6WExGXzZwcEx3N2dyMnpRM21TQWEwNDdvdGJuVlVDellETW5WQmplaGFxMlY2Y1VxU3pFY0Y2dUF3UUhGVmJIOVlGTEh4ZXpDR2tkWmxKME9GdE9sUm8xYmpnd1ZxX1FhUDNrUTBxVUZqRGJ1LXloX1FJRGt5ZWIyLWgwbUdoMTZIOFl1MkYtZzZzNGlxYUN0LUtvT2lyTFRuMHFpNjVROEJZNHVVYjd0aEVjdTV6aXRCams2Q0VwQ0szSWxKVXRBRUNkdHZOazBhT2NndGp4bC1EcFdjZngtblJyeWJIMlZ6OHlUNmVuMjZyX3Y0ek90Tm1TZWVoRdIBigJBVV95cUxPdFVVYjRTaEFYajljRnk4MnpueDNseE9zaXZtd3hEbU0wZklDU1lQTTNxeFJKb1RaRlBFc0lCRzh4TGtnWG1pRmdScy1lMXRVcExRMG1RejFPYmNOUTVGQU10X2M1Z0JURi1WcWxsbDdYX19pR2ZtOFpteDZTbGREUkZxYkd5RVlCUWxEZGhPc05lZjdGRTgwWHp1a3Z4aUVONEZWaXE1cXNJdDRHQkdxeEVRWlJLOUNDZ3A0azlockRpSm1NdFd1cFF5LVl0dlBmR0F3TGhRSEZqdGdZa2tqU3FoNXgzU28xM1hXZmlzZjB2c1Y5Sk9WWFc5VEFMTUpmaWlEMVI3YkNsQQ?oc=5"
+  },
+  {
+   "titulo": "La política monetaria se aprieta allá y acá",
+   "fuente": "El Espectador",
+   "fecha": "2026-12-14",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSVAtcl9Sc2h1MURjcE1ySmJVYVJCM2RObHc0RXcwOTFDQ0JXc3NOSVpqbEFYTkdYWXNkVDBpMVZwb0VsOGZ5WXVKak45SlB2WjlGY0ZQUTd6cHYxV1FDcGotZlVuNHBCd1lRa1JXX0F0MjRYOThlUF9zaTMtS1ZvVFNkQmtNR0l5TE1HaDNWMUR4TkYtUUZxNU9NdURQRXNvb2FfWEMtMjFGSTJiYmpiUkVVc9IBxwFBVV95cUxNSXJMZk9vRXVqZWNzMFRJNHRqTHRkMnB3ZDl6Vm5WOUo2UC1wOENXQ0UtX2g2VzdtUTFjWk4zVkdFc3JJM2VfMTF5ajRETEh6STVJdy1Ha3NURFJ3RVBSUnFhZk5nSVQ3YjJ5RXV4Z191VlhSNkFVZzF5SDFDNnhfRWpSeWQxUUVpWWdZWGFfMkpwWU1mT25MQTFkcVJ1TzJNVVVNZXVPQ19FMDdBSUJJTVo3c3l3N2NmYXlQVlNUN0pHdGluSUJR?oc=5"
+  },
   {
    "titulo": "Estos son los descuentos que aplican a los pensionados en Colombia: así cambiarían los topes en 2027 con el salario mínimo y la inflación",
    "fuente": "Infobae",
@@ -99,32 +127,39 @@
    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxORGZ2U3BnOGFTd0l4TXFZTlJCcl9ZME1LTEhnQWYzUjVMY1BhNkhPR0drUGo4dDdNd1htX3UtbUJET1NPcDNuUXJPaXpaUmh5WEdMV2F4ZkZfZzdzUkl0WjNGUTNhV2lDMVFucElqSU0tU1pUQ21DMlZKTWlEUDA0ZlBxckQ0MnJsRGV6bzVTa3RNNXhTaWhDcTNOc21HcklKaXpGeEJuY05sQXdjdk1UUE1WS1UyU1BFbnI2UmZ5eVlDQi1MenBpc2c1UUQ4U1hjSkI3TEsyZmp1MW50dTl2R25ydFRFOFA1VWtGVndQOXd2VGIwNlh2OXN3SHo4cmlC0gGGAkFVX3lxTFBkQVc4TnFydEhiNnRzU1hFODIySXZZeFRCeEhnVlZrcW9PNHFnMHZOcWFwNkwxS1ExTXBLN1hsUWZuMjhwZUJlVWdONDRmOUlFQ3VtRVpvSjdscG5UNFBiamRlaEdoSnBwZjVUZjdpRXduVGdMQlFYV0xMcUlWZFFqa0wxQ0pwc25KLXBWUl91Rkl1UDhyRC1EVlZqeGh2cU52a3BmMEw1SzllZTVPZHpULUVXcEpTOElnQUVtWWs1RnAtelpHSmVubVpZbnRjQ2t0Ml9maExlcDFaVTlzcF9IeEFZYU02eTY5cjMyOFhTWG5aUWxFX0stanE2aUlQLU1Yc1JVaWc?oc=5"
   },
   {
-   "titulo": "Esta semana se retoma la discusión de la reforma tributaria: Así están los tiempos",
-   "fuente": "Caracol Radio",
-   "fecha": "2026-12-13",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYWY5U0NaMF8yMmg5Nm52SXhUQjhrQXNpTnZmdmJIRV9YZ3FYT0lJc3MwZm40bktqQXNTOHZjWTBTTmM5U0RUdExwQTl2RTBJWmdIRTgwN19fbFJQcHFURWs5M3FRUkpaM21vNVpuaTJ2NDF3WnZfVmFDZjVIaV9GVENBME1SZ1pycVhUT0gxRWhacWlYR3JGV3ZVWXdXcWg0M0lZdHNnQWQyQ1RNcTZ4MGUzcGs0bm_SAcsBQVVfeXFMTlhMU0NaS3MtZXA4dGNQSGVHN0E4MGh2aEhYRzBiXzMtVkZ3TGsxenFtMmc4Z0pMTW43NC1pMDNCMWYtS3Q3Rk5zcWJvYlA5dVViM09mUVJiVXUyV05QX2E5NVltd05SemVWQVVGamd2Vm5KOEw4YzQyRlNOSXcxeVBhSDA2YkNqUGxOdUZaN2xaSWtod0w0dE5IODYwTDloYjVXNHVuYlNnY2xhQnljWWlnbTFHbktuS2Y2X0h3NkdQb2dIZFF6dzNoVnc?oc=5"
+   "titulo": "Cómo invertir en 2027: las estrategias que recomienda el mercado para afrontar el riesgo argentino y la volatilidad global",
+   "fuente": "Forbes Argentina",
+   "fecha": "2026-12-14",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNX29fVHQtQkRwUnp0U1E5VEk3cm45RmhORHdJcGFwUmZVMXBoY0dseEhDSnZ6NTZtbGgxZGVZU1IwS2NpX1FieGNxakMtNDcwR3JQczgwM20tZzZzYU1WbHFhc0FwOXVhRHJweXkwaHFwcFVqTmV5azBfSFJVSHZCZjVPaEQ1UjJCMjFTcF9lX2lqdTJ0Y19CMUJ0TTI3emtqaGpkTG9LN056T0tMODJaQlNRU3JxeEZhWVNBSE5GenA1QXhFbzdsSlZneldwV09VNmh1ajRLONIB3AFBVV95cUxOcnhzcU5iMF9jZV91ZFBkcDZOaU5NOFpmMEp5TWRGZThQcDBWRG1pMC1hX1c2NXMzUGpFamdMU2toMk0wQUFUTmQtVUZkWVNkdXFLLVNNT0Q0LVhvRjM0SVduZjYyMF9PSGc5aHpXWjNKVjNNRkRlaFNRU2M4dnhBeDgwVjd1dml3V2xUZG1kN21PSXQ0eko2WEtIUmh5TU5rM0RJenJ4UUhQRTl6c2ZaaEdzbDNsTUlOWnhoaVMzeDVkZXpRUDVndm9jOHRFaWQ5NmVrTDBfakpBRV9W?oc=5"
   },
   {
-   "titulo": "Itaú recorta su proyección de crecimiento para Colombia en 2026 y 2027 ante el impacto del ajuste fiscal",
-   "fuente": "Valora Analitik",
-   "fecha": "2026-12-13",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTjNTSXZSODNaem1vMm41WEpPZTRFd3NzSTljNGIyendLZ01NNGpKaDBFdUhVYlUtSXZsOUE2alg0Z3BPLWRZUUJZSDMwVzhreUpyMW03a3RqV3hRNGVDVmZ0NTIzQXdRT1N4ZHJBZXJzY1BpT0RmQUV1clVXRkd3WENlYWZMYk5QMjM2SzNUdmRtUlZrWHZVYnFqb2M1dk1pbkIyMXBMZHdMUXZPNFFCZUpEQ2pvMHotR1owRzRRUEQ5eWw3OEh1ZXlsbUo0cXozMHfSAdcBQVVfeXFMTWRESUV4UjFHaHczTmlHMjRrSUw1N2NCWllXUTlOVHVvY0lYc1hLNlFOckcwbmNDdDRkVzZPQ2Rwcld4WUJlWjRLS0Vyal9rN2tsZ2dfVnkzdjZta0piNllpMGhja09ucHZzbS1fS0VEd2FsOEIzbWdsajE2ZnNOcTg2M2lSeF9kNE55aTBLYVBCWGR0ZWlCalB0a0dNNjU0eUUzaVBCMjBrLTJqZVJIMXpEbm9rWENBc2I3cjJpUGpNYXl2UXpXR1ZkaWw2RERrVU1qeURtMTg?oc=5"
+   "titulo": "Wall Street respalda a Anthropic con recomendaciones de compra tras su salida a bolsa",
+   "fuente": "Bloomberg Línea",
+   "fecha": "2026-12-14",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYUNsUFBibTVIc3FmbHIwMkdZRWRFcU5KcVVNdzFTUkFxZnYzd29uT1RTakdHbDZIS1l1NzI1RWpyNWZNQVBKVTBqdlFIMFJYZXhGd1JfeUwzMXhxM0hjeE9ocVRFY1B3R1h4eVJSM0ZnYUE0b1FuUExzZVQyekhTMVdfaFVaeHlOMGI1LXJ3REs1cGdJdzBoWjVxbnZXaDJEU2x3OUt3LWRfWkdrblRESmpCRUtZT0hHdjlvcFpkcVhsRHJl0gHYAUFVX3lxTE5xeS1HNC15R2FwUlZ2UHhFZE9KSTVXcEpKbldpSUtSeVEwOWNQMGZ1MUlaOXU1cGlRSXItbXhuM0FCbFRyQjVkT0dHNVdHSWstZjhaYUFBOW15WjAxb1JuQkk5NnZsTExBQ1JkWC0wSFV3YmxOOTJpcm4wbkJkREpCRzRTMWUwZExOQ2hCeTk5c2p0emZROUYzaWFpSTM1MFJSUkd4eXc1TUVwMlBOXzNJclpna3hFU1hQZi1IXzM5U1d5R01tRjcwTHhCNE1GODVZdEZGY213Xw?oc=5"
   },
   {
-   "titulo": "Salario mínimo 2027: presidenta de la ANDI advierte sobre riesgos de un aumento por encima de la inflación y",
-   "fuente": "Valora Analitik",
-   "fecha": "2026-12-13",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQcWUwaWcwWDhJSnpMbjhpTXQ5aUZIR0M4UWRQTnpzdGdHTGlPMG8xMVZfRlBTMEYxWGNIalVKbFM5M2VQVzNOSm0wMHpuT1ByWmdySHFvd3VKM0Z0QXZYZm03NlVMYThXb1k2VFB2TEhfNUFobk1EWklVY0JuS29kbmNwZ3Azd3VHcTdCbjhFbDF0dm9rV1J0NFJlYVVwa1BKbGFhM3NEdmJrWE1UbElxN1FXdUFzZC1nR3NRbVd3aVJvTXhpREdYcHVuN296bW8wUUthS1ZBZEZYZ1FaZHcyR2FheGcyZTBHQXg1adIB8gFBVV95cUxPd3B5N24yR3V5WHV2amp6RWUxTE4wLVRvOHljd3RSaGdiQWJ5QTJ5MWd0UzNUdTUyakJWNlJFRDMwUU4tSjdhcHRfXy1CZTQtU2Q5Q2hlc1Q5VjRVdFJJb3Q4SGE0Y0loNmNLZ1NhRVJNMzR6SHpkb0VlOUk1NmF3NXFpUl91ZnhNUlJGMktEckc4TUdRa0FNSUFBZ1J6VFhwOEZDYXRNMm95dW9SUWRYdGRPczJKWnZfLXFEN2k5ZU9BNVFxV0EtWWJDQzFSNHRJcW9KRXdFeFBhSlRkM0JDaHRxeDEtNTJNUXN4TmtVR0FaUQ?oc=5"
+   "titulo": "Las bolsas europeas rebotan: Wall Street en foco tras la Fed",
+   "fuente": "Investing.com España",
+   "fecha": "2026-12-14",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQM0lKQ2VSU09BVjdVN0ZibUk2Rm1WM2NpY1I1Rm9rM0R5cUZoOG9YeGlfU29nTS04enM0Y2NDZUxKQzlaYkxwRDVXNzhwWi1hRXlrOEQwVm1rVTBLRl9wUFB4Vk11bGU4Sll4djJaaHVLYUM2Vm5iajA0ZVBCRmdESW9GMTdpTHVEdXIxc1NrY01CNlRvb1ptSWVjZUpadFJ5SDZwNHgtckxFcDczbXExUw?oc=5"
   },
   {
-   "titulo": "“2027 será un año de un crecimiento muy mediocre”, anticipa Juan Camilo Restrepo. “Ruge la inflación”",
-   "fuente": "Revista Semana",
-   "fecha": "2026-12-13",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNFRZQ25XbXluRHItU1l3T1psRExOSmVXRk9lSXVHd01QTEM5LTlGTHZoc1plSTByUnluR2tJX0dTSDRqQTZucXBNUXJGNVc3N0xocWdfbXMzblVJaFRWQ0I2SmZfaHljV1hhV3E0bDJjNUFjMmdoMDk2bWMyU3lmOENBczdXNWRkVTZoN0pXNXhHYkFHdkFpRUxydjV2bHRWMTVVSC04cFdnYTA1b3BOM2dKd2dkMDl2c1lHRHJJWW5HZl9CcFdPM3dNZU9tOEE3ZnA5dVctU2s3V2J20gHiAUFVX3lxTE1sOWhiVldST1ZGSTRDR0FPeVNvMEwtdVFQdll1elIxNEI4eGtsbjduQW4zRjBiSTFreWNDaVRKOEs2S3dNbldTbkxQRUF4eG1kcnRmOWdjTi02OE9aUXVrT1pRWlRaUU1hNXJPNFc2TThXc1VobHkzX0REcndiYVl2QnJjMlZSVTItWS1UMldlUk9ncWt3TzBhTGlDckctN0dSVGthWXZrU2R3U1hMOG1COVdmdXFDMzVfWWVGaW94Rm9rdlpSb3Q5WVdBZDBGOVdHQWp3VWNzdFk1OE5LT2otV3c?oc=5"
+   "titulo": "El BCE se dispone a cerrar un año convulso con un tercer aumento de tasas",
+   "fuente": "El Economista",
+   "fecha": "2026-12-14",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMFFaQy1ZUm5DenVUbDhzOHBnN2ZuanpFbHVsbzgtcHRrS1pTX1hRYjZvcmp2Q0tVRV9EWlB6ZVVLRmdyYThNUzd0NF9qNEFyaGJRdFVheGNaazJnaWNabWp5cGVtRTFzQkVMMHdia2M1SEJEbjc0dTNMTjNoNEdZbVVxNXczLW9UdVpjR2tZZEVEUTlVSEhmeFFyN0J6TTd3YTZ5ZnZhNUNXMGpubktxN1Y0RlA0MlV5Yk5ZckZFWdIBxAFBVV95cUxNODdUWDVWcndmc0lib2RlSjNDREVVN19zYjZWZ2ZlVlhqUXFBZURqVlFGOWpoVmtUUHhOeWZfbVlXQS02Z3JXdHRGMFFVV0NoNEdZVEJuYTBmMURnazhScW5WTkU0Tkd1Qk55dld1OG8wckY0cHMzSVhUVUIta2k4dlVfUm5aUjhHM0VlU1BrdUpmX2ttNzR3ZkZhYU0zZTgyTmt1MVZGQ0t1VFZXVG44c2ozSFQ0ZFFMUklIcUxUd3E1a2pN?oc=5"
+  },
+  {
+   "titulo": "Oro ganó con fuerza el viernes pero cayó en la semana",
+   "fuente": "El Economista",
+   "fecha": "2026-12-14",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZDVIWUJTZ3VDSkNCV2hjSFhPUi05MWl5VGNqNkQ3cWtrZ2VEQ1IzYWRWU3FUMlVZcDNRU094MjB1MDN5QVNyNkduUkQxTFRZZWpTb1JtZkFoTWNYQ0d2b1c5OUJxMGxJU0pQR2ZXNWQ1SHB0WjR4RnJqd3J0RVlfTFF1dFJoQzJrcHM4blUzZ1dWZUdVc3gwSlhtQ1Y0Z9IBowFBVV95cUxNc1RibG9GZ0p6RTZEUXVQZFRxbUwyb2Q2eGpaNnN5Y2hfSWNNWWlVclpwVTZEeWR4c3YyaGlaclRkd2tQVFhKUVpYZ1p2RERqODJxTkZxcXpWd0JQeDNHVG9XdFAyZ21VMDVEQUsyUEc5MTB5b3NVUWNUdUxMQ1JCNTNpVFBQME92eFg3b0JEdWs0MXp0eTFneThNRkQ1YlZoUklR?oc=5"
   },
   {
    "titulo": "Las universidades que apostaron por Elon Musk y hoy cosechan ganancias extraordinarias gracias a SpaceX",
@@ -132,41 +167,6 @@
    "fecha": "2026-12-13",
    "ambito": "Mundo",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObC1UQzJtSzdUTkRuTVBRODlRblYyakJOT0h0TjVlQ1VKdjg0WWttYzZLQksyNzFHMXFIT0M1cnNVRjNfVGVJQ05jaGcwZ3JfTVo4aS16SURoT2ZZWG1rZ0FEX3BxMW5iSTRWSjZMSzZERThJeTVkSndpWXdCTUxsbU1qR25jNXdjRHY4QkpUOENXYjRFc2VZRnMxdW5TeG5lbURjRkQ4bDV5bVlNd01zXy12QjZ5dWprYTBSUkRlckNsb0xScDcwb3d1VkxTVXNVcWxn0gHYAUFVX3lxTE1ESVpjaFI2YTgyckNfUzBkM2ZUSXNGSndGRWRlYWtlZkVTM3RwU01MOFh1a0RJX3dnYVNOQnFUN1JQS0dITms3QlRrLVF3bHEyT0Zyc3M0VkprbS1XRmdtRnBfVDVZcHhuMEJxM25EM01mXzM4YkJFa0tHd292SHZkdTZ2c3FlVjFoWmlyUU1RdkVkdndmbS1paWNNMml3OW1ZSXVnQ3ZrNGZ6V0t4QmpnaG80Q1JtNW8yOUhwYXhneHk5NDdTYVlzQkkyYjAteVdJcF8wZ3B5Sg?oc=5"
-  },
-  {
-   "titulo": "Semana clave para los mercados: el BCE, Londres y Tokio moverán los tipos con la mirada puesta en el petróleo",
-   "fuente": "El Economista",
-   "fecha": "2026-12-13",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQdHJIX3hEVVBxYWJaQkhMVTNWMFFQT3dqR083aVdwalhRYnBidWdfcXpCZGxDOXRKUHZ1dWItb01YYXJzd3BoWkwxQ2lLYW50cEZhX2pwaHZmNHlEVlVtWWRnSkg0VkVFVTZkMnZIV3k3S1Z3cnVBWERHT01INTNocUR0SDl3VTJBN1JHdkJfV2t4ZWt0VU9uWDBUNUZrcHRocXFsS2hnV0lINmFMcGVWcy1aQzNGSEgxNEdnYUl4ZzFqc2VQZmhaVmZSazVidXNUVzNvd2tablVCYlM4MWtGWkFvTWc4YlNFa3piSTdoS3ViUVMwMDQxMWtzdnoycGJ1NDJr?oc=5"
-  },
-  {
-   "titulo": "Wall Street busca nuevas ganancias con derivados cripto vinculados a acciones, petróleo y oro",
-   "fuente": "Bloomberg Línea",
-   "fecha": "2026-12-12",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQmZWOGdGVzVSX2g2QnFQZ01aWnFiNUhFekpfSG5sOENaNjZwM0Fwa3VkWmhtWFNvcWVIalZuZjhTdFNRMlExYlBwTFJ6QkY4N0JKNm8wMFA3dUdxZXZ5MThwRjZfeTRja0xTNTN3ZFZlVFlKWC1XRUloek1nQ2N0TnlaODJVX3pUdlFySmNDaFRTZUhHY2tubXNYaFpUbmg3dUZBVnA2VGhlTHJlMng4aVFBcEpjMHFXR1ZTYXV1VlZuNW0xbzRzTWVjRdIB3wFBVV95cUxORW9VTTd4a3dyamkxX2FuWjd1UlFJcnRVaHpPOFMwdTMwT2M0eTNieHV3N0JXOHFZdE9NT28xYno4aldUek9hZUpiNFZFemo4dkNjTHpYV1I3X24yX251NzBhU1B5WDdnMVNfOGlzTzBWWFIxb05maVRpZW9NRW1tQUNLbEV1d1VIZGtzOXIyQXR3TXMwNVk2UWhvaGRZS0pJVkE1QXRGOERWRzNpQmFwUFZIdGxFYmZyZVlCVjFJZXp2ZHNvZ3dBMlBQM0g1OU4zTGRoRU4wWXhhTDdUamxz?oc=5"
-  },
-  {
-   "titulo": "Wall Street a la baja: Dow Jones y S&P 500 caen 3% en la semana; BMV resbala 3.39%",
-   "fuente": "El Financiero",
-   "fecha": "2026-12-12",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdDJBSHI3RUF3WVI5S2ZCMjdVd1N2Tks0U3JHbW9QSzlJQ0xpMnFUa2RZeF9mX0pVbGRzdXN5Q2NVN05RYUYtNmpNREJpZWJwLWl1bGFNdGNoVzZ5TUpkYVFNUjZ6MzFaT3RUMVZJc2todTREay16Z2tSSFgtcEJYWUpZWDJmaGd3TVFWVXRhQ2RPWm1iTndtbzUwcWU?oc=5"
-  },
-  {
-   "titulo": "La rentabilidad de los bonos que gobierna el mundo",
-   "fuente": "Expansión",
-   "fecha": "2026-12-11",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVFF5amdRd0lNSlc5bmRhemZwX05Edko4anJmNGhsWV92dU14NGhhZy0xWHdxTTZDVDVBWDcyT2ZQeFM1di1QdjFpMTFqNEZtclNBcW40NFpoT2dmT1FmUVFCM2xham1MUWlQQ0JHTlpGZGQxcG04UHZuZEg3V01JOEpVVHdkcElGZ2xPb0FUUWktQzRSOHBZS1pYZEtVbTBxdGfSAaIBQVVfeXFMTnl5a0ttaDdMNE52RHhmME5zbFFZTU01cjU3MC1weW42eFl6V1NZaTVXVkZyLVM1Z2tpNUhWUWQtNTdDS05zWXc2RHJsYzRMeW1WTWR1dGVMT1FFQm02a3BxU0ZvYU9DbDlIYnZQU2lxejE0NHN2QlJRSWg3d1ppRU5sQm1yVjJHZkZuYUNUTzVBYmJPWTNLOERsZUQ5LUl1SW13?oc=5"
-  },
-  {
-   "titulo": "Wall Street cierra una semana turbulenta mientras las tasas de interés y la inquietud por la IA sacuden los mercados",
-   "fuente": "CNN en Español",
-   "fecha": "2026-12-11",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTjVDa2JMSDAyaHlqZWh2dDdUZ05DakRVUFU3RmxXSmdvc2FSNFk1WTdaZ3piMEFxRHV5Z2FOalpPQzlQNTNCUl9TbWdxd2VmMU9haHA0M09IbmdGaER5TmdVZW1ZRmhJUnVjSVRHTVdXdl9IU1JWTEhyaV9iZlBlX2pHZkZodw?oc=5"
   }
  ],
  "tes": {
