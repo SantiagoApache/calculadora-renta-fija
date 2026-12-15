@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14",
+ "actualizado": "2026-12-15",
  "indicadores": [
   {
    "id": "trm",
@@ -26,7 +26,7 @@
    "nombre": "Tasa Fed",
    "valor": 4.125,
    "unidad": "rango",
-   "fecha": "2026-12-13",
+   "fecha": "2026-12-14",
    "detalle": "Rango objetivo de fondos federales",
    "fuente": "FRED (Fed de San Luis)",
    "url": "https://fred.stlouisfed.org/series/DFEDTARU",
@@ -65,9 +65,9 @@
   {
    "id": "tes10",
    "nombre": "TES 10 años",
-   "valor": 13.11,
+   "valor": 13.35,
    "unidad": "pct",
-   "fecha": "2026-12-04",
+   "fecha": "2026-12-11",
    "detalle": "Tasa cero cupón de los TES en pesos a 10 años",
    "fuente": "Banco de la República",
    "url": "https://suameca.banrep.gov.co/estadisticas-economicas/informacionSerie/640001/deuda_publica_tasas_cero_cupon_tes"
@@ -75,111 +75,111 @@
   {
    "id": "usdcop",
    "nombre": "USD/COP spot",
-   "valor": 3520.45,
+   "valor": 3509,
    "unidad": "cop",
-   "fecha": "2026-12-13",
-   "detalle": "Precio del dólar en el mercado (último dato); −110,44 frente a la TRM",
-   "fuente": "ExchangeRate-API",
-   "url": "https://www.exchangerate-api.com"
+   "fecha": "2026-12-15",
+   "detalle": "Precio del dólar en el mercado (último dato); −121,89 frente a la TRM",
+   "fuente": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/COP=X/"
   }
  ],
  "noticias": [
   {
-   "titulo": "De la Espriella tiene en sus manos dos decisiones clave para que las tasas puedan bajar en 2027",
-   "fuente": "Bloomberg Línea",
-   "fecha": "2026-12-14",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPekVfdHFVZWtjZlJPMm44YzlSVHlBRWxRZ0NLR0ZkYWlDZzJBcTNZU0pVdkY3anlSbnVOa2ZxYnlkbGFoWjdzQzF2RXFvT0xFMG5sQTNZcUJ3LWp4bGY4OElobDdtRzh5MDdsbjR1eUhRSXo1V1BvR0hldW0wR1k2XzRsWWhXQnhjTE5abmpxaGgwaXZleUxiUllkeGlKRXZyamgwSk91dGxZWWZWZXZEaUhuTzhxSzkyY0FmWTVGTmhRRDU4d1RKVV8yOUlNcnZpNk9UM2IwNjdxM1JHU1hhUWtDZVDSAfgBQVVfeXFMUHdVWDVMTkpPMVJmVG1mVWxmbU9lQmJTZUh1bERwMTM4SDBLbklKN05vc0IybjVKOUk5bGxSSWVOV253clJXRXF3YkdZWnFNQjIzX1VMU2VmLTJlZjQyamh5VTZYaHpiVmxZUjdBQXJXX1VlM1N0d0F5UFI2bzZlYjE5RmxXWGxnSWpSY3h2QWZfV3RHRXlsR3ZEWExmZG5Kc2RqY3VwamUzQXFCNnFMNXphaThjVjdtOXBFNFQzTlYxS3lDVE15dTlKeUgxdDdoSHlnZ1dfaXh0amdndmZmejAwZEFZUEhoblN0SzFValNQUDhVdGlLWW4?oc=5"
-  },
-  {
-   "titulo": "Extranjeros retoman apuesta por la deuda colombiana mientras fondos de pensiones venden TES",
-   "fuente": "Bloomberg Línea",
-   "fecha": "2026-12-14",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQcTBlMzBUS3Vka0dFWDJxa0lnWURwSFVlTGdCemdiZWVfV3UzVG5DVFpxanRMb2dqU0dXTFJWN2hwd012MndRdnZ5SFN3dXM3dHpMOEhSNlY4VmVaaFp1QVc2T2VhWnlubzBMX2J5TTllbUlkNnZpc1dvQXkzOHBwR2FHU195aV9mOHBpVFdIWXdQelM0SmJrSFJRQnJsS3hWZVhxcTlhZ2lHdnJTbGFYaUtTSlBYNUUzQnpxN3VGaE5xekREVUowUWFFOFR5RXEtdjdpemlhekhnOV95VjFCWE1KU0xzVVpF0gH8AUFVX3lxTE5EZmJkZGdUclZSaHJFNTF3YnkzM0pSc2YxM0NKem5xS3d1emlvc0Zxam5fand1U09FOTFlUWdzTldPZlM0Ync2TTRMSlZmQjJMYlhPUEw0WFRjNFJVNHBMSU1fVFcxbmdVNTJVQ3FPYWloSlQwcGZ4cmtTYXpCMnY4UV9TZDJRS0hkWWdEZnlOUHRRYktaamtOQkE5QXI0TmhoN3dNaHZEXzRuNXhmV3h6eUhySnBtVHBmT200UEhMV2RhZzlmaHdjWTZKbEdTcFkzRnhWaEJnZ1R5Y2pTOHVZWDNMYkpqcmdDSld3MWpVeURMeHFYTTRpVm1Rbw?oc=5"
-  },
-  {
-   "titulo": "Salario mínimo: ‘Podría darse concertación en las próximas horas’, dice Jaime Alberto Cabal / La entrevista de María Isabel Rueda",
-   "fuente": "El Tiempo",
-   "fecha": "2026-12-14",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQazZvcFp6WExGXzZwcEx3N2dyMnpRM21TQWEwNDdvdGJuVlVDellETW5WQmplaGFxMlY2Y1VxU3pFY0Y2dUF3UUhGVmJIOVlGTEh4ZXpDR2tkWmxKME9GdE9sUm8xYmpnd1ZxX1FhUDNrUTBxVUZqRGJ1LXloX1FJRGt5ZWIyLWgwbUdoMTZIOFl1MkYtZzZzNGlxYUN0LUtvT2lyTFRuMHFpNjVROEJZNHVVYjd0aEVjdTV6aXRCams2Q0VwQ0szSWxKVXRBRUNkdHZOazBhT2NndGp4bC1EcFdjZngtblJyeWJIMlZ6OHlUNmVuMjZyX3Y0ek90Tm1TZWVoRdIBigJBVV95cUxPdFVVYjRTaEFYajljRnk4MnpueDNseE9zaXZtd3hEbU0wZklDU1lQTTNxeFJKb1RaRlBFc0lCRzh4TGtnWG1pRmdScy1lMXRVcExRMG1RejFPYmNOUTVGQU10X2M1Z0JURi1WcWxsbDdYX19pR2ZtOFpteDZTbGREUkZxYkd5RVlCUWxEZGhPc05lZjdGRTgwWHp1a3Z4aUVONEZWaXE1cXNJdDRHQkdxeEVRWlJLOUNDZ3A0azlockRpSm1NdFd1cFF5LVl0dlBmR0F3TGhRSEZqdGdZa2tqU3FoNXgzU28xM1hXZmlzZjB2c1Y5Sk9WWFc5VEFMTUpmaWlEMVI3YkNsQQ?oc=5"
-  },
-  {
-   "titulo": "La política monetaria se aprieta allá y acá",
-   "fuente": "El Espectador",
-   "fecha": "2026-12-14",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSVAtcl9Sc2h1MURjcE1ySmJVYVJCM2RObHc0RXcwOTFDQ0JXc3NOSVpqbEFYTkdYWXNkVDBpMVZwb0VsOGZ5WXVKak45SlB2WjlGY0ZQUTd6cHYxV1FDcGotZlVuNHBCd1lRa1JXX0F0MjRYOThlUF9zaTMtS1ZvVFNkQmtNR0l5TE1HaDNWMUR4TkYtUUZxNU9NdURQRXNvb2FfWEMtMjFGSTJiYmpiUkVVc9IBxwFBVV95cUxNSXJMZk9vRXVqZWNzMFRJNHRqTHRkMnB3ZDl6Vm5WOUo2UC1wOENXQ0UtX2g2VzdtUTFjWk4zVkdFc3JJM2VfMTF5ajRETEh6STVJdy1Ha3NURFJ3RVBSUnFhZk5nSVQ3YjJ5RXV4Z191VlhSNkFVZzF5SDFDNnhfRWpSeWQxUUVpWWdZWGFfMkpwWU1mT25MQTFkcVJ1TzJNVVVNZXVPQ19FMDdBSUJJTVo3c3l3N2NmYXlQVlNUN0pHdGluSUJR?oc=5"
-  },
-  {
-   "titulo": "Estos son los descuentos que aplican a los pensionados en Colombia: así cambiarían los topes en 2027 con el salario mínimo y la inflación",
+   "titulo": "MinHacienda advirtió que el Estado no puede seguir gastando lo que no tiene tras recorte de $17 billones: estas son las entidades con mayores reducciones",
    "fuente": "Infobae",
-   "fecha": "2026-12-13",
+   "fecha": "2026-12-15",
    "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOZVdlVXQ2MzBIQTdXVmVaZmZRNTRLVjFFTXA3aUJvSndhVEN4a25VVFVuZTB6Z1AtWHJ5MGxwOEpaMHl1VG1naUZlNFo5dk9jN201SHNfYkRpSXNUcUNXTzNtTTNuRk1RRWdib0x1U1NHbDdleDdrdGk2SWZrV1NsaFd5bG9SUTkwNWphMU84SXdKcTZFblIxTU0zd1pySC0yR1A3dXY0cjBvbE1sSFl1eEFuY0laUTlIUmV6X2dkVEhZLTJoOHBZRGRpc2loVUVFMXh5YUZFNE42QVpCNXJkSmhkY0M2aE9XYzZVaVpYMFNmVkZYTFMwaGZJdEdfcVM2V1dMRDA5UTNMaTg2SUHSAagCQVVfeXFMTkhDQ01Jb0Z4TnJSWjFCV2paU1hjQmlwMFhiSGx3VUpLUXBrUHpERUNnVWtFS1EyaEtVRGk5Zzk4MVF3NDZ0YzA0enNvVW5Sd3RMaXE1bklXODEwaUN4a2NweHMwX1VZQnc5U295RVFmbU9HdndDdE5zSWQ0dk5Yay0ySWxaSGRFeTAwS0k2VDZ4U19rOEZwRWwwejBFNUZ0UHJmUGNMaFdGdlJ0VmdXVk9ubUVCRkJGbVcyUGt1RXE0aktzZU5nZlZhUjZ4VUlSNjAzWER6czBMdndKTzZPcnFPU05QNkxqUHRWc3FQRUw0R1Y1V1VsV1VXXzBQWU1laE55My1ZOUxwOEtFTjV5NGJBal9scjJNcFhPQzY4aWxVNHpnNVVHcW4?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQZE5pNUhxSWVXNlE4YXBGV3VxWHVKT0k4TmlUS29pVTFQVTJTUjdyNGk0TVZXd2FZLWxZZ1NPeUxUcjlsUXlPYnlaQzlzMGpaV1ctWC1ESXEyQlVkX3U2NWZXb19FVUxCaVhKM29zeXh2N2VHNUxaeEw0V2dCd2ZiTnFqd3N0R2d0UlpDRlBFbE9PdTQwSVFldEcyaERMMEhDcmQxbGlkODBsSUs2R2owaGR4Q1JVbXFsSENyZEVQcWV5aTVrWVZKdVZHWUhMbW9hc0U0amFnRU9tSW5jM3RHZnhSdmhxdWNIcHd5SWhHWkJnbm1Ja2haS0lCOTZqWlFzRWtGX1dERkt2T0Y2M2NCUjYyOUcyemxMSVRVbTdrdEJEd9IBvAJBVV95cUxPX2ZTRldxREtuX3B1Z2lMSTB0c2VTUk8yYVVQbGtoc2liT3NJMG9LdDZaOVMwcDBSYjRJTDZGY2U4WW5HdWtFb01kVExrOVpQR2N6Vk9KVDFrQTdNbWhacmRrTUdaVTNhVG9PczZ6cTJzS05BZGl0TEJCa2lEaHdXRU0zVDJNRGh6bzRaWktkX29hcjlLaUdfTHMxdHRVdVduelNiTHRXZnlEZ29nbUtNNlk4QVFuWTJlMVhrVElleXJBYW9RV1ZVMkFTaFhwalpIZ3ZEWlpad0xEYlFwZ0RaelhMQkkzelM4OXhhQk9XVUJvNFAxY0tPaWVrSlp2N2pJVVhHNktoa3FkZ0IwdFNiZFJGd3RoeFdiYXFudl9WbGZiOUVpZk9YWnBRYzdNSW9aRXRfMXFNWWMyVTln?oc=5"
   },
   {
-   "titulo": "¿Cuánto puede subir el arriendo para 2027? Con el último dato de inflación en 6,62 %, esto es lo que dice la ley y lo que debe conocer",
-   "fuente": "El Tiempo",
-   "fecha": "2026-12-13",
+   "titulo": "De la Espriella propuso reincorporar temporalmente a militares y policías retirados para reforzar la seguridad ante un déficit de 100.000 efectivos",
+   "fuente": "Infobae",
+   "fecha": "2026-12-15",
    "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxORGZ2U3BnOGFTd0l4TXFZTlJCcl9ZME1LTEhnQWYzUjVMY1BhNkhPR0drUGo4dDdNd1htX3UtbUJET1NPcDNuUXJPaXpaUmh5WEdMV2F4ZkZfZzdzUkl0WjNGUTNhV2lDMVFucElqSU0tU1pUQ21DMlZKTWlEUDA0ZlBxckQ0MnJsRGV6bzVTa3RNNXhTaWhDcTNOc21HcklKaXpGeEJuY05sQXdjdk1UUE1WS1UyU1BFbnI2UmZ5eVlDQi1MenBpc2c1UUQ4U1hjSkI3TEsyZmp1MW50dTl2R25ydFRFOFA1VWtGVndQOXd2VGIwNlh2OXN3SHo4cmlC0gGGAkFVX3lxTFBkQVc4TnFydEhiNnRzU1hFODIySXZZeFRCeEhnVlZrcW9PNHFnMHZOcWFwNkwxS1ExTXBLN1hsUWZuMjhwZUJlVWdONDRmOUlFQ3VtRVpvSjdscG5UNFBiamRlaEdoSnBwZjVUZjdpRXduVGdMQlFYV0xMcUlWZFFqa0wxQ0pwc25KLXBWUl91Rkl1UDhyRC1EVlZqeGh2cU52a3BmMEw1SzllZTVPZHpULUVXcEpTOElnQUVtWWs1RnAtelpHSmVubVpZbnRjQ2t0Ml9maExlcDFaVTlzcF9IeEFZYU02eTY5cjMyOFhTWG5aUWxFX0stanE2aUlQLU1Yc1JVaWc?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQc1VCY3ozaDV5Sng5eVYyaEdpVTkxX1NKS2tMeWxQZnJtTUNGQjlaSUxOQmFYWm03NW5oMTJVaFp4NE11Yl9XVGhaYzJDbjEwYVdoejQ3SU8tTm5aLVZwNFB4RERNSk1IYXRJVXgzbjBRVjhremNtOExlRGVqMjlVV2Z1X0FJeTlLZmY2a3IwT3cwNXRRMHp2UzNDUlIwWlM3OVhLNFNVTTc3QWRrWHh1M3hqOXNQQ2VJejNWMm9XbDFWc0x1WUhHZG16OGRBVDdCMEpYOThJRjAzTDFkRWdqX0Q4TTdDLTBJZlB6UGdfc1NxRXF3azJDRzhLaW9uZXNTN0l2WE9KS3A5NUJDNkhNc2lqZmxvTkRCQ2ZWOEt3bFJfS09vRXM3RS1ERjRwY0xpM0ZfMEwwdEg2OExjYVM4StIB2wJBVV95cUxQRWhTUEszN010dE1WakQxVE1Uc1E1VmJad2Rob2R1aVVLVHpSMU95TzRQU1ZrUDVtcktSekY0UWl4czVwVWxoQkxwN3RzYU5WLWdrNVFXQU9UWmluREpvWXVWVlFXaGNDdnhfYmo2OEJLdHR3TjMtTHhQZDBsQXdlWHI0V3VkVUVUYS15ODh3aVRaOVRNSFdTdGs2amUtaXBmc285YmFBZ3FtTFY4NDhmd0xGNC1sTjR4ZW4zOTI0TW8tZnprZ1pqZUUySksyUm9ta01hMm9PSzdNM004dDR5bjNkcjFDbXJoR054MDNrc2Qwb0Q0YVhXZGRJcnhzX3c5WFRDbnBHWC0zZnZITjFxQVMyVjRJNGc1Q1ByLUltSmRkemxIRXJmdWtlTDJDUXRWTmVxTzlmYXJ2WUpXNy05UXNyeXl2SFJBWUgyVlJGdXE2UGZZVzZzbEFZdw?oc=5"
   },
   {
-   "titulo": "Cómo invertir en 2027: las estrategias que recomienda el mercado para afrontar el riesgo argentino y la volatilidad global",
-   "fuente": "Forbes Argentina",
+   "titulo": "Abelardo de la Espriella firmó nuevo decreto para reducir el gasto público de Colombia e informó cómo avanza la disminución del tamaño del Estado",
+   "fuente": "Infobae",
+   "fecha": "2026-12-15",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOMXFkdlZVMERwdjBpaUVVckpHTmlBdVVOWWQ4VTRLdUxaXzJYVm9PZkVlX3NmcE9EOUpBb0pYdmZfWEU1S3dNbTFlVjJrMVBuOWNCclNfdVEzalhmTDhrbHMwYW1vbUR2N2JsZGUwVWE1VWQ5NmxQS083YjNPS3Y0MmhCVWxRRjZLdXVLWEN5OFFnNHlCX2YzTXJzOEJQanRtYjg2czgxTTBrQjJxVG5vUzhpOGtjT0dKbU9xcnhkbHYtb0VmUTV1NTZQcUM4bnNnR0FzT0lpeUN4S2MwNzZzZkVoSDlTQWlaU2ltSHJHdFBsejVRNEI3YU10azUzRXRRZXNyZ0pPS1RzRlVnQ0U0RnhuTWJ4SEFfTFHSAbQCQVVfeXFMUC1OekhtSmg1VjVoQlZ0ZVVtQ210VUFOWTY1eWZYWEZHa0hwR29wZUZHMUZrZDhkVlVFUzQ5YmI0SDdTOElrSXQyYmIyY1hxOXl1cDY4T1QxcnZ5SG1LT2Z5bWxDZlh1ajZWTzFzMmFEZlB4LU9ObFRDb2I3V3FUSnhaakZtVEk4RllsOFc2d1prUWl5a01vZ2dBbVBIVjB6NXd5NDIwQlpqMjNwbGtfZEJFelNQNXRJR1U1RjZuaEdoYWpvdU9ZcXF1WFdHNE5KZnJDMFl0U1JJaWZZaUdDSW51TWx0YTlzNUZPYzdrZnVzeVA2alFLME5OQUhOU0ZQY1k0X2dxdWx3T0thZ2praFNaaHZSZ0ljWEp5V2hhMUNiQWhTb29GWExNTDdNaHZGYUQtaEg?oc=5"
+  },
+  {
+   "titulo": "Precio del dólar en Colombia: tuvo una nueva bajada, pero sigue caro y así cerró el 14 de diciembre de 2026 en medio de un entorno menos favorable",
+   "fuente": "Infobae",
+   "fecha": "2026-12-15",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTHYxaW04SzhHaUdkV0d6YTkxMG8wUUpBeFhNeXhFa2tKSnJ3YVNZMG4zNFViTk56ZUtLd2l2MGV1WG5mZ1Npa082S09iY2hqbXFmYWw0WE9MOWlLOGJUeXpVYUpjVUd6c1JVVzlLR2lBbm1hdmMyc2JZNWVvQUxVNFd0X0FzbW4za0NKU2k2Y2tnSnBDTWxmRTJSRXNXZVphZXJ3RTNkQUpVbTDSAcYBQVVfeXFMTkRDSUxxSU9OS1k3QTdwUmNLU2VEenZGdFluQXJVUGZjTllENGF1VXJPSVNKczFueWtZTnRpS1loRFpEZU1jbFZvTmZGYUFONE9oQ1hPckhoWm05VFJsZ3ZrY0g3cDBGY2NoOUtKNkhlNGlvY181cUZ5cnpnZ1dteGZfNHN3YjNUcTlOakRnNUJkZnRFU1BnRVJ2R3M4N2tpbURmOEYzQTZsS09Dekplak5nd21qb1BhczBtcXdYVU1VY29xc1VR?oc=5"
+  },
+  {
+   "titulo": "Las alzas del diésel y del Soat sobreviven en la ponencia final de la reforma tributaria y quedan en manos del Congreso",
+   "fuente": "EL PAÍS",
+   "fecha": "2026-12-15",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPT3ZlTG5hMDRfR1VwaXpvSHM2SWM4MEs2d0RSTFFsY2hra1pTRXNPNGlMaWVZNjBzcEpxc0dwbDJMQ0c1dElSNGVMTTZfMWRPckExMnNLMWtleHFqYVF3NG1oZzhrcWhSaTUyZlVRcVJXQnZiSklhbEFQOFZhZXBQSVhKYjhENEhpN1RCbWNIdjJCdENPU29jR1VQMXJlVXlIYTl6WF8yRnJCbmpDTGZiWkluU0JFR1I2NVJrc3I4REZjbkJHb1FiUmU2TEtwaklqdWUxekRxcFpMZGlaOFdkTGtyRmZyemd2NUg0dWxIWjhTd0U4MVhUT2p6eEtuRURh0gGUAkFVX3lxTFBIMTczRlJrWmV5bTFFTEJIN0ZwdzBHZF9qazJQRTNiRFlyRV9ybUNlT1JxalNlU2ZwLW1lc3ExWUVhOEkxMlNZNXczN2lQMGRZd2RoU2h4dDl0R2lYYUJvc1RGejVpMFE5Vk84Rm01b2JNRzhfYjJDbW1OVHNVdE4yc2Z4RVFiaUl3dzBvWHVnaFl4SmppRXVaVnZ2RVduS1ZydFpiV1RnTmJ4LWp2V1R4bVRkYzFha0pxRjBfd1FtMUpmb0dPS3hqeTZmTThlMURzUUNTRl9vZVYzTlYteF9tODdaTjdxOEtESy1rRHNHMXc1S2pWd3BHaW5VSWNKMzc5UXc0UF9xRHYyRFNTNTZSSHFUTQ?oc=5"
+  },
+  {
+   "titulo": "Corte Constitucional mantiene en firme fallo sobre reforma pensional, pero aún podría cambiar su fecha de",
+   "fuente": "Valora Analitik",
+   "fecha": "2026-12-15",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZUZWMVBGS2NQaHY2bVNxYUVtbjdUQXV0RHA3TWJOdjhOY1R0VTd1SDNjOTNUV1BSenBfQzFhVVlzZm0xdHQzUXZsaldoeUgzOUpRZkFlSWNFX0pBeEpGNmtsMkVDQ1lMcHBRcWZVRlVvMU16Z1RSZXJOXzNCQzVwNmpDQVp4c1lnQTNkeUhzYTB0WUU3aW5tRXJTQ3JFd2MxWmZmTjl1ZjNJd3V6SXNvTjhfaGlxVFU3UTJPcDVmSnNWYWFJSy1vTFpSR3pWWWNlMENZcnBtQUNSLXFkYTRYbW93NzNscFpV0gHuAUFVX3lxTE90aDFFclkyNXpkY2NLTkdjMTRjMnNzZ1VtcEVXZHdFZkx3YVhySTlXQkZzWnFZbXRwbk1TOU8yYXpUaF9kX1cyUnhNaXg1QU85VVljSzZ6WkowdU9YWXJyQmlVSnBWRFFVcmRFNHRPYTlaM09XQ2RqNF9aUUJGZzZSNmR4Wk5JWWlqT09LTnNhZ1JRWkw1T00taThlNkVCX0Q2OEJiYUo2QUpGTFBWS3p2YzR6ZVRiMG5ITTRVYWxSSlRMdDQtU2k3Z1lyZmw1NVZpZzVZY09WQlpZTThhczZXbUpQQWotSUYxdVVrQXc?oc=5"
+  },
+  {
+   "titulo": "Cuáles son los 9 valores refugio de Wall Street ante el caos de la IA",
+   "fuente": "Expansión",
+   "fecha": "2026-12-15",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ2ZIUkhuMy1wdFE2RE9QZFkzMFhGeFZsUjdUYXBtZTl1QzcxT21XS1ExUFpmeHM5NnV3bHRsRUdkMEx6TFVPcm5LN2pqajkxZHpTVzZob2lxVjVRbDJSQ0NmR1YwZVJrVmRDNnEtUnVObzRsZmxxUUlUVmxvOENZQXBzazFWM1RsNUhiOGdoVzk5N1NpRS1V0gGXAUFVX3lxTE1zZkZ3RmRkNTRIYy13VG5hM2RxdGUxNTE0am5GSE4zdTBfOS00VkFzMktzRXFUb3hnUWJBZG11S0RkTG9yYXZuMHBsMlY5aWdUV3Z4WkFnRzF0NUROUkhsenc1OG9LU3dFZGZ0T3lQd1VhNGNkZ3dvZWdKWU1kS3pQT24zRVUyNW85WEppXzM3b2VmNVJjZHM?oc=5"
+  },
+  {
+   "titulo": "Grifols y Acerinox fichan 6 gigantes de Wall Street para salir a Bolsa en EEUU",
+   "fuente": "Expansión",
+   "fecha": "2026-12-15",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPV2dxSWZUWHJ1bFROYkdrTTlRQWVvamJQWWFwcG1oN1pEc09uQjlmMTUxSllYYXBWMjVFQ2NlUEJEN2syejRLa1lQZi13LVVTOGI4cnhmOE5adGFyZkUzZXFrVVB0UDN0WWNtT25ibVBCLWxOa0d5MnFHWnNJTUp3OGUyRFZFTkNtM0dNUHZ6YlVxWHFxMVFfQWlKN0dLWjBfaEtENFhtemsydzV0NkN1TUFXbUlJdHhwNUw1WGJuX3p1ckhpUk5YN1FTS0FBUy1hUEE2aC1n0gHWAUFVX3lxTE1aNTItNUl5dmNXVjkzUVBRWEkzUy11cG14NWhJY0NudFpzRmZlSXFNYlNDMzYtQU0zMUYyeEhaV3J4VFJzUDF4S2FULXg2QzVybVdEcHhOUzNsLTFBQVpzOWk0Qm1EclI0NWxVT01ySHZ6Nm45TTBiUmJUSGVueWsxNVF4dUpKT3hPWlZOWHFCSEJtc0UwR09kbGoxYzF3TWxVTXZCalhya3IySGJWcklMRGJWMktQYTZsYndFVUJ0Mjcxb0lSXzhjcXoydEU2SGRUb2lPMVE?oc=5"
+  },
+  {
+   "titulo": "La BMV y Wall Street caen previo a la decisión de Banxico",
+   "fuente": "Expansión",
    "fecha": "2026-12-14",
    "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNX29fVHQtQkRwUnp0U1E5VEk3cm45RmhORHdJcGFwUmZVMXBoY0dseEhDSnZ6NTZtbGgxZGVZU1IwS2NpX1FieGNxakMtNDcwR3JQczgwM20tZzZzYU1WbHFhc0FwOXVhRHJweXkwaHFwcFVqTmV5azBfSFJVSHZCZjVPaEQ1UjJCMjFTcF9lX2lqdTJ0Y19CMUJ0TTI3emtqaGpkTG9LN056T0tMODJaQlNRU3JxeEZhWVNBSE5GenA1QXhFbzdsSlZneldwV09VNmh1ajRLONIB3AFBVV95cUxOcnhzcU5iMF9jZV91ZFBkcDZOaU5NOFpmMEp5TWRGZThQcDBWRG1pMC1hX1c2NXMzUGpFamdMU2toMk0wQUFUTmQtVUZkWVNkdXFLLVNNT0Q0LVhvRjM0SVduZjYyMF9PSGc5aHpXWjNKVjNNRkRlaFNRU2M4dnhBeDgwVjd1dml3V2xUZG1kN21PSXQ0eko2WEtIUmh5TU5rM0RJenJ4UUhQRTl6c2ZaaEdzbDNsTUlOWnhoaVMzeDVkZXpRUDVndm9jOHRFaWQ5NmVrTDBfakpBRV9W?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTFBFZ1ZSN2RZdlE5VmR4UHhxQ21kZ2g0NG42MGdkWTRTQzJRYmJmM2tWQ0JUbWdsRGU1ZXMxcEpHdXZodmZIN3kxaEFlTTN6QnQxWGx4emstWkdkbm11M2d4ZUVORU5XcTkya20zM25TREQwRWpvczVQakxITWM0NV9scFJqRnPSAZQBQVVfeXFMT04yTHZOTXluVU5LVUNaVklQekUtUUNGNWttelc2R2l2VXB0VlhhUnVVRkZ2OGJYUS1teUNJZWJmdUoxcEIwdWREZUNjYVFkUTNJRFVuTVV6amJLYkpGQ0V2YzBNTnZmUUtMeGFPNU1Gd0daanlxVk1yTElXNFZGaFNOTVFHdHNPRHBsLWo5UDVrUFAwTw?oc=5"
   },
   {
-   "titulo": "Wall Street respalda a Anthropic con recomendaciones de compra tras su salida a bolsa",
-   "fuente": "Bloomberg Línea",
+   "titulo": "S&P 500 cae en terreno de corrección mientras el Dow Jones pierde cerca de 500 puntos y el Nasdaq retrocede más de 1%",
+   "fuente": "El Tiempo Latino",
    "fecha": "2026-12-14",
    "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYUNsUFBibTVIc3FmbHIwMkdZRWRFcU5KcVVNdzFTUkFxZnYzd29uT1RTakdHbDZIS1l1NzI1RWpyNWZNQVBKVTBqdlFIMFJYZXhGd1JfeUwzMXhxM0hjeE9ocVRFY1B3R1h4eVJSM0ZnYUE0b1FuUExzZVQyekhTMVdfaFVaeHlOMGI1LXJ3REs1cGdJdzBoWjVxbnZXaDJEU2x3OUt3LWRfWkdrblRESmpCRUtZT0hHdjlvcFpkcVhsRHJl0gHYAUFVX3lxTE5xeS1HNC15R2FwUlZ2UHhFZE9KSTVXcEpKbldpSUtSeVEwOWNQMGZ1MUlaOXU1cGlRSXItbXhuM0FCbFRyQjVkT0dHNVdHSWstZjhaYUFBOW15WjAxb1JuQkk5NnZsTExBQ1JkWC0wSFV3YmxOOTJpcm4wbkJkREpCRzRTMWUwZExOQ2hCeTk5c2p0emZROUYzaWFpSTM1MFJSUkd4eXc1TUVwMlBOXzNJclpna3hFU1hQZi1IXzM5U1d5R01tRjcwTHhCNE1GODVZdEZGY213Xw?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQN2lRNDVVZGczVHVQQmI5WE1qbk5XclJQVC1kWVNYb3lra2t4UmpRS0RYR1o2cUt1dXFTeFc3ZVNwWnliTG1Pc2N5YS0wb0pRZmZQNml5aUthdGdFVFlKbkgtX090MVZWSTVHQUxkaDJJd2huREpsZlZfSDJCTDB1cS1IU0xsb1ROVTNyUlJ6cTJZMGM0bDJtNkpLd3BkTE9uMVdvajFoVHVhaHl0cHp5WFVsbW9qVEk3cFBKUVMzcEJfX3QzTURHODE4MldmbTVYdVZKTnR2VC12TU01Y1BlSUp5WkRIUzdtSjhmVk9OYVp6YXBKdHpV?oc=5"
   },
   {
-   "titulo": "Las bolsas europeas rebotan: Wall Street en foco tras la Fed",
-   "fuente": "Investing.com España",
-   "fecha": "2026-12-14",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQM0lKQ2VSU09BVjdVN0ZibUk2Rm1WM2NpY1I1Rm9rM0R5cUZoOG9YeGlfU29nTS04enM0Y2NDZUxKQzlaYkxwRDVXNzhwWi1hRXlrOEQwVm1rVTBLRl9wUFB4Vk11bGU4Sll4djJaaHVLYUM2Vm5iajA0ZVBCRmdESW9GMTdpTHVEdXIxc1NrY01CNlRvb1ptSWVjZUpadFJ5SDZwNHgtckxFcDczbXExUw?oc=5"
-  },
-  {
-   "titulo": "El BCE se dispone a cerrar un año convulso con un tercer aumento de tasas",
+   "titulo": "Precios del petróleo suben ligeramente ante nuevos ataques en Oriente Medio",
    "fuente": "El Economista",
    "fecha": "2026-12-14",
    "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMFFaQy1ZUm5DenVUbDhzOHBnN2ZuanpFbHVsbzgtcHRrS1pTX1hRYjZvcmp2Q0tVRV9EWlB6ZVVLRmdyYThNUzd0NF9qNEFyaGJRdFVheGNaazJnaWNabWp5cGVtRTFzQkVMMHdia2M1SEJEbjc0dTNMTjNoNEdZbVVxNXczLW9UdVpjR2tZZEVEUTlVSEhmeFFyN0J6TTd3YTZ5ZnZhNUNXMGpubktxN1Y0RlA0MlV5Yk5ZckZFWdIBxAFBVV95cUxNODdUWDVWcndmc0lib2RlSjNDREVVN19zYjZWZ2ZlVlhqUXFBZURqVlFGOWpoVmtUUHhOeWZfbVlXQS02Z3JXdHRGMFFVV0NoNEdZVEJuYTBmMURnazhScW5WTkU0Tkd1Qk55dld1OG8wckY0cHMzSVhUVUIta2k4dlVfUm5aUjhHM0VlU1BrdUpmX2ttNzR3ZkZhYU0zZTgyTmt1MVZGQ0t1VFZXVG44c2ozSFQ0ZFFMUklIcUxUd3E1a2pN?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbTRFQUpzLXVRcDU1S0JYVm11d1FiZWZ1VXNNU0pnRENCSFhrLVNramRBMV9HYmJlZGdXUjBXYTRid0ZpS0xpSDlqVHVHaDRqYlF0cjNMVzB1c1l3SXVucWlqWlg3eDZuWklZd2Z6RUZIcHlHMlR4Yml4NXNsV2dwWUx2ZUhkREFwYzNtd3F3aE1Xb05MYlUxRE1LWlBsdXpOVlFYMXM3WHRpaU0zdmlMMHZLRnhiYVlGN3hLYV9sSFVlTDjSAcgBQVVfeXFMUHZTbmFZYkVHUF83OEgxQ3lUZWpHTUVQekJrdHRmU1VUd2pLWS0xSFRrOWl1bUtlUGRiSmI0RHp0QVBMcmFPcWtYYVpoQzZHYVduUGctdXZ1U1NGbXVTTkp3M255THNmZmxHUjFnUHUtRUVxZU1UajktdlRVTjJJeW5PUmhSOFZFSFlXWFhiTF85SnktUFFUaHh6YUZMLXJmR01yM3BYS1hKV05iWGx4ejVnQlk0UnJIZ2VVOEM5Q2tGOWZjcUFkWDc?oc=5"
   },
   {
-   "titulo": "Oro ganó con fuerza el viernes pero cayó en la semana",
-   "fuente": "El Economista",
+   "titulo": "Los mercados aún no están lo suficientemente asustados",
+   "fuente": "Expansión",
    "fecha": "2026-12-14",
    "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZDVIWUJTZ3VDSkNCV2hjSFhPUi05MWl5VGNqNkQ3cWtrZ2VEQ1IzYWRWU3FUMlVZcDNRU094MjB1MDN5QVNyNkduUkQxTFRZZWpTb1JtZkFoTWNYQ0d2b1c5OUJxMGxJU0pQR2ZXNWQ1SHB0WjR4RnJqd3J0RVlfTFF1dFJoQzJrcHM4blUzZ1dWZUdVc3gwSlhtQ1Y0Z9IBowFBVV95cUxNc1RibG9GZ0p6RTZEUXVQZFRxbUwyb2Q2eGpaNnN5Y2hfSWNNWWlVclpwVTZEeWR4c3YyaGlaclRkd2tQVFhKUVpYZ1p2RERqODJxTkZxcXpWd0JQeDNHVG9XdFAyZ21VMDVEQUsyUEc5MTB5b3NVUWNUdUxMQ1JCNTNpVFBQME92eFg3b0JEdWs0MXp0eTFneThNRkQ1YlZoUklR?oc=5"
-  },
-  {
-   "titulo": "Las universidades que apostaron por Elon Musk y hoy cosechan ganancias extraordinarias gracias a SpaceX",
-   "fuente": "Forbes Argentina",
-   "fecha": "2026-12-13",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObC1UQzJtSzdUTkRuTVBRODlRblYyakJOT0h0TjVlQ1VKdjg0WWttYzZLQksyNzFHMXFIT0M1cnNVRjNfVGVJQ05jaGcwZ3JfTVo4aS16SURoT2ZZWG1rZ0FEX3BxMW5iSTRWSjZMSzZERThJeTVkSndpWXdCTUxsbU1qR25jNXdjRHY4QkpUOENXYjRFc2VZRnMxdW5TeG5lbURjRkQ4bDV5bVlNd01zXy12QjZ5dWprYTBSUkRlckNsb0xScDcwb3d1VkxTVXNVcWxn0gHYAUFVX3lxTE1ESVpjaFI2YTgyckNfUzBkM2ZUSXNGSndGRWRlYWtlZkVTM3RwU01MOFh1a0RJX3dnYVNOQnFUN1JQS0dITms3QlRrLVF3bHEyT0Zyc3M0VkprbS1XRmdtRnBfVDVZcHhuMEJxM25EM01mXzM4YkJFa0tHd292SHZkdTZ2c3FlVjFoWmlyUU1RdkVkdndmbS1paWNNMml3OW1ZSXVnQ3ZrNGZ6V0t4QmpnaG80Q1JtNW8yOUhwYXhneHk5NDdTYVlzQkkyYjAteVdJcF8wZ3B5Sg?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVl9zMzNqandJZ1NIb0lydTlha2hqSTNZcFZuZlF1U19uMWswd3ZRTmZPRWNORnZXS2RjVG9HX05tZTc5cjFadm5YWVR1bHJvY2UxTUxqaVJjdlc0SFpudUkxTWV2Zmt0aDg1dFBRc2FraHR5ZTVnZ0xDclR3VFdhdTY3c0QzQUtjT1A1TGZmOWxZd05PenhvRldxdU1IRVRVVFRaOGtNUzRFWTdQcHowb9IBsAFBVV95cUxNVl9zMzNqandJZ1NIb0lydTlha2hqSTNZcFZuZlF1U19uMWswd3ZRTmZPRWNORnZXS2RjVG9HX05tZTc5cjFadm5YWVR1bHJvY2UxTUxqaVJjdlc0SFpudUkxTWV2Zmt0aDg1dFBRc2FraHR5ZTVnZ0xDclR3VFdhdTY3c0QzQUtjT1A1TGZmOWxZd05PenhvRldxdU1IRVRVVFRaOGtNUzRFWTdQcHowbw?oc=5"
   }
  ],
  "tes": {
-  "fecha": "2026-12-04",
+  "fecha": "2026-12-11",
   "pesos": [
-   12.46,
-   12.86,
-   13.11
+   12.95,
+   13.26,
+   13.35
   ],
   "uvr": [
-   4.93,
-   6.8,
-   6.9
+   4.75,
+   6.92,
+   7.06
   ],
   "plazos": [
    1,
@@ -187,339 +187,339 @@
    10
   ],
   "mes": {
-   "fecha": "2026-11-04",
+   "fecha": "2026-11-11",
    "pesos": [
-    12.34,
-    12.89,
-    13.22
+    12.48,
+    12.63,
+    13.06
    ],
    "uvr": [
-    4.84,
+    5,
     6.9,
     7.09
    ]
   },
   "anio": {
-   "fecha": "2025-12-04",
+   "fecha": "2025-12-11",
    "pesos": [
-    10.14,
-    12.12,
-    12.62
+    10.42,
+    12.58,
+    13.11
    ],
    "uvr": [
-    5.16,
-    6.09,
-    6.15
+    5.68,
+    6.29,
+    6.3
    ]
   },
   "historia": [
    [
-    "2025-12-04",
-    10.14,
-    12.12,
-    12.62
+    "2025-12-11",
+    10.42,
+    12.58,
+    13.11
    ],
    [
-    "2025-12-12",
-    10.51,
-    12.42,
-    12.9
-   ],
-   [
-    "2025-12-19",
-    10.55,
-    12.83,
-    13.1
-   ],
-   [
-    "2025-12-29",
-    10.82,
-    12.5,
-    12.82
-   ],
-   [
-    "2026-01-07",
-    11,
-    12.74,
-    13.01
-   ],
-   [
-    "2026-01-15",
-    10.91,
-    12.3,
-    12.41
-   ],
-   [
-    "2026-01-22",
-    11.13,
-    12.41,
-    12.58
-   ],
-   [
-    "2026-01-29",
-    11.56,
+    "2025-12-18",
+    10.67,
     12.64,
-    12.67
+    13.07
    ],
    [
-    "2026-02-05",
-    12.29,
-    12.93,
-    12.95
-   ],
-   [
-    "2026-02-12",
-    12.59,
-    12.99,
-    12.96
-   ],
-   [
-    "2026-02-19",
-    12.64,
-    13.22,
-    13.33
-   ],
-   [
-    "2026-02-26",
-    13.36,
-    14.06,
-    14.07
-   ],
-   [
-    "2026-03-05",
-    13.32,
-    13.81,
-    13.58
-   ],
-   [
-    "2026-03-12",
-    13.34,
-    13.91,
-    13.71
-   ],
-   [
-    "2026-03-19",
-    13.34,
-    13.73,
-    13.55
-   ],
-   [
-    "2026-03-27",
-    13.46,
-    13.56,
-    13.27
-   ],
-   [
-    "2026-04-07",
-    13.35,
-    13.6,
-    13.44
-   ],
-   [
-    "2026-04-14",
-    13.06,
-    13.3,
-    13.05
-   ],
-   [
-    "2026-04-21",
-    13.09,
-    13.21,
-    12.94
-   ],
-   [
-    "2026-04-28",
-    13.49,
-    13.65,
-    13.37
-   ],
-   [
-    "2026-05-06",
-    13.48,
-    14.03,
-    13.86
-   ],
-   [
-    "2026-05-13",
-    13.49,
-    14.26,
-    14.17
-   ],
-   [
-    "2026-05-21",
-    13.57,
-    14.51,
-    14.33
-   ],
-   [
-    "2026-05-28",
-    13.36,
-    13.94,
-    13.74
-   ],
-   [
-    "2026-06-04",
-    12.48,
-    12.75,
-    12.68
-   ],
-   [
-    "2026-06-12",
-    12.36,
-    12.38,
-    12.24
-   ],
-   [
-    "2026-06-22",
+    "2025-12-26",
+    10.62,
     12.22,
-    12.04,
-    11.86
+    12.54
    ],
    [
-    "2026-06-30",
-    12.18,
-    12.05,
-    11.94
+    "2026-01-06",
+    11.01,
+    12.77,
+    12.99
    ],
    [
-    "2026-07-07",
-    12.15,
-    12,
-    11.89
+    "2026-01-14",
+    10.96,
+    12.58,
+    12.7
    ],
    [
-    "2026-07-15",
-    12.12,
-    11.9,
-    11.78
+    "2026-01-21",
+    11.08,
+    12.32,
+    12.43
    ],
    [
-    "2026-07-23",
-    12.62,
-    12.51,
-    12.45
+    "2026-01-28",
+    11.43,
+    12.55,
+    12.63
    ],
    [
-    "2026-07-30",
-    12.45,
-    12.28,
-    12.22
-   ],
-   [
-    "2026-08-06",
-    12.26,
-    12.08,
-    12.02
-   ],
-   [
-    "2026-08-14",
-    12.17,
-    12.03,
-    11.98
-   ],
-   [
-    "2026-08-24",
-    12.11,
-    12.17,
-    12.18
-   ],
-   [
-    "2026-08-31",
-    12.27,
-    12.71,
-    12.84
-   ],
-   [
-    "2026-09-07",
+    "2026-02-04",
     12.16,
-    12.36,
-    12.41
+    12.87,
+    12.81
    ],
    [
-    "2026-09-14",
-    12.3,
-    12.62,
-    12.71
-   ],
-   [
-    "2026-09-21",
-    12.38,
-    12.78,
-    12.89
-   ],
-   [
-    "2026-09-28",
-    12.45,
-    12.94,
-    13.1
-   ],
-   [
-    "2026-10-05",
-    12.49,
-    13.22,
-    13.47
-   ],
-   [
-    "2026-10-13",
-    12.42,
-    12.98,
-    13.15
-   ],
-   [
-    "2026-10-20",
-    12.15,
-    12.97,
-    13.24
-   ],
-   [
-    "2026-10-27",
-    12.08,
-    13,
-    13.31
-   ],
-   [
-    "2026-11-04",
-    12.34,
-    12.89,
-    13.22
-   ],
-   [
-    "2026-11-11",
-    12.48,
-    12.63,
+    "2026-02-11",
+    12.51,
+    13.05,
     13.06
    ],
    [
-    "2026-11-19",
-    12.67,
-    12.67,
+    "2026-02-18",
+    12.59,
+    13.16,
+    13.19
+   ],
+   [
+    "2026-02-25",
+    13,
+    13.8,
+    13.97
+   ],
+   [
+    "2026-03-04",
+    13.41,
+    13.92,
+    13.74
+   ],
+   [
+    "2026-03-11",
+    13.33,
+    13.66,
+    13.41
+   ],
+   [
+    "2026-03-18",
+    13.33,
+    13.7,
+    13.52
+   ],
+   [
+    "2026-03-26",
+    13.35,
+    13.6,
+    13.37
+   ],
+   [
+    "2026-04-06",
+    13.41,
+    13.63,
+    13.41
+   ],
+   [
+    "2026-04-13",
+    13.14,
+    13.37,
+    13.16
+   ],
+   [
+    "2026-04-20",
+    13.11,
+    13.18,
+    12.89
+   ],
+   [
+    "2026-04-27",
+    13.42,
+    13.52,
+    13.21
+   ],
+   [
+    "2026-05-05",
+    13.48,
+    13.95,
+    13.78
+   ],
+   [
+    "2026-05-12",
+    13.33,
+    14.04,
+    13.94
+   ],
+   [
+    "2026-05-20",
+    13.62,
+    14.68,
+    14.53
+   ],
+   [
+    "2026-05-27",
+    13.37,
+    14.06,
+    13.89
+   ],
+   [
+    "2026-06-03",
+    12.52,
+    12.82,
+    12.76
+   ],
+   [
+    "2026-06-11",
+    12.45,
+    12.58,
+    12.46
+   ],
+   [
+    "2026-06-19",
+    12.35,
+    12.17,
+    11.98
+   ],
+   [
+    "2026-06-26",
+    12.23,
+    12.13,
+    11.99
+   ],
+   [
+    "2026-07-06",
+    12.14,
+    12.02,
+    11.92
+   ],
+   [
+    "2026-07-14",
+    12.13,
+    12,
+    11.9
+   ],
+   [
+    "2026-07-22",
+    12.41,
+    12.32,
+    12.26
+   ],
+   [
+    "2026-07-29",
+    12.52,
+    12.4,
+    12.35
+   ],
+   [
+    "2026-08-05",
+    12.3,
+    12.16,
+    12.11
+   ],
+   [
+    "2026-08-13",
+    12.19,
+    11.96,
+    11.88
+   ],
+   [
+    "2026-08-21",
+    12.12,
+    12.22,
+    12.25
+   ],
+   [
+    "2026-08-28",
+    12.32,
+    12.59,
+    12.66
+   ],
+   [
+    "2026-09-04",
+    12.17,
+    12.4,
+    12.47
+   ],
+   [
+    "2026-09-11",
+    12.2,
+    12.54,
+    12.66
+   ],
+   [
+    "2026-09-18",
+    12.38,
+    12.79,
+    12.91
+   ],
+   [
+    "2026-09-25",
+    12.42,
+    12.9,
+    13.06
+   ],
+   [
+    "2026-10-02",
+    12.44,
+    13.08,
+    13.3
+   ],
+   [
+    "2026-10-09",
+    12.57,
+    12.94,
     13.05
    ],
    [
-    "2026-11-26",
-    12.36,
-    13.23,
-    13.57
+    "2026-10-19",
+    12.17,
+    12.99,
+    13.27
    ],
    [
-    "2026-12-03",
-    12.53,
-    12.86,
-    13.1
+    "2026-10-26",
+    12.03,
+    13.07,
+    13.36
    ],
    [
-    "2026-12-04",
-    12.46,
-    12.86,
+    "2026-11-03",
+    12.33,
+    13.02,
+    13.35
+   ],
+   [
+    "2026-11-10",
+    12.51,
+    12.62,
+    13.03
+   ],
+   [
+    "2026-11-18",
+    12.63,
+    12.67,
+    12.99
+   ],
+   [
+    "2026-11-25",
+    12.55,
+    13.27,
+    13.62
+   ],
+   [
+    "2026-12-02",
+    12.51,
+    12.81,
     13.11
+   ],
+   [
+    "2026-12-10",
+    12.67,
+    13.16,
+    13.39
+   ],
+   [
+    "2026-12-11",
+    12.95,
+    13.26,
+    13.35
    ]
   ],
   "fuente": "Banco de la República",
   "url": "https://suameca.banrep.gov.co/estadisticas-economicas/informacionSerie/640001/deuda_publica_tasas_cero_cupon_tes",
   "bidask": {
-   "fecha": "2026-12-04",
-   "pesos": 6.24,
-   "uvr": 7.09,
+   "fecha": "2026-12-11",
+   "pesos": 5.96,
+   "uvr": 13.66,
    "url": "https://suameca.banrep.gov.co/estadisticas-economicas/informacionSerie/640002/deuda_publica_bid-ask_spread"
   }
  }
