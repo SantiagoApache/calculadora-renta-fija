@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15",
+ "actualizado": "2026-12-16",
  "indicadores": [
   {
    "id": "trm",
@@ -75,98 +75,98 @@
   {
    "id": "usdcop",
    "nombre": "USD/COP spot",
-   "valor": 3500.23,
+   "valor": 3499.99,
    "unidad": "cop",
    "fecha": "2026-12-15",
-   "detalle": "Precio del dólar en el mercado (último dato); −130,66 frente a la TRM",
+   "detalle": "Precio del dólar en el mercado (último dato); −130,90 frente a la TRM",
    "fuente": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/COP=X/"
   }
  ],
  "noticias": [
   {
-   "titulo": "Los mejores CDT en Colombia para cerrar el año con ganancias: estas son las tasas",
-   "fuente": "Noticias RCN",
-   "fecha": "2026-12-15",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYmplb2dMR3NQcGRjMHhDVmJJdE8yMExFX3NNWXVBSEJSbmlON09NcWNSZ2hwd1J5emUyRGRHcncycUJ3cjBHSjNHYllsOW93OUQ2am11Y080WmpKMVhkS3M4M1IzQUQzcjdmYUFiYi1pUDJ4ZWJKeHFVc25TYUxNZ3htRE5halhmZ2R5Zl9HeWctTFBPemFXdjNqajhMTTRaR1hB0gGjAUFVX3lxTE9XaW5WUmh3UXB4a3N5VHY4WGRsMHFKN1R3SHFtejgyX1hDY0ZCaEZDLU1EamNTVVJBVC03TWgxa3poTWtsdjBSOWhub2p1cjk5MGJ0ajRYcHFkaUJuSmlBOTdkbWdySTRfTnVydk1uX0N4SmhFZ1FZcGk5NU9LeGVzYV9hWjItMFhzalF5UnZKUk9zTUhCek11RXc1N3BFcENiR1k?oc=5"
-  },
-  {
-   "titulo": "¿Qué sigue para Colpensiones tras perder batalla legal ante la Corte?: desde cuándo regirá la reforma pensional",
-   "fuente": "Portafolio.co",
-   "fecha": "2026-12-15",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQSFRCTmtxN19kMGNFVW0tRnN5cUV1dGFNdDBGZFFKYk9UWGN5dENTa1hXSVZsYXlxb0tEdjltUkp5NVFGR0tnVVBMcGkxSmZrTVY5Wk9NbURUU2t5UzlReU9rZkxmQUZmTXZSY1AwaFZVQUlRSVpIYkF5NU9kcWZtbS03ZUVZa1pfejk2dEY5MHQwQUN4RS1UMGYwT2lwQ1pxaDEzNWFZT05uNEVnSE5yWndHcElMMlVwdG5vYXJxSXI5MGNMLVJtaG9mbG1uSEVlRmRtbUw5RW9fVDBRMFpfOTFSRDdvbjl0bXNRMGJoV3bSAfYBQVVfeXFMTW1TTGN1VXhLLW5DWEZrMzk2STQ2NHQ5eVNnbHdMeDhjdDF4MEhSWHdpWHZZTDlKNENaUUVJdl8ybHRJWHdFcElKVWFrQ19ZVHZMVy1oSEhUX1l0ZGFENG5aMlZTYWpOX1JsSzZ2LTM2ZjlsRVlqM3RkR3hVRXBfZG1GRV8zcXZqV2p2MElBdjVLSkpuODZzS2lIRkpoeHNhVmd0V3ZsWDEzMHZwQUZpdWhWeDBHd1VSbTR5MmxZbjJ0NVJoTVIycUYyNjd4R3loUjg5b055aXV2RUlwekNHWjZYZXc3eVRLNzNkYVQzS1hzOHZuaEdR?oc=5"
-  },
-  {
-   "titulo": "Cuota de administración en conjuntos residenciales de Colombia: ¿sube en 2027 con inflación o salario mínimo?",
-   "fuente": "Valora Analitik",
-   "fecha": "2026-12-15",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMzBmUHptQlNEN092UC1ra2JIY3NEVWU3VmUyTDV6My1weTktQ3kxMFFNa1lTVWR6ZXJRVEdzamJobkRXU2dMSjlUT1NSVU9wUTM1Y2hKU1EwR0Z4aF9IdEJya2RPdVViWkxpVEF0OGdmb0VRa0wwRUVqYkxhbFUwOEg3ZWtsdjZxU0M3dDN2Rk1NeFdEMDViSXp2RzE4bmpJWkV1N3hpcjBMLVNOWkZSUlU2R0xSM3VoVUp3VVNNNHA0ZHJEdy1rdnM4TkJYeGdRQzRoV9IB2gFBVV95cUxNSW1zcFZWXzljZmhXV0ROVm1CYjY0cmUtZ1plV1Y3U1A1aGd2OHNOYUFzM05VNHFIc3pkc0VKX09FSzUxbDNvbU9KcWpiZElESDFUenlBRVZMVUtoZGd0ZW9iSmo2V3BUWHNOcUNsNno0dGZZbDZ3a2JzSG1UTXJFcmV6UlJsd29ObC1wZDZBQW9URm5RWnNNSTFuS2dneVNCYk1rZlg2NEU0a3EtTnY3MGRERlQ3bTBjOE5NbkNITkRGcU9DUVpFY0U3SUZuSDM2R2lqbzRyRmhBdw?oc=5"
-  },
-  {
-   "titulo": "Precio del dólar en casas de cambio de Bogotá hoy, 15 de diciembre de 2026: compra y venta",
+   "titulo": "“Estamos pagando la parranda del gobierno anterior”: MinHacienda pide aprobar la Ley de Rescate",
    "fuente": "Revista Semana",
-   "fecha": "2026-12-15",
+   "fecha": "2026-12-16",
    "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNMFhOdW00N2VLR0NXc3l1TjZ2dUlSbGhMTmd6U21oMkRCbXpYSmg0U0FfWGZTYVRRaE5BS3VQb0U4bkIwMzZ6U1E3SGJmeDR0NG5wbmE2QzBSX2RmdktGMDIybEZBaDhnQzV6R3Y5Yzh0bEJ3VXRaaF9kcWF0bndieDNNeHJReTRoYm5CYmZMNFE3NjZKYkZyRXM3eUZkRi0xMjVNVncyalcwN0xwdjRydU5rYzhfSTA4MnVBelR4U3U4STMwTC1qcG45czUzR0REWEE5bzZRdFdaSk1ocWZPNHVkaGprQdIB6wFBVV95cUxQcGFPZDZkSmpmVlZWVFl4a3FnWlUwMklRMkFWOE81b09ybDlhWHRDaVBGTTQxeWREaFRSMDVnZHZtU2lLWUdBdE5YTjlKQ0ZvZGZ5VjZINDMyR1F6bXdFV3ZQU1RzU1A3ZjhRdV85Ny1IMGJNTWVSTnFoakhSQWt4R3hHcjRHOXVrZkh2WXVlYlJPbWJVSGl5MUl4RGIyYTV6dTlKUWdDWllfMVRFRHpqYTg5WWVPQThRemthanBfbkJ4cjJqenp6RFB4OS03dDN1ZXdXSklEU2FURWRrSHdQTzJfalA0QndRbzE0?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQX2J0UzQ2V1JyUUVxZmlNS0x5S0k4ZzFSS2cybnpuZDF4WUV6eFNCckpLNVdGTUlOQVlGNHdGWUI1a0lrWjhSS3l3dklmSllEUl91Q2RORlZ3dElSU2Q4TnkxcDR6NDdKelVnRVpqR2RKcUVrbVBGNVA5YVRsQTQtS0VhSE5UNGh3VDZBYlI3Mnd6VzQ4bWJKaDlhVUZraXl5YS1lYzd6dXlIWDdHaWdidFh5MkJ5V0hKWlYxRjhmMVZkYW13NnlzY21pSmZGMTZkOU9IVFdVVDF6bjJMX0FYdtIB5gFBVV95cUxNRGwyVmJxd0h6R21peUwwRV80bG1WNmlHdTRQVG1MOW82bzM3RjFVTlFtZ1ZNaWprTmgwaDN0LWZ2UGNoa3V1TkRLVTdmdkE0dTRnU05TLWhTU3ExcjRSd1FCXzIxMlAtSFJmbHQ4cTZUY2diVVRPLXRHWXF5M1Q3SzI4WjlhTUN4cjRBUkliTVpqcjM0bzh3LVVlMEZHRWgxNGM1ckFDdDBOWng4T0NMZVRJbWllVEU2UzZueExUbEphYmQ3c1RDbmpGb2NCeG1Ud2NKMm1LaXRlaTVBZGJJNHhZNWpBZw?oc=5"
   },
   {
-   "titulo": "Expertos anticipan que el Banco de la República mantendría la tasa de interés en 12,25 % durante gran parte de 2027",
-   "fuente": "Portafolio.co",
+   "titulo": "Las mejores tasas para invertir en CDT’s antes de que se acabe el año 2026",
+   "fuente": "Caracol Radio",
    "fecha": "2026-12-15",
    "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQWlZ1N2t0MTJLRHNPYkdpZ29WNUxXeUMwMFl3SlpqRVFMMFdaSi1OTUlCWkl5cGxnWTJiT25rMS1kcmtsdWlnSVJkdXpZMnVnbl9VZFpyczRqeVlVQXc0TjdwRHh0YWRlU3UzcWt4NE9uZTRRazN0VkZaZkFMQmpkYVBKRDZMQXQ2QzBYcmh6enVQMjlwYUczZTRZdUY3R3Q5YkdaRGdRTmstd1lNeFk5V29VaHR6X21yX0Z2SGlvWTRvN3NhUU9qTzd5UjlPTFZOYWI1cHRnelVOemp4aDIySkxnZHplLWwwYUtHbVhzb0fSAfYBQVVfeXFMTkJPMEE3YlgxUTZMbjJ6Y0k0SUFIYXZaMFpQdHNkbjRQVDVTa1I1ZXVHMFNRczVLRmU4eEV6RUxRNWd6OW5ma0VsOUIxNUpiX2RLVE1zb1RuLUVaM0J5S1dqX0R0dVAxRWxOTWVxU3RmTWJjdnlfMW5Rekd2VFFVN3dURXBITlgxUDNZSy1pRHBzYUFXNE16dDhBQk9TY3ZOSldTTHFDSl81b29HX2N2WUdFS09YcUZMcV9JNXRWYWlEbFdyS21fdXhpWGxlbTFtYld0MzVDYzVFbENpS1NSc2N3VjFfOHQxcXEwU1o4NWxZODcwanJB?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNLWk3VXRweDFyR2QwMlJ3TGE5NUZsOGpXUTdaQThlZ2lvSVA4djVEenZwTm9Yd3V4cUwxLWhqRFJQQ2VTLU1XV2FVQUk5V21jSTVXbzI2X3dBLTJNelRLU3JQV2dROWkzVXFhaFJ3dVV2azA4czNKOUh0SUhfQzQ3dlpBRDVsSmw5OUE5dEthWVJuaHhsSlA2dVMteFZ3RHBIU3N3enlZZlZ4ZGt20gHAAUFVX3lxTE9oX01FekdlaE1LamN3NkZpUzFLX0loUWV2Y0pDaDBkYmttSUtEZXAtWHZOMmstUmlQLUQ2dUMtcm1kTEhNcEdwYmp4cE8yMGJRQjBNSWpGUnFfUk5zczFPS01Ja01id05aMDdLck94X242T3RzTXQ2aVhHR1NRSTV5YkwxanFaUDA4cXZDVVlheFFqTVRaX0lwclJNSFlxNS1obzdoazB1SVk3OUJ2WnM2UDZUTkg3cUpQa0liYk84dQ?oc=5"
   },
   {
-   "titulo": "“Esta ley pide sacrificios a todos”: el mensaje del ministro de Hacienda antes de la recta final de la Ley de Rescate",
-   "fuente": "La FM",
+   "titulo": "Cuota de administración en Colombia: ¿subirá con el aumento del salario mínimo 2027 o la inflación?",
+   "fuente": "Caracol Radio",
    "fecha": "2026-12-15",
    "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNlN0MFYxb2E4cnF5Q0dmTzNJSXpNWTgwUmNHV05QWXZNZzI0QjRoUUxabGhuX0QzMlpyOFB3anA0amUwWEF5YmVQanpaRXRSV3BpUXdUQ3ZGZmRxZDVXcWd0dkdCZlNTRWZ4Sng3dG9IMG1nWEl1TzZNVWJWMEwxeWZkazJ4bUNwbUNFb1RlekVIamk3Z1BJN0NSa9IBmwFBVV95cUxOQnRJT1dKS190QUdQQ3JVcDNKSlNLNTVKek9VcDhGckEyTEt5dFRIakE3Z2V6SjFmbnFpWFB4NE9WV3FaeFJHZFh2V01MUlBIZVhNMTlNV2dZa2FHd28zb01LMzZndW50Zk1rNzFGVm8wVDdsZHJHbk5IMlhjUUhtckJ2Q0U5MUFyYWNSb2xsQXZrVWs3UVVCNllUMA?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOal9XWkw5cGtoOE9RMjg1UlVNTmVIcEFReGs1ZFJHS2l1Y1Q3SVVNMnlfSmQxSEp3eWxYYWxNZEdvNEZ2Mnp3YnpqNUhrQk9VWElnSkNlT1d2eVpWRFQ5QWh5d2R1bXgxVnNMeVIxdzZUTEoxRnFlc2ZuSU5aWkJmQWFOTVNkd3VndmM5NDhubzd5Y3QzWVBTalVZU1pWTm9pa3BuLW1RMFZ2SGZyTmNnaWVqbGtqYUd1azBtazloODY5OEsyUUszSnMyVdIB3wFBVV95cUxOa21BYmZBSGhRT3lQSXgxbFBVcnZiSW94cFNnbDU1TGxna0hBRm0zVVowM0FVNXVrNTRTYmQ5QVBmNVF4cE5rUUZxSWVvb3dEbWJuYmRxTXF5LU9nbEIzU0RXTHNIQUVzdFhEOXdXay1zZHFEYm5VU1BVbmYwODJYVTRuaFJwY3M3X21IX2FISW5oZnBoWUtxczBZZHhaTGYycUk4YWNuS3hTak1GZTZLNlFFb1p5d1NnclhYUU9DRVRiN2JTS0JLT3ZEd2FibXphSlUya2g5Z0I2dW5DYXFR?oc=5"
   },
   {
-   "titulo": "Wall Street abre con números mixtos, mientras hay ganancias en tecnológicas",
-   "fuente": "El Financiero",
+   "titulo": "Así quedaría un arriendo de $1.500.000 en 2027, si aumentara con último el IPC: Cálculo explicado",
+   "fuente": "Caracol Radio",
+   "fecha": "2026-12-15",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNd2Rremh1RHVNM2VTS3pJanMwRDljd2Z0a0hYWEliX0ZvMm1sdXcwWkR5c1dYVXhoSWl6Vy01eVZxZzhyWlJzSDktQTFJbjdJQVdIcHZkWEZaNDVvY1JaUllJU2ZmeHBTQ0g4YVl6b293X0RyaDZ3NWQyRU1xQXNLOW1CM0c3Wm9xMWdObEMyUGhjMGc2QS1BNzdIM0pSdWctMXZFOEZNb3N2a1RLSDJxZTZnWFM3V1hwS1Z0MXJYNDRZREs4N1HSAdoBQVVfeXFMTVd0UVBYREJ1eVJoV1laaUhjcWNReWN3NG5uUDY1ZXNaTFpoNktuRDVVVGhIakFzeGZnSWZZdDUyZXI2ZjNRV25mNkU3N0ZhUVowVHFTTzVuUHVxVFhWTUJiME16ODJ6bXN1LWdzQ2pNczZRMjBmZnRNUW1iU0oxZ01HWHpjaEJndWRrSDJFRnlLV0JlLTlMRVVzLTg0MjZKZ1N6X096ZndZRzRqdjU2WGJ4VE5ySWotbnNVRE5FZGRkZ0pTejJtblVRenNaMUdYeDVWZ0V2XzE3eVE?oc=5"
+  },
+  {
+   "titulo": "Salario mínimo de 2027: esto es lo que subirán las pensiones mínimas desde enero de 2027 en Colombia y así quedarán con los aportes de salud",
+   "fuente": "Infobae",
+   "fecha": "2026-12-15",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPc2JSQi1tT3YxT2ozLUlNUFlXRmI1YjhheV9zQUxtTk9URkRFNm1xdlIwTjd4RTBaVjNvMTVLbW84S0QyTnQwaF9CdG9raUQxS1BNSFBTSE1KX1d1U2w2SEcxWFlId3JJQnN2REZOcmJnU011TnhaWWF0Mk11Q1dxb0NheGpaVV9IV0xDNkV0Q2Z5SFM2YUYzZVlDQ1dOeGstOWFXV1VBSkpfeUFEV0RFU3U2Zk9kRTJvZExzbk5rTXE3VHNoTERCa3lvMXJXSXZkQ05HSUdONnpUTjNMSUtkRTQtb3hvTGZjLUdIY1lKaGJxR0NSV1dBMUhSLUx2N1M5cWFTWDl6NUcyc2lVMGEyMXBn0gGsAkFVX3lxTE5tdEpXTnViRnp6SFpiZzBEa0prb29MeVdLQzJjLVYxa3VpekZjSDJHZl9rTVRGenVjTmFrcEJvbE1USUtEcS1POVJFRHlMMFYzak05QTZob1dHUlRkT3hyb2dqNU0zcTZBUWxuNnRwalpkbGdac1lxN25YSzVlSkNHUGNMQ3VLT1RCbVgxYmt1akhMVmJocFlKa2trY1ZCOGZ1Y290cms2NVUwaENzYVYyNHZJdUZGa1A5aXlBV0J2amhGNEJGZTIwUGtrdl9DendTb0ZrOXl3dVlHcERJajNBRFJtVUZsSVV5Y3VDbWk3WlZHeUhyTlk0SUNMSFpwNWw0ZXFiUTV4S0RhSTN5Rk1NSHJURzBuUllUb2txYlIwanFSd05qRnZhRE9VQw?oc=5"
+  },
+  {
+   "titulo": "División sindical por el salario mínimo 2027: CUT y CPC rechazan acuerdo y proponen incremento del 16% en Colombia",
+   "fuente": "Pulzo",
+   "fecha": "2026-12-15",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOTVTd3pNQV8wa19vUDdZRUhpUXUtOUQ0bFF0VVNkenBIQy1QbUk0VzljNTQ5empLcjlhU1VBZW5mUDFVYVZVVFJnZUFHZmNwakhkZWpMU2dfLTBtX1NxdWM3eDZwc2lYWVo2dTdlSW1oUWJwMzBPN1hyVVp4WG1NQzRLTm1fWWxJQXBQaXg5YUw4RldmZVNKWS0wbWJIcjB4M0ZjTVZaVjZSQ2w2QjlMcldBSmJzSXpFTjdKamdRaEVOd9IBxwFBVV95cUxQNF9zMjVfRmpRMldlSzg4cnFPNE9ZNXZFUFl1QWFDTHJ2QjdOTDJLdE9TWGp1bFMwYjVTSm1FNGxwTVdVRk5DX1R4RC14WmltZjMtMmNHZWxvV0dRdDh6dFlNM1VXRUJlWkR4MmdJU2loSGRjRnlUVmNBRGdEeWRkNng4WWIzcFhrQXgxZl95NnRFNzRldm45YUlnMGhXb0VqaWxFSGUxQ2hDZ3JTYl9iRUtDOGlvX2xsN21TT1RDSVZwUjd2NzBB?oc=5"
+  },
+  {
+   "titulo": "Wall Street retrocede debido a la presión sobre las acciones energéticas • Mercados",
+   "fuente": "Forbes México",
+   "fecha": "2026-12-16",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcTlRbWVUcGkxa1VYdHZIWE45LWNtNkhEYXlhWW5vMXBSSTc3SU4zeHk0V0hUbHFTb0RQSjN6Z1hVbzBRRTZKS0NKalB2ejhLbWtOOURDc2hlQ01PMHd6bm1mZTZfeEFtckVENlEzMVkxQTMtR0c1YUZ4MVdNVE5GX2wwZGZFQjlQS3laaGRFenMzamtUZ2FrZloycw?oc=5"
+  },
+  {
+   "titulo": "El BCE subirá mañana los tipos al 2,75% y entrará en fase restrictiva",
+   "fuente": "Expansión",
    "fecha": "2026-12-15",
    "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbUUyQTE1c0NrQ1NNZzRPclBJTGM0Y2tDamV1V0cxdlFVUGhJdXFNVWJSV2FNcFFQN1lKSldJM2FIYTFGS01reklqRWJUcWJFNWJnWmprSHdySkh0b2w0Tl9fZVdtaXoxc2pBZ1E1djVCeTZycDhLSkdaSDJjVTR1ZXRxNUUwS0k3eWxuS2ZodEdEYXNKVWQ3WlVVVzQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWmVTQURKYkp3WVE2T0hVZU1lb1QzSVMwbGd1UFUwS1ktMkFESldDcVNUMkU2TjVYcExweXExMV8xaXNqTnZDd1didHpvbDlzQ1JJRDI3akltdnZlR2JWYVR6cWt4RnFkaER3N01WOUNnLVpnbHNfcVJJb3NRNXFPZk5tVXlIRm1BR19HSkdOY2pBT1dCYmlOemdWYmxyUXprMnkwM2dyY9IBpwFBVV95cUxNMjl3WnFqczVwaW42TE01eHY0UHFQVWNzN2ZCQ1ZsNm5uNXhUWE42cWI3MFNMVlRDWVlndVBXZk0zWDdicEZMZmZDdE45WlVFdXJKbndCekk1RGt1WkNkTnhLNm9FajhMekMtM2hGa0ZwMEVvWmdYdTVSVVhiWVVtemFURjA0dk5fLWZMZEEybU5hc2pGQUhIc0hqaDB4MDBTU2ZtOG43SQ?oc=5"
   },
   {
-   "titulo": "La Bolsa porteña sube y el riesgo país opera estable a la espera de la reunión de Caputo en Estados Unidos",
+   "titulo": "El S&P 500 acumula una caída superior al 9% y se encamina su cuarta baja mensual consecutiva",
+   "fuente": "Infobae",
+   "fecha": "2026-12-15",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPYXRrM3NySHN2Z1E4RmF3blVXZjdMQ2ZJS1lIUzFwWkt6NEE2YkRhNDQ3V0FMdWthZVpVZWx3UjEyZTZVRWc2cVZmUFZ6RnZJN1M5M3czX3gwT0pmbXh3NEVfTWlxa0RiNkR3Zk14UnZSbFRlcUZYWG5xNk90SkdMblo3NE5XaTR6elJSS0tnRUFjZFI4UnNsNFpxbE1Kd2ZaWGh1TG00S0xiWG8zUjY1M2R3b1FmX1VlR0lSdmJxRXA4S0l5ZnJxa0pydGtvbDBXNFg3dVJWTXXSAfMBQVVfeXFMTS1aWEg1YkhvSXlrRU9LRWcyVEpULXN2WTBadzJUTWVHODRxc1NfajlyZW9Pd0pycHJDN0RGTl9UakZTYzFWMVdKa2JjV0NQWmJHdndVaF83dm5DUW5xOE9FT0hXMFVLM3BiSFk5MkphU04yc1RZTGYySUEzYW05MEdobHZMUGJoaVJCVG90eWR1aVdNME8yS2ZDYUJVVTBpOXJnVDFObnFSaHY0dE8yWWswWllhT2VweHhDcXUwclhrUE5ZN2RSZTZVbHh5Z1FkaTNTQ195NnhiWENteS1LNW8tY2JWVDVoZFQ1dHZLNVFlSUFz?oc=5"
+  },
+  {
+   "titulo": "Precios del petróleo caen ante temores de exceso de oferta y menor demanda mundial",
+   "fuente": "El Economista",
+   "fecha": "2026-12-15",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZ1FXODdWX3J1UlBiNGJTVWx4eFZ4N2Q5eV8yYl93TE9ndEl1NW1IUEdDTWVqZU5ueU55dGs5WENVbDZDQmpuQVE2bnZXejFwcTVlbWtIdGY4ZjhGU3NyRnczMU5sam0xakpUMU1jbl9MclpCVHo2dFZ2aElZMzJtbVNaVHV2em0wVElIa2JzbUg5LXJhUFF0VnlLUklIRlQ2dzBQTGtrTXNlOFR6Q21QTmgzaGkxRTNSXzdzY2xMdEhZVHRSMWfSAcsBQVVfeXFMTlAzcS1KTzdGNGJxX0k2MFF3emFfZFQ1a1hVTW11YTlsN0ZxcmJKdWV5OElHUFRaemlnMllPb19BMjlQOExWZURDUzVWWVMtMEVGdXgxdjN3STFzMzFGRVdFNk1xVkk0MEd4N1VrNG5DMl9Lci10ZGdwZzRxMUlVWV9NbHVXMjNsZXRHX09WVVB4NjBMY2YwbnBVcm1CQ0pRd2ZmRTZubG9EVXBNeXhzdzNjd2Q2cHZjRlRTR1A3NkhLbTF4WVpUQ1JReXc?oc=5"
+  },
+  {
+   "titulo": "La inflación mayorista y Nvidia tumban a Wall Street: Dow Jones se desploma 786 puntos y borra lo ganado en 2026; S&P 500 cede 1.3% y Nasdaq 0.9%",
+   "fuente": "El Tiempo Latino",
+   "fecha": "2026-12-15",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQcnl5T2hkYndodFlIQnM1RGRLcVNMbjgzVzhHV0ltSlQ2UkdWNVhFREU5a0FjRWJiRkhDbUs4THlEcVdKT2lmU0c2TE9vbDJOMlAzdXRLaUNkcmJFUG52ejdkN2NidndKRjJEY0RFNFd0dGU4SVd2TTdwcFVVU1VmLWlDOS1SeUc3WV9UbEViSnIxZzIxX2FVN20wSy1sVm9HN3dZSmY3ME1UWVpyRlo4S0VmLXN0NFBEdndmcnQ3VnMtaGV1WFdtZnhTQS11ZzlkWGtWaDNMNjFRdmFqdHdQLUs0LVppN2xWQzFoWWNzRE8tSXlXX1dsV1dMVW5BaF9VZG0wUzZjMF80a2MyclRyZGNuMHlfVFUy?oc=5"
+  },
+  {
+   "titulo": "Los bonos rebotaron y bajó el riesgo país luego de la auspiciosa reunión de Luis Caputo con Scott Bessent",
    "fuente": "Infobae",
    "fecha": "2026-12-15",
    "ambito": "Mundo",
    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQd2pHZUd0WlhmSWhFNzZRMjBSX0hjV3hIZ1h5N1NldGliN1ZZVFlWWmxLemtZeUZJNXRxVWdIOTlOOVhaYzNkdWdoXy1TWl95MGdNamNDTnhwU2xtNlJNMEpBd3dsVUxWOUxUbUV4VzJpa19pREhBWkFtR19PanB3RTR1dFJKQktEQXUyRnhSLXA5dV9ZRGtxY2NXLUJLbnhDSlQya2JySWh6U1BrWFZyVkNNMzItOWVJbkFLQXI3a3BrMmVNWWx6VENpZ3YxVklQdmg4QTVaNUNNeU5mZk5odkU3RUtjZ9IBgAJBVV95cUxPTmRwMl9Nb2o3MzVLUHFyTkppOHlXSTZCN2xLdFNVb1lTMjcwZ0p5VzB2YjVWSlJmSFhoMERVUzVjbGR0ODNwUGU1Z1lWdDdOOVY0aFVOZXVJOTgyblZOWm1wTEV0OU1BenFkVHNrQzVwSVV5ZjBIYkRzZ3F6b2U2VlR6amtEZHQ3cXdzSmZ4UVJWQUd6S0xhY05idzMwRUNaQmM5dzlkQm9nQUtBTmx2X3hUU0dTLW15VTZ5NThWMzViQlc1Rm1HbHlyXzBUOWhlNXVQNXpWaG1BRnhpLWtycHJxSnBITVMwWFVKSGI3MUQ0alVhRVY0RERXQnZUaWJw?oc=5"
-  },
-  {
-   "titulo": "Irak inunda el estrecho de Ormuz con petróleo a precio de saldo en una arriesgada apuesta para llegar a las refinerías de Asia y recuperar cuota de mercado",
-   "fuente": "El Economista",
-   "fecha": "2026-12-15",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxPQjVMa09HY0pHNFhURjFETEtlRXJGamljNW9JdmIxb2Zhc0dhNXU2ZGlTZVRDMkVtYXVkMXU0clhYbWxxUGZ5cFgySlJyX2NGVngzbk41NS1jOEZzV2Vkc29oa2FpMG5lTnN0YjY2UXpneFoybmFqODgxWVFlVmcwS0NHRHBmSWdzQ0pIYzJMd2xleGNSeTBRdG1hem94cFJsQnB2aHRlWEpQYWVvWU5xTGZnVjRWa1ZUYUNMdkZIelFhQWwyVExYa3ozdGFIeFljVWxmTUlLRWdXMkZ5dGJldHRPZ2lBVDctSXpBZ2t0cExuNXFiZUQ1emU5cndWRHBmdDNMMkwwNk5zbDAwNllweEowQUZnalF0UEhvbkpoajlnbXJITHpUYXZCLVphLVVVQmZ4a04zR0k2MGRiMmRsemNwU1VTelhzVTBkQTVHZkl4bU540gG_AkFVX3lxTE1PZXFNNXVld0hERk5aSEo2ZV9PZTFoWjFnSlV6cWVNSU4yS3JGLWRJYkU0R215U2dRdklrWndIeDBqM2JpS0hjR1lXSGRXUHdSVzJUVXg4T0xIcnZlNG84eXNYMUNRNWdnWlhmRU5NalVTYkRBaldFVGtrenFqbkw1THFFanFGTEs0a1lDOXVGZVFIRHYzTGFhVER2NU9MMkFaenBqNGFQLTQwaGVuVkw5cEpmSGhLc2ZpM05Za3NnR3lxT2ViS1Z1ZmYtUGNRUy1rSTdjdUNpbXI3S2tTZkcwQ01LVzJjTTh2YjRkMTlxMlRLSlY2cGZGMEVTOFhxV254N0VzUHJXN0hVVWRZNW1hRXowTXNfdThzSU5PbzRDelNranMtd2Y3MmQwU0JYZkJjbXBrSDlKRmNuOHVRTzQ?oc=5"
-  },
-  {
-   "titulo": "Oro sube 1% mientras caen los rendimientos de EU a la espera de datos de precios al productor",
-   "fuente": "El Economista",
-   "fecha": "2026-12-15",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbUZpSUlJRkl1TDQwYUQ5Rm5hRFNHS2pGVkVaeVlFWW5aY0tCaHhGaVZVMjVSSG9MRUpzZ1ROUnVRVWkzZGdFRWpHcVJUNmNrVS1XWFFDQmNwaVluLXRzOGlCWDJGUnpITXc2QmxFclNYTTZTc0NkMFl1OHdsb0xKNjdkU2NjN0J0eXpyTFh0Y01Tak5SZkY3T1lIQ2JGWXgtalVSbUxRZXl5bG9lTm1xajM5TkVCOGJVNkJwQkNfaW5wQdIBxwFBVV95cUxNbjNYOE85bXJKOS1BZWd0MVNDQnk2b281eDFURmxoVDI3ZFhDY2JPWUFXVkk4X1pMdEVWZVBqNzNZWDJWUFpHeUNJSkpuTjc3ZW1qTGsxb0NNdE9jNzB4RmxPa3k2eEhFbGpLVWIyOWxpZGtJTElWcUpqeW5UOXA3OURFUTZ0VDBRV0pjTmcyN2ZjTUZHVk5nMzBwQTRuZFlKNEVqWUMtZUR3UzdoSDhDTHQ4Y3hreXkyTmtNRDUwbE9fdFRWY01F?oc=5"
-  },
-  {
-   "titulo": "Auge de IA en Asia crea un nuevo “tecnodólar” que podría debilitar la moneda de EE.UU.",
-   "fuente": "Bloomberg.com",
-   "fecha": "2026-12-15",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWnltMnViSEJzWGpXejNFTVc1WndWY0xwdUxZTXQ0MWJ0TE1jQ0NvWWxCRWI2R01ZbFdpemtILVU3aDhmSHlQU2Q4MU92dFZwS0dBLTZORlRzLThFazhIVlhhbk1NTENGZm1wODNWdGFualprald0VGVIZ2xMRVNqWDlscFM0RFdEMFVsby1GMGpxZTlkYlNLX01NR2ZBeXJyeVZmT0VneF9UcDg?oc=5"
-  },
-  {
-   "titulo": "Grifols y Acerinox fichan 6 gigantes de Wall Street para salir a Bolsa en EEUU",
-   "fuente": "Expansión",
-   "fecha": "2026-12-15",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPV2dxSWZUWHJ1bFROYkdrTTlRQWVvamJQWWFwcG1oN1pEc09uQjlmMTUxSllYYXBWMjVFQ2NlUEJEN2syejRLa1lQZi13LVVTOGI4cnhmOE5adGFyZkUzZXFrVVB0UDN0WWNtT25ibVBCLWxOa0d5MnFHWnNJTUp3OGUyRFZFTkNtM0dNUHZ6YlVxWHFxMVFfQWlKN0dLWjBfaEtENFhtemsydzV0NkN1TUFXbUlJdHhwNUw1WGJuX3p1ckhpUk5YN1FTS0FBUy1hUEE2aC1n0gHWAUFVX3lxTE1aNTItNUl5dmNXVjkzUVBRWEkzUy11cG14NWhJY0NudFpzRmZlSXFNYlNDMzYtQU0zMUYyeEhaV3J4VFJzUDF4S2FULXg2QzVybVdEcHhOUzNsLTFBQVpzOWk0Qm1EclI0NWxVT01ySHZ6Nm45TTBiUmJUSGVueWsxNVF4dUpKT3hPWlZOWHFCSEJtc0UwR09kbGoxYzF3TWxVTXZCalhya3IySGJWcklMRGJWMktQYTZsYndFVUJ0Mjcxb0lSXzhjcXoydEU2SGRUb2lPMVE?oc=5"
   }
  ],
  "tes": {
