@@ -77,13 +77,41 @@
    "nombre": "USD/COP spot",
    "valor": 3499.99,
    "unidad": "cop",
-   "fecha": "2026-12-15",
+   "fecha": "2026-12-16",
    "detalle": "Precio del dólar en el mercado (último dato); −130,90 frente a la TRM",
    "fuente": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/COP=X/"
   }
  ],
  "noticias": [
+  {
+   "titulo": "Los cambios de última hora en la tributaria de De la Espriella y cómo afectarían el precio de la luz",
+   "fuente": "Bloomberg Línea",
+   "fecha": "2026-12-16",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPcTNHZFlvVjVNY0xWYk44RjdaQmJRM3hGM3dOa1BRYUNJRTFqWEdtcHBpZ3NqczdjTVpEdTJPSkZfS2xvQ1dhNkhsd2FndHpyY09KTC1RTEthMVJkQm41bVVMdFZhaHliSEN2d1N1TWE3S19LWjRCN09jbmtaR2EteHBhdTFwdjNIZVZld2hMSjQ0dGsxWFQ5V0RXZmhYaXBZVndXWTk5U1pObWdERFQtWjcyOVMtQkFCbEg1Q3RRcEZiLTJpTDVSN1RuX2k1MWJaTXgxWEx1X3ZLYlh0ZEhhTGg1WmZxQkEtWC1B0gH_AUFVX3lxTE1mYi1sTVV5a2N3VFkwTHRUcEF0M3JvX3RUSGFIdlVhLTB4dXJpc2x2ZzA4X09MbXo0OFl3dUE3SVpZMDdSdDlic24xX0lxV1pxemxvd2E5emdWOE5EZl9jV3ZMVXFVQnJubG9OVHZtUngzaEp5Wm10VkRIbUdSNjRVVmFlMnJON2Y0U1RpRWFBdGU3YXdqSVRsS3RsYVJLMFU0VC1RRDhqZWRXTW1MT1Zrb1dsbUt3dkRYQ0hUamQtbFhpcDhYNkFOU0RSWGc0Y01zMDhrampKQWgxMXZ1WlZmM3RLNHdYM19Dbi1nWUExUE5PRzFidkluWW4wUWczZw?oc=5"
+  },
+  {
+   "titulo": "El alza del salario mínimo aumenta la presión sobre el déficit fiscal de Colombia",
+   "fuente": "EL PAÍS",
+   "fecha": "2026-12-16",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSlFMLTNrcHZMcjZRMy1iWUdaWTBIZlFNcDRoMXVleVA5SEQ1S1VhMnNTSi1GUW5weDIyZ2s4ZEo5d2o3VTA5YW03WVNLTkFaUVlhNmJJWk5WS1NwQjNvcFRCZ2Z0bmlpWkFyM0NUNmxETm9GU281OGtWYzRJeFkxeHU2c0podE5UVGdTRHhhcDZQT2lZbXdCT3kwUU4wcFNyckV0NUsyRDZCaXFsY3Z3SVVxV3Rqa1Z6NFZWYVh1Tk5kNDhTM1ZTMzI0RzVNd9IB4gFBVV95cUxOWGFZZ2lHelpuQ1hPaUppdE40X2FNeC1laFdWcnlzVkJsdzB3MVdsbXlpNF9WX3V1Q2Y0Mnk3ZGQ4QUMxdG9BRlZWTnZ2ajZzdXBJdk1DWmhXY05mN0gwQlYzdkJsSEVIWXdaWmtRSWNXUy1QaW40TnJxdkNDdlh4d1dFSGU1bEtlTEdGZllfa2NQcklkUG94UlJ4S0d2cFYzNmIyVmJSbUN1R09EdkY0RDJIUlJHZzZST215Z093SHp6V2J3bmhoVWRkaFE2NXhqZUJsRFMwTnd1T0dFdFphb1hR?oc=5"
+  },
+  {
+   "titulo": "Tarifas de electricidad subieron 4,01% en noviembre y presionaron la inflación en Colombia",
+   "fuente": "La FM",
+   "fecha": "2026-12-16",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQzd2bzBMMDlFRUhJaVliU3Z1YUt4YktLYWdYZThTUVBuMnZhelRpci1VX0doZU5VWThaVjNvRmRuQnctR0FUaVhZak56VWoydU1NcjJiMGczR3I5RnRmVG1lTWgwNjlKQUdtRmxwREpnbU9aQzlhaXdSb1BLeUFVQ3ZsNDQ2aHNhWkFENjVDM0FNcjN1aGZN0gGXAUFVX3lxTE1pcjU3bVhSR2t4VjJubVI5WVRyMS1IcXZjQnNtWFhTOG5TUnllMHExMmd3aXJYWXVHSzM5cE1IOWdqUFhPRmFsbEktYklZQWZROWtCdHpUM19DYTZya2pVRkRQS3Vxbnp3Y0g0UFdyLV9UTEdKN0F6NWVmdTFHRVlWenFYMHdHb0NEN3pMTDQ0cV9kMkhKNHc?oc=5"
+  },
+  {
+   "titulo": "Ministro de Hacienda alerta que la tributaria ya perdió $ 27 billones en el Congreso y advierte riesgo de crisis fiscal",
+   "fuente": "El Tiempo",
+   "fecha": "2026-12-16",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOcnhkWmpBcHkwWDA3Y0VobXBhQy1OdGpRYkRHZ29GakRXX1pJam12RnZHQkZtY1pCOElYQndydXFWNklGajZpdXlUZmM5UE1aVHdHWHFCbHZ4ZFhuYm5RUXdmc1dGYUcwRGRvNkVYbTlqZUhRTWlYcmd6WUlybFdxX2luR2hJa2J2akdBUy1DNFVKMHpITGtqUTBDY3FCUzVYR3FYVGlrMURKcWVvV2pHblIxMnQ0Y2NaaDJhUWxTdkZpTk8zcjVCakQtcVphMFgzRm1HaWoxVjgwSkhUc1IwS0phNlFpakdiU3dHZmlsd2RyRkxMUjdNMTBkQznSAYICQVVfeXFMUHlHeV9TMzdETlB4dlc3aURnYXhDeklmbEI2VWxuWGxyQ2dXU3Jta09QTEZMenhsVTJycWdTV1NQbnZtXzRTS3o5dUV2R2xBUlJuSzFiOXpscWJ4QTROUXhDN19xUEV2RWpfbDlxZFhsOERiand2Y2c2R2hQcjJmaTJtMHlYSjZVdHdrRnBuaFc5OWduOVRnQmtmR3kwV2hjOUd2d0dfUjlxVHFjLUVWbXcyaXV5ajZOV1lyenRBdDJmMkdNTi1JMU1BZExyUGdsblR4UG42S084TU9wR19VOEtIRnZDM1lfTHVLN0ZlNkx4WW5RWTBMb0R6bFMxU2JBSmh3?oc=5"
+  },
   {
    "titulo": "“Estamos pagando la parranda del gobierno anterior”: MinHacienda pide aprobar la Ley de Rescate",
    "fuente": "Revista Semana",
@@ -99,32 +127,11 @@
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNLWk3VXRweDFyR2QwMlJ3TGE5NUZsOGpXUTdaQThlZ2lvSVA4djVEenZwTm9Yd3V4cUwxLWhqRFJQQ2VTLU1XV2FVQUk5V21jSTVXbzI2X3dBLTJNelRLU3JQV2dROWkzVXFhaFJ3dVV2azA4czNKOUh0SUhfQzQ3dlpBRDVsSmw5OUE5dEthWVJuaHhsSlA2dVMteFZ3RHBIU3N3enlZZlZ4ZGt20gHAAUFVX3lxTE9oX01FekdlaE1LamN3NkZpUzFLX0loUWV2Y0pDaDBkYmttSUtEZXAtWHZOMmstUmlQLUQ2dUMtcm1kTEhNcEdwYmp4cE8yMGJRQjBNSWpGUnFfUk5zczFPS01Ja01id05aMDdLck94X242T3RzTXQ2aVhHR1NRSTV5YkwxanFaUDA4cXZDVVlheFFqTVRaX0lwclJNSFlxNS1obzdoazB1SVk3OUJ2WnM2UDZUTkg3cUpQa0liYk84dQ?oc=5"
   },
   {
-   "titulo": "Cuota de administración en Colombia: ¿subirá con el aumento del salario mínimo 2027 o la inflación?",
-   "fuente": "Caracol Radio",
-   "fecha": "2026-12-15",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOal9XWkw5cGtoOE9RMjg1UlVNTmVIcEFReGs1ZFJHS2l1Y1Q3SVVNMnlfSmQxSEp3eWxYYWxNZEdvNEZ2Mnp3YnpqNUhrQk9VWElnSkNlT1d2eVpWRFQ5QWh5d2R1bXgxVnNMeVIxdzZUTEoxRnFlc2ZuSU5aWkJmQWFOTVNkd3VndmM5NDhubzd5Y3QzWVBTalVZU1pWTm9pa3BuLW1RMFZ2SGZyTmNnaWVqbGtqYUd1azBtazloODY5OEsyUUszSnMyVdIB3wFBVV95cUxOa21BYmZBSGhRT3lQSXgxbFBVcnZiSW94cFNnbDU1TGxna0hBRm0zVVowM0FVNXVrNTRTYmQ5QVBmNVF4cE5rUUZxSWVvb3dEbWJuYmRxTXF5LU9nbEIzU0RXTHNIQUVzdFhEOXdXay1zZHFEYm5VU1BVbmYwODJYVTRuaFJwY3M3X21IX2FISW5oZnBoWUtxczBZZHhaTGYycUk4YWNuS3hTak1GZTZLNlFFb1p5d1NnclhYUU9DRVRiN2JTS0JLT3ZEd2FibXphSlUya2g5Z0I2dW5DYXFR?oc=5"
-  },
-  {
-   "titulo": "Así quedaría un arriendo de $1.500.000 en 2027, si aumentara con último el IPC: Cálculo explicado",
-   "fuente": "Caracol Radio",
-   "fecha": "2026-12-15",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNd2Rremh1RHVNM2VTS3pJanMwRDljd2Z0a0hYWEliX0ZvMm1sdXcwWkR5c1dYVXhoSWl6Vy01eVZxZzhyWlJzSDktQTFJbjdJQVdIcHZkWEZaNDVvY1JaUllJU2ZmeHBTQ0g4YVl6b293X0RyaDZ3NWQyRU1xQXNLOW1CM0c3Wm9xMWdObEMyUGhjMGc2QS1BNzdIM0pSdWctMXZFOEZNb3N2a1RLSDJxZTZnWFM3V1hwS1Z0MXJYNDRZREs4N1HSAdoBQVVfeXFMTVd0UVBYREJ1eVJoV1laaUhjcWNReWN3NG5uUDY1ZXNaTFpoNktuRDVVVGhIakFzeGZnSWZZdDUyZXI2ZjNRV25mNkU3N0ZhUVowVHFTTzVuUHVxVFhWTUJiME16ODJ6bXN1LWdzQ2pNczZRMjBmZnRNUW1iU0oxZ01HWHpjaEJndWRrSDJFRnlLV0JlLTlMRVVzLTg0MjZKZ1N6X096ZndZRzRqdjU2WGJ4VE5ySWotbnNVRE5FZGRkZ0pTejJtblVRenNaMUdYeDVWZ0V2XzE3eVE?oc=5"
-  },
-  {
-   "titulo": "Salario mínimo de 2027: esto es lo que subirán las pensiones mínimas desde enero de 2027 en Colombia y así quedarán con los aportes de salud",
-   "fuente": "Infobae",
-   "fecha": "2026-12-15",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPc2JSQi1tT3YxT2ozLUlNUFlXRmI1YjhheV9zQUxtTk9URkRFNm1xdlIwTjd4RTBaVjNvMTVLbW84S0QyTnQwaF9CdG9raUQxS1BNSFBTSE1KX1d1U2w2SEcxWFlId3JJQnN2REZOcmJnU011TnhaWWF0Mk11Q1dxb0NheGpaVV9IV0xDNkV0Q2Z5SFM2YUYzZVlDQ1dOeGstOWFXV1VBSkpfeUFEV0RFU3U2Zk9kRTJvZExzbk5rTXE3VHNoTERCa3lvMXJXSXZkQ05HSUdONnpUTjNMSUtkRTQtb3hvTGZjLUdIY1lKaGJxR0NSV1dBMUhSLUx2N1M5cWFTWDl6NUcyc2lVMGEyMXBn0gGsAkFVX3lxTE5tdEpXTnViRnp6SFpiZzBEa0prb29MeVdLQzJjLVYxa3VpekZjSDJHZl9rTVRGenVjTmFrcEJvbE1USUtEcS1POVJFRHlMMFYzak05QTZob1dHUlRkT3hyb2dqNU0zcTZBUWxuNnRwalpkbGdac1lxN25YSzVlSkNHUGNMQ3VLT1RCbVgxYmt1akhMVmJocFlKa2trY1ZCOGZ1Y290cms2NVUwaENzYVYyNHZJdUZGa1A5aXlBV0J2amhGNEJGZTIwUGtrdl9DendTb0ZrOXl3dVlHcERJajNBRFJtVUZsSVV5Y3VDbWk3WlZHeUhyTlk0SUNMSFpwNWw0ZXFiUTV4S0RhSTN5Rk1NSHJURzBuUllUb2txYlIwanFSd05qRnZhRE9VQw?oc=5"
-  },
-  {
-   "titulo": "División sindical por el salario mínimo 2027: CUT y CPC rechazan acuerdo y proponen incremento del 16% en Colombia",
-   "fuente": "Pulzo",
-   "fecha": "2026-12-15",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOTVTd3pNQV8wa19vUDdZRUhpUXUtOUQ0bFF0VVNkenBIQy1QbUk0VzljNTQ5empLcjlhU1VBZW5mUDFVYVZVVFJnZUFHZmNwakhkZWpMU2dfLTBtX1NxdWM3eDZwc2lYWVo2dTdlSW1oUWJwMzBPN1hyVVp4WG1NQzRLTm1fWWxJQXBQaXg5YUw4RldmZVNKWS0wbWJIcjB4M0ZjTVZaVjZSQ2w2QjlMcldBSmJzSXpFTjdKamdRaEVOd9IBxwFBVV95cUxQNF9zMjVfRmpRMldlSzg4cnFPNE9ZNXZFUFl1QWFDTHJ2QjdOTDJLdE9TWGp1bFMwYjVTSm1FNGxwTVdVRk5DX1R4RC14WmltZjMtMmNHZWxvV0dRdDh6dFlNM1VXRUJlWkR4MmdJU2loSGRjRnlUVmNBRGdEeWRkNng4WWIzcFhrQXgxZl95NnRFNzRldm45YUlnMGhXb0VqaWxFSGUxQ2hDZ3JTYl9iRUtDOGlvX2xsN21TT1RDSVZwUjd2NzBB?oc=5"
+   "titulo": "Rendimientos del euro estables antes de alza del BCE por caída en IA",
+   "fuente": "Investing.com México - Finanzas, Bolsa y Forex",
+   "fecha": "2026-12-16",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNHdhYVUyckRzcHAwNDlhWnEtdlM4Um80WVJudVF5ZVJEMDBQS1hyd1BRZi1ncEVmdV8ySVdVbFJJeVRMRHYyb2h3UmU4REV3WVdSRGhhcFhwWk11U0lkWjVOeUhNYW95Z1V4cmdJd240V09ERUIwNTlfdmJLc2dFOF9LSkNDWVVTa2NVNEkzTUxueXduNmpRbnpSd0dmYmdrSzF3T0lLQzlpbWQwSTVOMkJLbDZIbERT?oc=5"
   },
   {
    "titulo": "Wall Street retrocede debido a la presión sobre las acciones energéticas • Mercados",
@@ -160,13 +167,6 @@
    "fecha": "2026-12-15",
    "ambito": "Mundo",
    "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQcnl5T2hkYndodFlIQnM1RGRLcVNMbjgzVzhHV0ltSlQ2UkdWNVhFREU5a0FjRWJiRkhDbUs4THlEcVdKT2lmU0c2TE9vbDJOMlAzdXRLaUNkcmJFUG52ejdkN2NidndKRjJEY0RFNFd0dGU4SVd2TTdwcFVVU1VmLWlDOS1SeUc3WV9UbEViSnIxZzIxX2FVN20wSy1sVm9HN3dZSmY3ME1UWVpyRlo4S0VmLXN0NFBEdndmcnQ3VnMtaGV1WFdtZnhTQS11ZzlkWGtWaDNMNjFRdmFqdHdQLUs0LVppN2xWQzFoWWNzRE8tSXlXX1dsV1dMVW5BaF9VZG0wUzZjMF80a2MyclRyZGNuMHlfVFUy?oc=5"
-  },
-  {
-   "titulo": "Los bonos rebotaron y bajó el riesgo país luego de la auspiciosa reunión de Luis Caputo con Scott Bessent",
-   "fuente": "Infobae",
-   "fecha": "2026-12-15",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQd2pHZUd0WlhmSWhFNzZRMjBSX0hjV3hIZ1h5N1NldGliN1ZZVFlWWmxLemtZeUZJNXRxVWdIOTlOOVhaYzNkdWdoXy1TWl95MGdNamNDTnhwU2xtNlJNMEpBd3dsVUxWOUxUbUV4VzJpa19pREhBWkFtR19PanB3RTR1dFJKQktEQXUyRnhSLXA5dV9ZRGtxY2NXLUJLbnhDSlQya2JySWh6U1BrWFZyVkNNMzItOWVJbkFLQXI3a3BrMmVNWWx6VENpZ3YxVklQdmg4QTVaNUNNeU5mZk5odkU3RUtjZ9IBgAJBVV95cUxPTmRwMl9Nb2o3MzVLUHFyTkppOHlXSTZCN2xLdFNVb1lTMjcwZ0p5VzB2YjVWSlJmSFhoMERVUzVjbGR0ODNwUGU1Z1lWdDdOOVY0aFVOZXVJOTgyblZOWm1wTEV0OU1BenFkVHNrQzVwSVV5ZjBIYkRzZ3F6b2U2VlR6amtEZHQ3cXdzSmZ4UVJWQUd6S0xhY05idzMwRUNaQmM5dzlkQm9nQUtBTmx2X3hUU0dTLW15VTZ5NThWMzViQlc1Rm1HbHlyXzBUOWhlNXVQNXpWaG1BRnhpLWtycHJxSnBITVMwWFVKSGI3MUQ0alVhRVY0RERXQnZUaWJw?oc=5"
   }
  ],
  "tes": {
