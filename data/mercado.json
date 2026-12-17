@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16",
+ "actualizado": "2026-12-17",
  "indicadores": [
   {
    "id": "trm",
@@ -26,7 +26,7 @@
    "nombre": "Tasa Fed",
    "valor": 4.125,
    "unidad": "rango",
-   "fecha": "2026-12-16",
+   "fecha": "2026-12-17",
    "detalle": "Rango objetivo de fondos federales",
    "fuente": "FRED (Fed de San Luis)",
    "url": "https://fred.stlouisfed.org/series/DFEDTARU",
@@ -75,98 +75,98 @@
   {
    "id": "usdcop",
    "nombre": "USD/COP spot",
-   "valor": 3471.82,
+   "valor": 3470.19,
    "unidad": "cop",
-   "fecha": "2026-12-16",
-   "detalle": "Precio del dólar en el mercado (último dato); −159,07 frente a la TRM",
+   "fecha": "2026-12-17",
+   "detalle": "Precio del dólar en el mercado (último dato); −160,70 frente a la TRM",
    "fuente": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/COP=X/"
   }
  ],
  "noticias": [
   {
-   "titulo": "Precio del dólar en Colombia: así cerro el 16 de diciembre de 2026 en medio del segundo debate de la Ley de Rescate del Gobierno De la Espriella",
-   "fuente": "Infobae",
+   "titulo": "Precio del dólar en Colombia jueves 17 de diciembre de 2026",
+   "fuente": "Valora Analitik",
    "fecha": "2026-12-17",
    "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbmxmbzhnajBxcUY4S0pnZ256S3c1ODNMX0gzRlJEQ2U3NkVjM3RVNnh2OVRfYVprSmJpUXRINFpqajNfWVdIM3FYQ3NzdWlhOEEtYVRWczNyY29ZQXBPMGZ3LTVGMmhuZU9SRWZ6MElzNTNXU2VIbUdSTFBzSGN4Y1I5X3VkWlloZEtMdHh0MGFhT251Mld2UlB3cERIRmNYUS1aVUdLenlkZk3SAcYBQVVfeXFMT2RnZndibzBkYWNBWHVtdDFMazd1VW9UUTJkMmJkQm4yYkFPaVF4TFB5T2h0YWU3NjJXQWVhYmwzNVE4UkJPaUFhU3ZURnM0S2VxZnF3d0RJVTJQcGFLenEybGFIZk5XRVBYaDU1N2JGbE84SDhSWVNfR1M4Y1p3bjl4VnUxb2c3TWpXTktnT1pfSmRyS1cxYXA2eG9Fb2pJR2NVZUt1UFVlVDZ4dWVadjNnc2Y1ZDByYUdtNGZGV3dFeGdrMk5n?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYjZMNVo2VjduTklFcW9Xbkk4T2FNYWtyYnBXQ2ZBSEU3bVZYS1RxX0NXNExoTlZEc2lCTVA5dUs0UWd2Zk5na1FtaWFMbVJQRkhCekxHLUFpMExPNWNjLTlJZ05IMDY1VTNraENNbzczbW5PX2pZRHZlektndFJnQkk3eElRTzhiMzAtV1hTOE5lTjV0SUHSAZsBQVVfeXFMUDN1NmdGQ3JxLVI5UU1DU1FyLUhNaWFmNzBZU3Joc0VKVG1QWjZTRWt3YXBCSFNBZ0xLME02dzJBbWFwY1l6UHpHLWc1MVdtdTRobW9RNTRvN2l5UmlJekd1VmhvZkFLdmpkbXg5OE9vTS1qUzl1aWhYMThGR2t1Z1pBaDdBUWcyQ1ZVRWhMcy1yY0ZXXzI5eU5mX0k?oc=5"
   },
   {
-   "titulo": "Abelardo de la Espriella anunció un acuerdo comercial con Estados Unidos: flores, artesanías y otros productos no pagarán el arancel que impuso Donald Trump",
-   "fuente": "Infobae",
-   "fecha": "2026-12-16",
+   "titulo": "Inflación en Colombia subiría más por aumento mayor al esperado del salario mínimo del 2027",
+   "fuente": "Valora Analitik",
+   "fecha": "2026-12-17",
    "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQQmR1TWU5REdlWDBRZU93bExKREFtTTRUSDhHcG03M2U3MzM0anVjVmRLS3U4TW1obW0wLVpRcThHeXB1by1sRlY4akJwc1lIMWxtai14SjVRSWZDVVo3STVjbGlGT3dzMjVTenFQUGl4ZW45NGY0Q0EybDVtQlFkUlNwYl9PbXRSNTdlcXJ5dWJBUHZJbjJ3Zkx0WWY3U1FvT3JFWk95QlZqcWtMVEIwTVExZGVPTk1iYVYwamw3LThQb2hHQVFjTXBOY19hbkVtWlMtTG41MWZ4WE5WTzcteURSQm5VUlBfREFncU1VX294NUE1ZjZxRXdYdDdEQlVGUlMzam14eEkybnd3bkYxWS12S2N4MUtsZFJlYm85WG1yQy1UWUHSAcACQVVfeXFMTVFlYUdxaTNKQlRlLVExb041aldyVEF1cG4wS0lEY243ak9VbWFmLWNPSFVJMTB3Tk8wZGJrOVhLT1VfM0czMHZfM0xxU3IwVlBfYjlSMDNlSGRpTy1RNXJ3WGE1QnVrbTBCUXpaRDc2UERwVGlVLTE4MVd2TFhPTmdQRkg1dVZlUFo1cENpSUFiaHp1RlBRNEdhZjhiUHpFOUdveGV2TzJyZmxQSmgxQndwNjZIcWdYbTRBajdMRzZtakozU2MwRm5JbFJabzVneTRRU3Zka00xalhCaWRqVmhVNGxDSTFWX2VobVphN0l6X3BJcDR3cEtzR0xyRjdPX3FGX1phUFVWMTNFRVpjdG9rLVVBamVHam85LUZGZGZ0QjZqN3lISXUzUDlpUTVPb1VDMHpVeG5NMy1kQlFyQno?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNk1vZEFzRHduZjRMS0hsLV9CSV9xeWRtaEQxa2UzUXlrMDJXOVVDbE1lRHZENTd0bF95Z2VJckg1eUxDRzJDWGhMY3FPU3BrVXMwdGltS2JqZ0pJa0NkaGFjTk5GUGdwU2tsdWs3Y0g0azRBUGNNYnl5U2p6STJxM29FQjF0Z04xaUlnU1BFbjZrbUp0Rl9YTTBLUkNUNFFMcHNkbTBxQlUzMjRVUHNNQlV0cldlYzJ5aHRlaWQyLXjSAcYBQVVfeXFMT2hFMlNyRm9LVnBsMThPa3EwdDBpWTd5NEp5M3hfYjYwLUlXbzE2UTZwajV5UFVZaEd2UURXa3oyYzZhUUVzMFhIVkJfWGpMSkNkRGs4MV9nLW5BQjNndkd0VXdTTjBzbWdGUExpM09IaUxiX0Q2bWVwNVQ5dGhvbXd2bk52dmh0SHJmb2RFRFlJR2t2ems2U05VNXJhUDZWZEZraDktZjVPQjBiOGJkODdqa3czMjRYNFpYYnU4eUo0TXdEanpn?oc=5"
   },
   {
-   "titulo": "Multas de tránsito en Colombia en 2027: cómo se calculan tras el aumento del salario mínimo y el uso de la UVB",
-   "fuente": "Pulzo",
-   "fecha": "2026-12-16",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPM3oxSnkxWEVfOFJWbnJHVHNwdTVORDVVMnFIaFhmcFR2Q0RyeGZWdHhpMGtxRmh6R1hYLV9HRm1WTkJNelpXYmdEb3hKajRxRlBmZDVpWkFUOVJNWVBWMVcxcXc3em43aW04RkdhenByLW1rQTkxek1vTjdtc3NrRm0wWVhKeVcyWHlBZXVZWEs3bGFCek5vMzVkeTBVOTFaQ05GQ0ZyNXZKX0J5NmRBRFlkUWUxVGFfVzdmWjVEc2doOVUyQWfSAcsBQVVfeXFMTVhVZDNscWxfeWpIeWtsZFdSMWQ3TVJzckROYkNuN3VfUGJyX3VnYVdybThYRVlKVjQ5enJEQ2xkRDF3UEdjb21SZ19yRU5LYWZ1cHdPXzBraUlBT053ODN4NUF0N3p4RWlaV3RhWlgtUUd4MU9ReDF0V2RJLTQyeF9vU0F5NjVwdUEwNmNlM3JRZHQwNjBVMjEwZGNMczlNNHBXYjd5Wkd4TkJiaC01S1E0SjlRaWdVeWg3dkppY2J1UzBNUDBMMFZaNE0?oc=5"
-  },
-  {
-   "titulo": "Deuda de Colombia podría llegar al 91,2% del PIB en 2030 si no se hace un ajuste fiscal, según expertos",
-   "fuente": "Portafolio.co",
-   "fecha": "2026-12-16",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQOWRrYV9BNGNWejZLSkcxU1kycUowZ0pieHlPel95UDdqdTBfT19GeTZCa1BJOEt6NTVHV0o0ZElIc3h1VXhaSnlHT0xVRXFxZkhORjk5Ykk4V05SaGI1ZHhjN1F3dzE4UDNkOFZiRmJUUU42MTJ4bzEyUUZuV0VkWjB6XzhLZjExTHhhc3g1bVRPdDR3Z3ZTSEkzR2p2OEUzWjFxb2dMQ3ZSWVZ4Z0MzZVJrRWxyRnpyX2otSEpISzVPQ0d0eWhCbjIxdW5lZHlIMDRrUUpCT29aaW_SAeABQVVfeXFMTm1zT2wwRkM0NUtKMzZ6Q3o0TFItcEZDemg1VG15VUNPM2VnbExmXzBoY2ZNcm45bHY5UU9ySlo4UkNId19YMmFReHJGRjl0TWROLXkta3BmS2ZBb2U2N3UyUUhlcmUzWk0yWWNRdzU2Y0FsdVkxa0dpMVRwOUo3NGVyUlVQdGVuOXFyaUF2SXZhblhhTzI3b1hQRzFERzNBWm9mMjREUUFya3pIY090LTYxckhCbkhhdjE2cmNxMEtwbXlNUUhpdndUSkRDLVFCWUFSUWZaMEZfS01maEwwYi0?oc=5"
-  },
-  {
-   "titulo": "Ley de Rescate: los micos de la ponencia, de cobros en la factura de luz a una amnistía para criptoactivos y naufragios",
-   "fuente": "CAMBIO Colombia",
-   "fecha": "2026-12-16",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNczF1dzI1UDVnUVUwQi0za3ZaWXY0cEQ2TlBDVTNxdFJmeU1WM1hUUHhEVnBLNjM1UjNXUTcwSHBaQ3N6TkYyLUo4SW1UbzRaYk1IaUFOQ0laakFPZW5fc1V1aWhvM3JGa1hlRG9HTTEySHRfM1A0U2t6R1RCcVhwdUtad1UwMjZjQjkzZ25Rdy1zZFJpRkdJYXhpTmdvZnVFQk5VX2lHUm9Qdw?oc=5"
-  },
-  {
-   "titulo": "Dólar cierra más barato la jornada de este miércoles: así quedó el precio de la divisa",
+   "titulo": "Dólar abre a la baja este jueves",
    "fuente": "Revista Semana",
-   "fecha": "2026-12-16",
+   "fecha": "2026-12-17",
    "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQX0RjckxJNjFVa2JaZHhxdlR0WU1pY3JYWUNhWEZuVFJkUVhqV3FoWk5zYlBFZHJObUI4YVU4RGZFdUZuM3czQWpYUDlzdHB3MUZjRV9kVkFVMVdLQ2liek9EUy1Wd2Rmd0k2RThjVUNQNzNyWnowYWhUekpDWVhqcFJGME5MdDhwOHJqT292T2hJaEhJdUlmVm5PSG5oOGVMM0NFZXlIS3FVdmYwbS1LRV9UcVF4NVQ4c0xIc1VHQ3FnNlV6ZkZmTW12ZWtaSGNfOVBBMFdXLW5OaWVYS0xXZmZB0gHnAUFVX3lxTFB5UG4xNGpGWENzaUNMNnk0ZzhJb3Mwa2FmTXdtM21LZVFlSmlrWm02YlZieFFNWnI1QUxkak1vQlFOaktPRXlrQVpsUnRYU0tLd3o4TFprOHdYX2RYUzVwNlJxTVVpVmxHanV2QV80U1hrYXlqOXRkNDZLR3F0c3VTQ2ZSYUg3bDRrMmFRVVNuaVZtTmtRcC1xN3pnUnl4TWpOV01ua2QzNDFIVEFRSzQwX21Jb2ZJbVFfU1Eta3JETk1yS3BFLWJMS3FPaGdScV9PRldSNkdnckNHaEoxc09PSWJlc0J0aw?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONzVIR3BhQXl2ekR0UE9BYW5zV2dOSGgzZHhQZFVLOFNYZDY4MlFnNWZJZTQ0QVMyM1F6RGR6TnNXR0EwOWFQdzZqTURJQjBQbkZ5SlNMOHBGWjVQZm9BMjJVaTNPZWtxLUtSRDVKdld4YWhCMnJhZUJ4cGduQVhidjIwbk5RQU9MN0pjOUdJa0FUZ3Y3djJ0X00xS3HSAaIBQVVfeXFMTXNScFJ0LXlza0RKazlwbkdGQkozUUJaSWUyMkJrc1UtbmFHM0xVYlcxUHd3Qnh1ZzI2Wk9MQVFpclZCYldSYm1KYmIyOE5sUE9uX0JiMnBWcFlyckRUaHpJQWFkT2x6RkNYMFZwSHpIOHNaZGR2dFNzTkpCdzJ6UTc4dThUX2Rod0xkTVB6OEJOWDdvazIxUXo4MHVrUm5IN3VR?oc=5"
   },
   {
-   "titulo": "Precio de la mezcla mexicana de petróleo de este miércoles 16 de diciembre",
+   "titulo": "Banco Central Europeo sube los tipos de interés en 25 puntos básicos, hasta el 2,75 %, por la inflación",
+   "fuente": "Forbes Colombia",
+   "fecha": "2026-12-17",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPY2lxUjZqS2lnSnVqcV9rRFRfR0J5Z0ItVnJzNHRUa09lMjI5a0RucHlMU1ltMlE3ZW1zN1JyS1o5amlSOHNPdWRlLVJfdkVMZF9wSHBQZDZIUmZzbk9nYU5VVHY1U0l6TVJ3b3JHcjZ6OWhMSl9TZ2c1TVdqS0o3dDdUa1V4UWx1ZG1EYWpzWXMzM1JwdEhRQWJBMnU3bldVWXRGSy11Znd2S2hXeGFIMG1Rb3BJV3lmQ1RfVjN0NUJob2d5VHpqcFVEZ0hjVmVkVnFMZlRn?oc=5"
+  },
+  {
+   "titulo": "Tasas de interés en Colombia podrían bajar hasta el 11 % el próximo año",
+   "fuente": "Valora Analitik",
+   "fecha": "2026-12-17",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSnVwcmlMdUVXTTRZZ2xoQ2lFU2dHR0JyaDBVREFZWklFRU0xbmdudndZQ3NJMlN2TzZnN1M4N1VvY0cxTWJROXdFLXAwdzlLMHZ3d2U0OWRXQUcxQkZsZlVsMUhFVUdpSGhYRDROZVNKaFJDemRUcGxUTndsbjFwQ3B0d3d0YjRiS0lMMmFQQ3huVFYxMVg4UVJDUm81VWFvWWxv0gGoAUFVX3lxTE5NV3Rab1UwdmxTeVJuellHT3VXMi1maVNWMW5qaG85WGpwc2Q1N0ZONGJ3X01hMzhjV2cxWEMtVGNpa0VYc0tJWU9jWjRyQUQza3RjVHhtYnU1OHFkQnQ4YkFpT1R3MDZFZWxLTWREQ05aZEtuNWM3NGRaZmZBRnB4Z3A0S1E2RVdXTmwyZzMzUk5IMzhLWFpvdmhjYlFNYW9jUmxPX0FnMw?oc=5"
+  },
+  {
+   "titulo": "El crédito seguiría costoso otros seis meses pese al posible fin de las alzas de tasas de interés del Emisor; ¿por qué?",
+   "fuente": "El Tiempo",
+   "fecha": "2026-12-17",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQTjBMbVd0eE1JTEVxVXozUnlydDRUN090YVFZM2RfeE1tSWFBWnlVcGdKNUxtS0RTVkEtRkZiVHdoaTlKOHEwZEpyVm10U0VHb1I3MFk5UzdDTDUxZVhQQU1SNUFRUldSTEZfYlN4RzlPNjZNYzI5ZW5kM002LXYtT3V1VXRkcV9fS0VOdm5EYkxKdWdIQTBTcE1ybllyX3lJa05PUXBzWlNCQWtIUXZhQmVXdE5hVExHWXFyOWJrMXdpQ09wbFc2dC1HZURDVXVvOHhVaUZSNVhRbFA4aHJpNXY3Q05UYWUwRy1Rdi13UnN3cnZkZFh1Z0Fkdm91SVFDTlJpOWQ3QdIBjAJBVV95cUxQZWZCS1Q2Q2p3akJ3dTgyMEdoWVNBSGxrdFJyQ1M1Ni1PN19sTEJURzFTbVJISlZTcWVzLWFKSEVxU21VMmJ2cXVBS3dyRlNnX0tOMXBGRENzUXJTVFdJTVc4RWpSWldpbkRKWFR5WVBLX2NEUFZvb1VuV29PbFh2NEoxT1FoUGNFZ0JyaWV5X3diZVREMTNaN1FxMThGb3JrRkRNNzBPTEhVMnc0Q1Z4eloyRnpKR2ZocWpBbHlaRkVuc1hfYVpibjYwSm9jZXAyV182NUREUFUxTkFLeWNGMGNDMDZ6VmdlQkE5NHZER0JpRE1GX3RhY0VrOGdYb3FCXzFDeXRqRFBfeGVp?oc=5"
+  },
+  {
+   "titulo": "El Nasdaq 100 se dispara un 3% gracias a la IA y lidera el segundo rebote consecutivo de Wall Street",
+   "fuente": "El Economista",
+   "fecha": "2026-12-17",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQRXRMOGNweTVfdTFUdVV2LWpGNTJwcElic1NLS3dVQ2MyREtGSWY2U1B2R2IxT055RWhWU0ltUWhsOUlha2NiZFlEVTRWU2N0enVWQUJQcjhJX2RudjNiWUx5OFFWR3M4emJzQkwzUUlMaS1sU1pLR3Q5WHdialFrRThLNEMxM1J5MVZlQldybzBFSEFncFZ2UjBvbWoyMzBwTm03dDhCVTFHS0o4NFhhOG9KaTFkY214d194bzVMc0k0SnlXbE5zSzZScU1uZVQwQk1KUndVY2FPRDZkd0dRZmlsWG5HSF90bjFCa2N0RXNQanlFX2dTRnItWkt6b2V4QWRZWHlR0gHwAUFVX3lxTE5XeE1DdS1TbzVWSjZNOTNYUHVUOGdvQk03UG1VRnBDVkY3eDdycmtQTTRTblNuQl9qb044U1JNMzlIeTl3Sy05T0NoQzBzS0xCUlhJc2RYQUVKU0tZUVZHRHJkV2dHS0xXX29BaFJjdUxDLXpsV1UxSWhMc0lHejkyWEpBWS1YendZUmpQNkFiZmF2LVQyUFEzREZzNnJmbi1ZZTdha251a2ptVF9hZUZYNTFpOXdIZWFJQ1hjLVpoVGtoNzVqT3J2VWFnNmREeFJKRlpPV2NidlVKTjM4LWRWalNvdWFoM0FBTFRTd3RuYg?oc=5"
+  },
+  {
+   "titulo": "Lagarde muestra que el BCE no tiene prisa por volver a subir los tipos de interés en 2027",
    "fuente": "Infobae",
    "fecha": "2026-12-17",
    "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZjJfUlFuSGZ1bVhHMzZJaDdnQmdPbjAxTXJwaEtIeE50aXMtTk9EdW9vUWxZX2luM0dXYkRFSUhrQnJfZEFfbXlCTVhuWWotQVRTbXlOMTdYSERiWUhrTGtvdlR3Y1BCUzlVQjBSWUZYZVJpUkdKQVBHdnNBNzNlTmp3V1RFWEUzRVh2b2V3TExkNEY1T3gwaGpsMVlGUl9ScFNWYlMtOE0wYVRxX3lhV1RPNGI4S0Z50gHTAUFVX3lxTFBrQzdELWtRc3VtYnJuQVlOVUdUcDVGNjJfVFE1SnRJcFZnU0VxbDRaR0ZGcDVOQmJ1WlV6bnBGMXo2bjZ3dVNyOTRZNlFTZURvY1lENXN5Wk5LNXhKU3BkQlo3RmVncDdzMklsd01FRXd4TWJoWV96QmhXU2VjZTRJcmc5STdCNnNTTU14X0dab3liVE5wQ2dHZmFyLXZzbzlZZXJqaUtIak43RnhHWkVkSTZfT1pJNkt1WnJqeXJoS0VfOUtuLXJlcE9DT3BqTW9KOVU?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVEliQVlrMVpfdVgzWklzczhNM252eEgyUy1pRmR3S2tmUHZrbDZsTG5KR1Y5VUZJcW93Z2ZwUkdEbjM1WnB2LWtDcE9id1cyYU5xaWJfUnpSODBVNU1mXzhpelFTdUVxV2k2S1RITEFfekp0aUtZcUI0RG1OQmE5cWFWN3d4RHFqSktiekdyMzk1T213d0xXajY1Q3BPaElXejExdE50cERHWHpoUHdsckJCNGVNUFA3RmtFTFhOQ3Q3TmZrbnEweDkwS05xUnN5dHRoNE9oaUZXUdIB9AFBVV95cUxPRTlLQ0dpS1RTVTFCWnZ3M2xvLXA2TFd0VlpPaVZZa29fSkFJdklESWRfZExqUDh3emw3LTJPY3VjS3l0WHcyQjJsYkh2NF9GYlhoMjdKbVlDRHA1blZhc3ZFM05kcG9qbmRUajFyYjB3RDBMemR6MHhXSVpQRmNyWTl6eGJDV3ZyOVBnU1J0Ui1aN2c3cTVXeUdreG5yLVhJNFZkUGMxOUhXbGFYdXpBcERob00yWU00bUxOYzlBTC1SR3lETENWM3RhNi10TjJMTmlMRWlHZDFLRmY1SElrX0lPZThJcmZZdXM5R2FaWkk0SFRQ?oc=5"
   },
   {
-   "titulo": "De Cos recibe el visto bueno de los líderes de la UE para suceder a Lagarde al frente del BCE",
+   "titulo": "Funcionarios del BCE evalúan más alzas de tasas en 2027",
+   "fuente": "Investing.com México - Finanzas, Bolsa y Forex",
+   "fecha": "2026-12-17",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSHhMRXlUd0VpMVFBcGpocW10d3dxTEhpYnN5Sl9ScDAwTndnMzlvX09uQjR1VzQwX3FNb0ozdk1ZTHpYbnBfOEtoazRkc2tOQWFlNjV0SGU2OVB6b0pDaG1DTUJoS0ltM2dWTUtBOHRXY3pINHFVX1BnbGdwX3NxQkFxOGVUQU9Od2RfNld3QjJMNjNxNmczN1JsUUFlUy1haTdYNU94ZE5aZw?oc=5"
+  },
+  {
+   "titulo": "¿Es momento de salir de Wall Street? UBS responde con 100 años de historia",
    "fuente": "Bloomberg Línea",
-   "fecha": "2026-12-16",
+   "fecha": "2026-12-17",
    "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOb0p1bmRkNGNfanJfd1dxc0k2SUNmMVJmdHFOR0J2Z3FqNEU2VnpiaFB4aWlTVE5kWmc2VU5HbjdkNXk1VXZnT3djSk10aG5zREtyVTlrYjF4ZXhHcExnUXA5eTZKZG5UNTdrSlJicTc2Vlh3LUFxNW5XY0Y2dTlDeHJvdlUtM2gxQjAtVDNOYS10dTZsTmpBNEkyQ3duVU5hbWZ2OWVpYXI0dlhNVVNMbG5iRkdDc3VseW9HNlRtTHZwT3F2enRsRlU4WEpQb3FaazN3Q3FHdDdYMHdUM2xB0gHfAUFVX3lxTE5vSnVuZGQ0Y19qcl93V3FzSTZJQ2YxUmZ0cU5HQnZncWo0RTZWemJoUHhpaVNUTmRaZzZVTkduN2Q1eTVVdmdPd2NKTXRobnNES3JVOWtiMXhleEdwTGdRcDl5NkpkblQ1N2tKUmJxNzZWWHctQXE1bldjRjZ1OUN4cm92VS0zaDFCMC1UM05hLXR1NmxOakE0STJDd25VTmFtZnY5ZWlhcjR2WE1VU0xsbmJGR0NzdWx5b0c2VG1MdnBPcXZ6dGxGVThYSlBvcVprM3dDcUd0N1gwd1QzbEE?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUXRqY21EREdNUzhjbFNDak13b1gxRkZTaFFPcTVGYTRHOUs1YkUtZDRLRTVYM2tzNzdBb1Z4S3BCUG9SdEtTdVhmYXF6akEtcjZURVNuaGJZVnhxblVGSGxTaHAxT3ZfR3EwVkVxZ1JtODV2djhnLTdKWjJDNWVNcDZOa2dmWV9iUDNIaW54S1djR1E5UnJ1ZVhDdlVfWDJvNFVpQjdDekVIVVNtZnhDVVFrc9IBxwFBVV95cUxORDVEZFFGeVY4SjZmWkVZYmJIOVFTa3hpMmFuZUlwSzJmWUtuS28zMllJN2FNa19VWi1vaTB5WTNuYTRZa195N0haaHJEcml0YXZqQ0tSdTViNEZiVjBMdEJ5V3BKM0VXN1RodWpkYURjbEtqUl80SndmazhMN3lUM0FYb1lCdTZ0TEx4bDh5c25WRlNyOWdzQ0FyX055eDlLN3ZkSXc5aS1VUWlsbTdFOG1BUUhOa25veHd3UkpONXV4QmswN2k0?oc=5"
   },
   {
-   "titulo": "Tras años de pérdidas los bonos de EE.UU. vuelven a seducir a Wall Street con rendimientos de casi 5%",
+   "titulo": "El BCE sube las tasas de interés por tercera vez para contrarrestar el aumento de la inflación",
    "fuente": "Bloomberg Línea",
-   "fecha": "2026-12-16",
+   "fecha": "2026-12-17",
    "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZ2t6RE42RU8yRjI5MWxEVktYZ3Nhcl90aEFkbFAyWGpncDg1VklkQkMtM2F3Wm5kRDRQeHdvNGYyU2xZZUNNelY3MVo2eVNVRjZONnhMYWU0bXFGYkNOaUpfZnhwRHpVMUppN3UyUkk3bm8tVVA1SHYyb0o0SGZXVURYSnlMOEhuSG42WkpXQlhaRk5TU2tVUUduSmRRX2tyVUxQZFBkOHJHbFpkSURsV2ZJUTFxQmNRMU9yNEplVnFJMHpDLV9DeklBczFqWVA4MDE2bkl30gHqAUFVX3lxTE5EQlVPSUZqSkpycjYyOHN2ZHR3bmhaTHBOOEMzOFJRNGROcGxDbG03TTVaa1RtdjNZRS1tYUhWdXRpUV9vWEd6b1Y3dzJmZnVBZGo4YkJ2N1FBLXpJSy1fS2pEaHhaUXpKcm5tLWxQbzFfcG1wMi1wRGg3Y1VYYzFFSU93SjZRWVJkZzE1R2lYQWJXT3lwVVFNaVF6R1o0VzVEaEQzSEdFSGlJN0d3QW42WEpKX0RaM0w1QTRiRnc0X2U3Y2twVm05LVUxeUR2ZDZsTWdpeWdrNks2SFo1azNRZnJBS0h4NTJNUQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYlJKZTFzYzg4VmZsa1pHV29sa1UxSmxwb1h0SmhJalNBOWs4Z0FrLVgyNmhOX1BOTTZvTGVZbUFTb0JtWUx4UTNHZTJHUkdvUy16SkhXZDgtT29JSmsySXJYdUJNSTBlTWluRTl0cVUtRmppLVdIVU80Z1ZCNzNSU09qeVFudEc2cW9oV0VaeExURXJKakxsRkV3WlRMaUpwMVlSMHVyX0p0NXdSdjVFSElpcHRILTFCalpiTktocDNxSFV5Um01bjhKSXlScmZa0gHkAUFVX3lxTFBxUXlGTGF1QnVaQUlGX1BjQ0lIZEtIUUE4U0hOUDJISmhPWWhtZFVhWDk5WHlEUkd2Z1BBbkFhQlFCc2hEY2pJMmRqeFpUUlUzaDByeFFLSDZ6X1hrczBvRlhlNEtQeXR1UjdTcDZ3RDhuMFhPaWczcWJkVjYzUlBkWDZMdFNBX280NzJwb3c2ZGpGZFh5NEM0SWJuamt0S3BPVmhrcWkxSEtGQ0JzXzZ0YlNaVkVpWmtxazlXRnpTVFhQY2I1bjlQcjJqeFQ1bktZaHUtOGFnbDJVUkl6SHJfRFFfTg?oc=5"
   },
   {
-   "titulo": "Nasdaq se dispara 1.5% con Micron y Nvidia; S&P 500 gana 1.2% en su mejor día desde Acción de Gracias y Dow Jones sube 203 puntos",
-   "fuente": "El Tiempo Latino",
-   "fecha": "2026-12-16",
+   "titulo": "BCE sube tasas ante persistente choque de precios energéticos",
+   "fuente": "Investing.com México - Finanzas, Bolsa y Forex",
+   "fecha": "2026-12-17",
    "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOYjBPLXBLWXBRSE4xZFlyeFczOFE4OFJOYzZzcko2cTZoYVljOE1zeVl6YlByOFh5bHdOVDRMY1lZSHA3bzhZWGZnODdySFJSNG1YSWl5enBpRHE3dVcwZGVoeG96VzhQal9zanJFZmRCNDNpd1VhRURTT1kzYUFoWmk4cmllNHNyTUxrTmlRb2hWTGdnbGt5TjdtdDF4TlFZM2hpNk5EdFZYRmxxOEd5N0JHN2EwY0xyX3AwSnJNdGVla2dsRU41dFVIM1dKYmtjdzVNbVljX3VhYW9sSXpLdzdQN0d3S2RHYVFEWmo5czllWFlKajIwTlFEYlpETXU4UnZOWQ?oc=5"
-  },
-  {
-   "titulo": "Las tecnológicas impulsan a Wall Street a su mejor jornada en un mes: el S&P 500 cortó una racha de tres caídas seguidas",
-   "fuente": "Infobae",
-   "fecha": "2026-12-16",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX0dzSkdQM0dnYkRfRG1mX1F5bkVPMlRSV0UxWU9CZUU4aDVUOTJ4TnR0dUZUWEFwb05XZ0g2b0xfRDQ2VmtMZXF0MEU1NnliTnVyejhVVE11bTQ0cTZseHU5NTJ5Zk8taFY0RDVNMEdGa0l4emVoY1dOYzZsZHg4V3NncUVieHFnMk9QUWJ6cVl6czV3TmhKY3JRT1l0Szh4X0xfblNscGh1cFpXbUxROVZQa0M1RnFmOFhiM1FnM1lsWnlPUXZzcVFJanEtUdIB6AFBVV95cUxNelNhQ3BTM2pwd3hlM01keThxaHVVQWdqSVBQUF9JLUp0ekczX2dTeHp1SjFCX2dma2xJcXUxNUdpcFVYZ3A5dHJOekNKcFBVc2N4bGJmMTVEa29nUVdqaUsydGEwQzZsLURmejgtYzJUWjNiSjM5dlUtUC1LS25kME1lV3ZrbzJ6bURlUC00WW9LbThLYmpfTHhzZ2g4TjVxcXBXNm9DVURKSkNSMUY2MGE5amktd3VSMEc1U0h0RzNvNzZIZHBuUjdVS0t1Qm5kcVdkMFFGUk1sN0pXUVM4el9IVVFZYWtw?oc=5"
-  },
-  {
-   "titulo": "La Bolsa porteña opera en baja y corta una racha de cinco alzas consecutivas",
-   "fuente": "Infobae",
-   "fecha": "2026-12-16",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZ1JWdENKSUQ3R21oNGFjTzY1NXQwWHpYQ2hMN0lmZHdwRWNhRERLcmltclB0clpfdHJxTWRoSFJQZFZSMFl5NVF2SXdEb1V2N1pNSDNhSG9xcF9ZNURfNmdodDluRUZkQWpXU0N1ZE1pbEpMaVowOTY3cm1nUmoxOTJvYk9IRENId2wzaVFYLU1fWFRHSzBDTHRWTkZwRHZwUlFnUzNTN00zY01sLTlQbzZUQmZRWDJmWGN5dUkyN01oa2RiTFp4X1RJQ1EzYmVfMS1XcWxnSTRpOUZ0cDFMaXZmM0dkUVHSAYICQVVfeXFMTlZJbVBMellsemJ5QU0tcHhZVHdEMl9oRWwyeE1CaWE3OE5ZaVhIRkRxaVFYTEgydl96eXlPQlljNEY3WUN0Z0ltYWwzS0g4a3laczNnSzFTRGlaTC1zRkFsSVpJUjNnSGNobzhkUlp4RUg0VlM4cXp1WVdUQWJHQ1J0VGVnTk1jdGY5UmMtREZKc0RvMklDakRTZWktRHpyNllfb2MzdlVqbngwbGVhbjQ1aTFwb0ktcHp3akxheUtfY1pES19VejBmZFJLMkNKb3hUMlhPaTJLRDF1NjFrR3NUUWFhaWJyTXJoV3JqNGZrQWJKclBrNHNmblQtb2hKc21R?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORUNLcUtHT2J2MlBab0xvNzR5YTJ3Z20wNnYwT2RObWZnY0EybFpPWUdlY2tlWUFCM01MZHNiaUF2MWtaNjhJTU5WNzh1Y1VrR2s2a3dMNlczTTdUQ1BsWEotbjFUQnFESlN3NEp4OEowUkg3UVo1T2NiTUFrOV9zaW0xdlpycmV6ajdLMUxiamtNaEtKQl82dW1adHdSTUV5ZElVUHBJdl8xa29JMWNQaDZB?oc=5"
   }
  ],
  "tes": {
