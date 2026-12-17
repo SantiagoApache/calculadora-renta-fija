@@ -75,63 +75,91 @@
   {
    "id": "usdcop",
    "nombre": "USD/COP spot",
-   "valor": 3457.49,
+   "valor": 3471.82,
    "unidad": "cop",
    "fecha": "2026-12-16",
-   "detalle": "Precio del dólar en el mercado (último dato); −173,40 frente a la TRM",
+   "detalle": "Precio del dólar en el mercado (último dato); −159,07 frente a la TRM",
    "fuente": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/COP=X/"
   }
  ],
  "noticias": [
   {
-   "titulo": "Precio del euro hoy en Colombia: cotización de cierre del 16 de diciembre",
+   "titulo": "Precio del dólar en Colombia: así cerro el 16 de diciembre de 2026 en medio del segundo debate de la Ley de Rescate del Gobierno De la Espriella",
+   "fuente": "Infobae",
+   "fecha": "2026-12-17",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbmxmbzhnajBxcUY4S0pnZ256S3c1ODNMX0gzRlJEQ2U3NkVjM3RVNnh2OVRfYVprSmJpUXRINFpqajNfWVdIM3FYQ3NzdWlhOEEtYVRWczNyY29ZQXBPMGZ3LTVGMmhuZU9SRWZ6MElzNTNXU2VIbUdSTFBzSGN4Y1I5X3VkWlloZEtMdHh0MGFhT251Mld2UlB3cERIRmNYUS1aVUdLenlkZk3SAcYBQVVfeXFMT2RnZndibzBkYWNBWHVtdDFMazd1VW9UUTJkMmJkQm4yYkFPaVF4TFB5T2h0YWU3NjJXQWVhYmwzNVE4UkJPaUFhU3ZURnM0S2VxZnF3d0RJVTJQcGFLenEybGFIZk5XRVBYaDU1N2JGbE84SDhSWVNfR1M4Y1p3bjl4VnUxb2c3TWpXTktnT1pfSmRyS1cxYXA2eG9Fb2pJR2NVZUt1UFVlVDZ4dWVadjNnc2Y1ZDByYUdtNGZGV3dFeGdrMk5n?oc=5"
+  },
+  {
+   "titulo": "Abelardo de la Espriella anunció un acuerdo comercial con Estados Unidos: flores, artesanías y otros productos no pagarán el arancel que impuso Donald Trump",
    "fuente": "Infobae",
    "fecha": "2026-12-16",
    "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQX0Jsa2trMGZiZmtvUExmd09Idkl4ZXFDODZhVmZjLU9lMFF5enNBLU55TUtYNDZUTU5OeE4tckZJdlhHVmxIa08yajBKd04xVWZjazlmY2t4WXFKamFuZkdyY2xNTHdiYWZxbjJaMDk4REpDdnFhNEFBa0NoWmJLXzM3OE53LVhHUUxPRE00cHZFYXhZUklrUHd5b3E0X20xTk82UlZSZFBXd3JDTjF5NzM2NHpJOURK0gHTAUFVX3lxTE94bkNkMFlycnlZVzZ5OUpxWWFaS1ZLSlVrRzBPU3BfVk96VUNod1ItRWxIajNKblBuXzh0UC1QZlJxd1d3blhpcFJCTndFcGJDd2ZUMW43M3BtUnRaVlp3bHRQc3lMUmhPUTN6OVpGb0l1M3VnWjliLUd1Q2dQT0hTT0ExMV9Ba2Z4ZFR3OV96SngyM1hPUzdxU1NaTHBYT1gxVzk1bS1GbUFBSzJ6U2FmSDRHb0ZQdi1jNG9uaGhDSHJyQmhyMFRJQWswdENHeXRlWTA?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQQmR1TWU5REdlWDBRZU93bExKREFtTTRUSDhHcG03M2U3MzM0anVjVmRLS3U4TW1obW0wLVpRcThHeXB1by1sRlY4akJwc1lIMWxtai14SjVRSWZDVVo3STVjbGlGT3dzMjVTenFQUGl4ZW45NGY0Q0EybDVtQlFkUlNwYl9PbXRSNTdlcXJ5dWJBUHZJbjJ3Zkx0WWY3U1FvT3JFWk95QlZqcWtMVEIwTVExZGVPTk1iYVYwamw3LThQb2hHQVFjTXBOY19hbkVtWlMtTG41MWZ4WE5WTzcteURSQm5VUlBfREFncU1VX294NUE1ZjZxRXdYdDdEQlVGUlMzam14eEkybnd3bkYxWS12S2N4MUtsZFJlYm85WG1yQy1UWUHSAcACQVVfeXFMTVFlYUdxaTNKQlRlLVExb041aldyVEF1cG4wS0lEY243ak9VbWFmLWNPSFVJMTB3Tk8wZGJrOVhLT1VfM0czMHZfM0xxU3IwVlBfYjlSMDNlSGRpTy1RNXJ3WGE1QnVrbTBCUXpaRDc2UERwVGlVLTE4MVd2TFhPTmdQRkg1dVZlUFo1cENpSUFiaHp1RlBRNEdhZjhiUHpFOUdveGV2TzJyZmxQSmgxQndwNjZIcWdYbTRBajdMRzZtakozU2MwRm5JbFJabzVneTRRU3Zka00xalhCaWRqVmhVNGxDSTFWX2VobVphN0l6X3BJcDR3cEtzR0xyRjdPX3FGX1phUFVWMTNFRVpjdG9rLVVBamVHam85LUZGZGZ0QjZqN3lISXUzUDlpUTVPb1VDMHpVeG5NMy1kQlFyQno?oc=5"
   },
   {
-   "titulo": "Invertir en dólares desde Colombia: el riesgo que muchos podrían estar pasando por alto",
-   "fuente": "Valora Analitik",
+   "titulo": "Multas de tránsito en Colombia en 2027: cómo se calculan tras el aumento del salario mínimo y el uso de la UVB",
+   "fuente": "Pulzo",
    "fecha": "2026-12-16",
    "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNT3dWMzRZOTR4SmY2dDM5bmZkMXZCbG8yTTF0Yy1vaUN6Q01hWXR2Yzc2RTd3UFBPamw5dHctOGZYWEFvcG5GbmNqT1VSazZUN2ZhbWt2blpLeGYyeHZsdzJCWUFYaUg4NUxqOXp3VEc0WTZ3RG1zQ1owUHhOZERmbXNveEo4ZzVLaGRRQnh2X19VUF9iRnA2SllUZXJKYWN0cG15R3JsSkxHbDJDLXZpWjFXbHZ0TkZqZmfSAb8BQVVfeXFMTkNQTVpFQVBLZU1jbkFRLXgzZ2JUZzlOQnYtd0V4QXRralpud2hxSXNINGhSRk56TEJpd1dhUG5QVVlOa212cE5OVkNIYUdUdVhMZXFHWXZLTEJQLXBhbDR6WjhvV1R0bkZqQ1hQWjg0SG9qQllzVzUyVnhsdlhhci1aM3p2WnRibTk2emNncTJ1NmVHVmR2ODdmRlRxUGgzc1JKNldEUkZyam4ycEhqWXZnTVB1am5HclJueTVjN2c?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPM3oxSnkxWEVfOFJWbnJHVHNwdTVORDVVMnFIaFhmcFR2Q0RyeGZWdHhpMGtxRmh6R1hYLV9HRm1WTkJNelpXYmdEb3hKajRxRlBmZDVpWkFUOVJNWVBWMVcxcXc3em43aW04RkdhenByLW1rQTkxek1vTjdtc3NrRm0wWVhKeVcyWHlBZXVZWEs3bGFCek5vMzVkeTBVOTFaQ05GQ0ZyNXZKX0J5NmRBRFlkUWUxVGFfVzdmWjVEc2doOVUyQWfSAcsBQVVfeXFMTVhVZDNscWxfeWpIeWtsZFdSMWQ3TVJzckROYkNuN3VfUGJyX3VnYVdybThYRVlKVjQ5enJEQ2xkRDF3UEdjb21SZ19yRU5LYWZ1cHdPXzBraUlBT053ODN4NUF0N3p4RWlaV3RhWlgtUUd4MU9ReDF0V2RJLTQyeF9vU0F5NjVwdUEwNmNlM3JRZHQwNjBVMjEwZGNMczlNNHBXYjd5Wkd4TkJiaC01S1E0SjlRaWdVeWg3dkppY2J1UzBNUDBMMFZaNE0?oc=5"
   },
   {
-   "titulo": "¿A cómo cerró el dólar este miércoles 16 de diciembre en Colombia?",
-   "fuente": "Noticias RCN",
+   "titulo": "Deuda de Colombia podría llegar al 91,2% del PIB en 2030 si no se hace un ajuste fiscal, según expertos",
+   "fuente": "Portafolio.co",
    "fecha": "2026-12-16",
    "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQb1F5bVozZUhmTDdLeTA0WnUtRGRVcGVUeWV1cG9ab0dLdDJXb05fWk9pRHdhLXRGU29EamV6QWpRT2pPQXBRUzdpazNjNWJmQUh1U01hUFhKYjBaTXd6bXdMWmpvN1RKWFJQbnJxRXliN2lSX0dLN0d6OE1iNWhvSWp6M2ZhT1RRSlhpc2dWZVZKQdIBkgFBVV95cUxOVWpiWGJKUmdpbi1FR0ZHOE83WEZuR21KcXVUSjdQV1NQLW1xbUdxaF92MEh6OTNnUW9SNVRZQ3g1UHplUVAwV2Z3c2d4enF2eElHVzhjckV0NG5kR2p0a2ZQOGJOREdORFI5a1Nnd1dNa2VES0V4dDlWUVQ5QVRqRURvVmlYNHBVanl3Qms4ejUyQQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQOWRrYV9BNGNWejZLSkcxU1kycUowZ0pieHlPel95UDdqdTBfT19GeTZCa1BJOEt6NTVHV0o0ZElIc3h1VXhaSnlHT0xVRXFxZkhORjk5Ykk4V05SaGI1ZHhjN1F3dzE4UDNkOFZiRmJUUU42MTJ4bzEyUUZuV0VkWjB6XzhLZjExTHhhc3g1bVRPdDR3Z3ZTSEkzR2p2OEUzWjFxb2dMQ3ZSWVZ4Z0MzZVJrRWxyRnpyX2otSEpISzVPQ0d0eWhCbjIxdW5lZHlIMDRrUUpCT29aaW_SAeABQVVfeXFMTm1zT2wwRkM0NUtKMzZ6Q3o0TFItcEZDemg1VG15VUNPM2VnbExmXzBoY2ZNcm45bHY5UU9ySlo4UkNId19YMmFReHJGRjl0TWROLXkta3BmS2ZBb2U2N3UyUUhlcmUzWk0yWWNRdzU2Y0FsdVkxa0dpMVRwOUo3NGVyUlVQdGVuOXFyaUF2SXZhblhhTzI3b1hQRzFERzNBWm9mMjREUUFya3pIY090LTYxckhCbkhhdjE2cmNxMEtwbXlNUUhpdndUSkRDLVFCWUFSUWZaMEZfS01maEwwYi0?oc=5"
   },
   {
-   "titulo": "Dólar en Colombia se desploma más de $40 y cierra por debajo de $3.500",
-   "fuente": "Valora Analitik",
+   "titulo": "Ley de Rescate: los micos de la ponencia, de cobros en la factura de luz a una amnistía para criptoactivos y naufragios",
+   "fuente": "CAMBIO Colombia",
    "fecha": "2026-12-16",
    "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcklSZUxaaFJsWTJwQmxnQnBkYUNlTW54Z2oybTE3anRyTzk1bGJwQVBsTzhCMVBCSl9aSmMzNW1VZG5NX2ZJNTQzcnZ4LXdNOU1sOHU1MjQxVHhWQ3htZ1pRRGd6bzhYd3M1UVNnLVc2a1h4TU02SkxoUmpFTWlxVktPU0w5TGZTQjBHOXQ4Z2xLYmdZTWZWcjkzRkk3QXJCQUHSAacBQVVfeXFMUEpqZmt5cjAwbTA2NGFfekpiQkQ3OU4xNjZReE5pU2hHbEJKWjg4dEhuWmJDbDhSeS1iWTE3OGFsYjM5aWxvelJYSXZOX2FVc0tEWUJ6VHJCNmNDem9aVXdEYTk0TE9wUWtZdmc4d1lJTFgxTkM2NXBOVUFTcm9mTlY0bjJRRFNIRGNvTVRYNWF2YWt4OHppVGdnVjE3dFZrVVhNSV9fb28?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNczF1dzI1UDVnUVUwQi0za3ZaWXY0cEQ2TlBDVTNxdFJmeU1WM1hUUHhEVnBLNjM1UjNXUTcwSHBaQ3N6TkYyLUo4SW1UbzRaYk1IaUFOQ0laakFPZW5fc1V1aWhvM3JGa1hlRG9HTTEySHRfM1A0U2t6R1RCcVhwdUtad1UwMjZjQjkzZ25Rdy1zZFJpRkdJYXhpTmdvZnVFQk5VX2lHUm9Qdw?oc=5"
   },
   {
-   "titulo": "Ante cambios en ponencia de Ley de Rescate Económico, Mesa Fiscal hace advertencia al Gobierno y al Congreso",
+   "titulo": "Dólar cierra más barato la jornada de este miércoles: así quedó el precio de la divisa",
    "fuente": "Revista Semana",
    "fecha": "2026-12-16",
    "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPd2hmMnVHMll2aWpncHJBSjBGcm54dElfNkpVMVB6X0tTNkpBMnhrOXlfMUg5QWxzZVY4c3R4d1U2OTE2WjQxYndHRXowaEFncFpiTnRoblNKZTBPay15Yk93MmdtQ3I3Yy1zLVFQUFR4MlU4MFRfQVJSTVpzdzFpX3BqZEdjRXJSRmJITC1vcFhoZEhiOC02aHRpSy1GNkZ6NmtUVUlYdVVSX2dmUm5hMnBJa2Q4c1N6dFR4NDVYNWp3aGljR1lzenlGWkNRVlg3Wndid3A3SVFYMkVjRzFwM0d3VEVNc0xLemM4ajlGZERBcVllUVROa0xhRDBneGgxX1J1SdIBhAJBVV95cUxPd2hmMnVHMll2aWpncHJBSjBGcm54dElfNkpVMVB6X0tTNkpBMnhrOXlfMUg5QWxzZVY4c3R4d1U2OTE2WjQxYndHRXowaEFncFpiTnRoblNKZTBPay15Yk93MmdtQ3I3Yy1zLVFQUFR4MlU4MFRfQVJSTVpzdzFpX3BqZEdjRXJSRmJITC1vcFhoZEhiOC02aHRpSy1GNkZ6NmtUVUlYdVVSX2dmUm5hMnBJa2Q4c1N6dFR4NDVYNWp3aGljR1lzenlGWkNRVlg3Wndid3A3SVFYMkVjRzFwM0d3VEVNc0xLemM4ajlGZERBcVllUVROa0xhRDBneGgxX1J1SQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQX0RjckxJNjFVa2JaZHhxdlR0WU1pY3JYWUNhWEZuVFJkUVhqV3FoWk5zYlBFZHJObUI4YVU4RGZFdUZuM3czQWpYUDlzdHB3MUZjRV9kVkFVMVdLQ2liek9EUy1Wd2Rmd0k2RThjVUNQNzNyWnowYWhUekpDWVhqcFJGME5MdDhwOHJqT292T2hJaEhJdUlmVm5PSG5oOGVMM0NFZXlIS3FVdmYwbS1LRV9UcVF4NVQ4c0xIc1VHQ3FnNlV6ZkZmTW12ZWtaSGNfOVBBMFdXLW5OaWVYS0xXZmZB0gHnAUFVX3lxTFB5UG4xNGpGWENzaUNMNnk0ZzhJb3Mwa2FmTXdtM21LZVFlSmlrWm02YlZieFFNWnI1QUxkak1vQlFOaktPRXlrQVpsUnRYU0tLd3o4TFprOHdYX2RYUzVwNlJxTVVpVmxHanV2QV80U1hrYXlqOXRkNDZLR3F0c3VTQ2ZSYUg3bDRrMmFRVVNuaVZtTmtRcC1xN3pnUnl4TWpOV01ua2QzNDFIVEFRSzQwX21Jb2ZJbVFfU1Eta3JETk1yS3BFLWJMS3FPaGdScV9PRldSNkdnckNHaEoxc09PSWJlc0J0aw?oc=5"
   },
   {
-   "titulo": "¿Cuándo bajarán las tasas en Colombia? Goldman hace sus cuentas tras el alza del salario mínimo",
+   "titulo": "Precio de la mezcla mexicana de petróleo de este miércoles 16 de diciembre",
+   "fuente": "Infobae",
+   "fecha": "2026-12-17",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZjJfUlFuSGZ1bVhHMzZJaDdnQmdPbjAxTXJwaEtIeE50aXMtTk9EdW9vUWxZX2luM0dXYkRFSUhrQnJfZEFfbXlCTVhuWWotQVRTbXlOMTdYSERiWUhrTGtvdlR3Y1BCUzlVQjBSWUZYZVJpUkdKQVBHdnNBNzNlTmp3V1RFWEUzRVh2b2V3TExkNEY1T3gwaGpsMVlGUl9ScFNWYlMtOE0wYVRxX3lhV1RPNGI4S0Z50gHTAUFVX3lxTFBrQzdELWtRc3VtYnJuQVlOVUdUcDVGNjJfVFE1SnRJcFZnU0VxbDRaR0ZGcDVOQmJ1WlV6bnBGMXo2bjZ3dVNyOTRZNlFTZURvY1lENXN5Wk5LNXhKU3BkQlo3RmVncDdzMklsd01FRXd4TWJoWV96QmhXU2VjZTRJcmc5STdCNnNTTU14X0dab3liVE5wQ2dHZmFyLXZzbzlZZXJqaUtIak43RnhHWkVkSTZfT1pJNkt1WnJqeXJoS0VfOUtuLXJlcE9DT3BqTW9KOVU?oc=5"
+  },
+  {
+   "titulo": "De Cos recibe el visto bueno de los líderes de la UE para suceder a Lagarde al frente del BCE",
    "fuente": "Bloomberg Línea",
    "fecha": "2026-12-16",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWGdLRXh3bUtGejljZ0ttR1d2SkxtWjl0aGlxaUxlVTFkMGJjUFJuMzItTEpUNEpHMFJTSU5EUWNCNWRaWVdsN2F0TjY2WUZkelE4UG50N2w4VGhHZi1hWjRreWN1d253QVBXNnNYdUFVRmVFdGt2VUlKSXMxVl9Nb3pVZmFWbEktRDh2R18xRkVjcXF0T0RBdVJZVHZPV3JqcmJzVUpqbk9nY1laVlhBVEIyaHJneHJHeW13SnlCRFkzR3FNQ2Nxb0xXNWVNc0HSAeMBQVVfeXFMTnlMUHhzaUgzT2RSYjBENzNvNE5nclVVRkNua2FSRXg5QTlldVl2TjJiSXdJbEs5eGJUeEhiZ1hfZFFhQWN5Z2ZnYUlmYjdoYVVnT2FJWlJXcVhzQk9CSzgxLVB1WW5MY1dDNjVPZlBKemQwU0FaakdhWmlkZjdiSWNWaDdfTXlaTlo5YlZUdnlaVlZ2NWxGaG5nSWZ4VkxIMlc1TVBkYkZTZXhSdlJUSXpxRlRTMkR6QXhqYllQdk94WDJVNEliaGUyYXBYYXZsNmFMUlphRUhucEpzdkxMV181Znc?oc=5"
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOb0p1bmRkNGNfanJfd1dxc0k2SUNmMVJmdHFOR0J2Z3FqNEU2VnpiaFB4aWlTVE5kWmc2VU5HbjdkNXk1VXZnT3djSk10aG5zREtyVTlrYjF4ZXhHcExnUXA5eTZKZG5UNTdrSlJicTc2Vlh3LUFxNW5XY0Y2dTlDeHJvdlUtM2gxQjAtVDNOYS10dTZsTmpBNEkyQ3duVU5hbWZ2OWVpYXI0dlhNVVNMbG5iRkdDc3VseW9HNlRtTHZwT3F2enRsRlU4WEpQb3FaazN3Q3FHdDdYMHdUM2xB0gHfAUFVX3lxTE5vSnVuZGQ0Y19qcl93V3FzSTZJQ2YxUmZ0cU5HQnZncWo0RTZWemJoUHhpaVNUTmRaZzZVTkduN2Q1eTVVdmdPd2NKTXRobnNES3JVOWtiMXhleEdwTGdRcDl5NkpkblQ1N2tKUmJxNzZWWHctQXE1bldjRjZ1OUN4cm92VS0zaDFCMC1UM05hLXR1NmxOakE0STJDd25VTmFtZnY5ZWlhcjR2WE1VU0xsbmJGR0NzdWx5b0c2VG1MdnBPcXZ6dGxGVThYSlBvcVprM3dDcUd0N1gwd1QzbEE?oc=5"
   },
   {
-   "titulo": "iCapital aconseja dar un mayor peso a la Bolsa española ante la mejora de perspectivas económicas",
-   "fuente": "Forbes España",
+   "titulo": "Tras años de pérdidas los bonos de EE.UU. vuelven a seducir a Wall Street con rendimientos de casi 5%",
+   "fuente": "Bloomberg Línea",
    "fecha": "2026-12-16",
    "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONkJ4ZTRfSHVkU2JBN2FScW5TYTduc05SdldFYWY4dHFWU2xkN0gtUkhHSDhfNnFuRU1oYS02a1FiYVY0bkxQbUF1anJEdWJtbDZxWkJITlg0MGpTM2tfdHFQNHZNOTZLU09yR3BLNE5KMFRZVlRySjJWMWdMUlBRYXpMR0w4SzhyT3p1U2QwNG5zRHBpNnRrdElVSTJwXzZDYm9oLUVlUFd3N04zX2U1T2F5SDZPYjZ2Z2psQ1FVb2FkSHJSbnQ0aFh2Z1VRV2ZkVHc?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZ2t6RE42RU8yRjI5MWxEVktYZ3Nhcl90aEFkbFAyWGpncDg1VklkQkMtM2F3Wm5kRDRQeHdvNGYyU2xZZUNNelY3MVo2eVNVRjZONnhMYWU0bXFGYkNOaUpfZnhwRHpVMUppN3UyUkk3bm8tVVA1SHYyb0o0SGZXVURYSnlMOEhuSG42WkpXQlhaRk5TU2tVUUduSmRRX2tyVUxQZFBkOHJHbFpkSURsV2ZJUTFxQmNRMU9yNEplVnFJMHpDLV9DeklBczFqWVA4MDE2bkl30gHqAUFVX3lxTE5EQlVPSUZqSkpycjYyOHN2ZHR3bmhaTHBOOEMzOFJRNGROcGxDbG03TTVaa1RtdjNZRS1tYUhWdXRpUV9vWEd6b1Y3dzJmZnVBZGo4YkJ2N1FBLXpJSy1fS2pEaHhaUXpKcm5tLWxQbzFfcG1wMi1wRGg3Y1VYYzFFSU93SjZRWVJkZzE1R2lYQWJXT3lwVVFNaVF6R1o0VzVEaEQzSEdFSGlJN0d3QW42WEpKX0RaM0w1QTRiRnc0X2U3Y2twVm05LVUxeUR2ZDZsTWdpeWdrNks2SFo1azNRZnJBS0h4NTJNUQ?oc=5"
+  },
+  {
+   "titulo": "Nasdaq se dispara 1.5% con Micron y Nvidia; S&P 500 gana 1.2% en su mejor día desde Acción de Gracias y Dow Jones sube 203 puntos",
+   "fuente": "El Tiempo Latino",
+   "fecha": "2026-12-16",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOYjBPLXBLWXBRSE4xZFlyeFczOFE4OFJOYzZzcko2cTZoYVljOE1zeVl6YlByOFh5bHdOVDRMY1lZSHA3bzhZWGZnODdySFJSNG1YSWl5enBpRHE3dVcwZGVoeG96VzhQal9zanJFZmRCNDNpd1VhRURTT1kzYUFoWmk4cmllNHNyTUxrTmlRb2hWTGdnbGt5TjdtdDF4TlFZM2hpNk5EdFZYRmxxOEd5N0JHN2EwY0xyX3AwSnJNdGVla2dsRU41dFVIM1dKYmtjdzVNbVljX3VhYW9sSXpLdzdQN0d3S2RHYVFEWmo5czllWFlKajIwTlFEYlpETXU4UnZOWQ?oc=5"
+  },
+  {
+   "titulo": "Las tecnológicas impulsan a Wall Street a su mejor jornada en un mes: el S&P 500 cortó una racha de tres caídas seguidas",
+   "fuente": "Infobae",
+   "fecha": "2026-12-16",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX0dzSkdQM0dnYkRfRG1mX1F5bkVPMlRSV0UxWU9CZUU4aDVUOTJ4TnR0dUZUWEFwb05XZ0g2b0xfRDQ2VmtMZXF0MEU1NnliTnVyejhVVE11bTQ0cTZseHU5NTJ5Zk8taFY0RDVNMEdGa0l4emVoY1dOYzZsZHg4V3NncUVieHFnMk9QUWJ6cVl6czV3TmhKY3JRT1l0Szh4X0xfblNscGh1cFpXbUxROVZQa0M1RnFmOFhiM1FnM1lsWnlPUXZzcVFJanEtUdIB6AFBVV95cUxNelNhQ3BTM2pwd3hlM01keThxaHVVQWdqSVBQUF9JLUp0ekczX2dTeHp1SjFCX2dma2xJcXUxNUdpcFVYZ3A5dHJOekNKcFBVc2N4bGJmMTVEa29nUVdqaUsydGEwQzZsLURmejgtYzJUWjNiSjM5dlUtUC1LS25kME1lV3ZrbzJ6bURlUC00WW9LbThLYmpfTHhzZ2g4TjVxcXBXNm9DVURKSkNSMUY2MGE5amktd3VSMEc1U0h0RzNvNzZIZHBuUjdVS0t1Qm5kcVdkMFFGUk1sN0pXUVM4el9IVVFZYWtw?oc=5"
   },
   {
    "titulo": "La Bolsa porteña opera en baja y corta una racha de cinco alzas consecutivas",
@@ -139,34 +167,6 @@
    "fecha": "2026-12-16",
    "ambito": "Mundo",
    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZ1JWdENKSUQ3R21oNGFjTzY1NXQwWHpYQ2hMN0lmZHdwRWNhRERLcmltclB0clpfdHJxTWRoSFJQZFZSMFl5NVF2SXdEb1V2N1pNSDNhSG9xcF9ZNURfNmdodDluRUZkQWpXU0N1ZE1pbEpMaVowOTY3cm1nUmoxOTJvYk9IRENId2wzaVFYLU1fWFRHSzBDTHRWTkZwRHZwUlFnUzNTN00zY01sLTlQbzZUQmZRWDJmWGN5dUkyN01oa2RiTFp4X1RJQ1EzYmVfMS1XcWxnSTRpOUZ0cDFMaXZmM0dkUVHSAYICQVVfeXFMTlZJbVBMellsemJ5QU0tcHhZVHdEMl9oRWwyeE1CaWE3OE5ZaVhIRkRxaVFYTEgydl96eXlPQlljNEY3WUN0Z0ltYWwzS0g4a3laczNnSzFTRGlaTC1zRkFsSVpJUjNnSGNobzhkUlp4RUg0VlM4cXp1WVdUQWJHQ1J0VGVnTk1jdGY5UmMtREZKc0RvMklDakRTZWktRHpyNllfb2MzdlVqbngwbGVhbjQ1aTFwb0ktcHp3akxheUtfY1pES19VejBmZFJLMkNKb3hUMlhPaTJLRDF1NjFrR3NUUWFhaWJyTXJoV3JqNGZrQWJKclBrNHNmblQtb2hKc21R?oc=5"
-  },
-  {
-   "titulo": "Wall Street arranca en ‘tono mixto’; acciones de tecnológicas suben",
-   "fuente": "El Financiero",
-   "fecha": "2026-12-16",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdHJwX0Fqam5RYTBqdV9QR2tjbThneXNjTDVTRHkxTU83MnJzVldlNXQ1WkRfdUVNRkRiYXBQQ0dhV3NrOUh5akk2aGl5b3FON2lmbmVvN2Z5LU5icHRzSkU2cnFxYWg3c1hqalpNLURVMW5Hc2ZOd2hDYXdPZHlVR0o0NVl1Vk9rYmdsSE9PMjhWcEJWOERPZzFnRV8?oc=5"
-  },
-  {
-   "titulo": "Wall Street abre mixto con el rebote de Nvidia y Micron: Nasdaq repunta cerca de 0.9%, S&P 500 gana 0.4% y Dow Jones cede 0.2%",
-   "fuente": "El Tiempo Latino",
-   "fecha": "2026-12-16",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPdUg0QU01azdCSENlR1p3WkVOdDdybmwtekJzeWxKUVJLVm4xZ3lJdWR2VGU2NTlLZHhlUjU2RklCczZ0a3ZObVBxU01VVWZtVDRwak1HajZITDkwcjB1MFBoX1k5UkxRSV91b3lyeGp3MG9aaXpKUzRqbWJ0RFlWT1p2MklYcUlqb3JlcnRwUUQ3U3BURzVXYkxoekNzVk5neDdWRks0WWF1T1FMSmgwdGNLNHlxb21KWEVFTXlOU0N6N0o0WHFRX2hKUFMzUGpJM2owRVoycWdCSXI5Q28ycUx0b0ZfQ1RLdlRpam8yLWotV0hoaWVLQ0ViVGNzZw?oc=5"
-  },
-  {
-   "titulo": "Precios del petróleo suben, pero siguen cerca de mínimos de cuatro meses",
-   "fuente": "El Economista",
-   "fecha": "2026-12-16",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORm14Q2toZk9JWGVvQ3pVQnNLRU4tb3BvWWw3YU45aUpMdDZRay0tSkpad2RmUExsdlZXelMzV3FTeGd3U3lVN3RKeWRoRXlWQ2h3ZTF1VWRrZzd0RWpDMk16aHphOVJ6WmgtQ1NRUGxQV2NQZlVIaF9wWWlNRkhKQWRCRXRNTXp0aW50NEVZVnM3LVFFd3YzZURkSEJwYlhyWkZkZVFVdUF1NjEyVU8zV1QyT0h4cDVwYnfSAb8BQVVfeXFMTmFacUx5Uklhb2lLTDZXc0M4VkhWV1Z1T05RWjVrb09ZOU5DLVhqWTk5OWl0QlVzTWR2bGljLUZ5UjNIMU9ITmxBaW43dTY4bzduVlhDdkRXSGhESE9rUVhCVGRtRDQxWGpHX3VzUEFKNzhpUE1UZC1ISUU2MFdSdk00TEM5MThuR19SSXptM1RlVjhldklnaDdFOGJaMThsN2x5azZSS2czLUJNT0g4MVpySW9kLWJ4dFBISnpyZlU?oc=5"
-  },
-  {
-   "titulo": "Futuros de EE.UU. suben impulsados por repunte de tecnológicas",
-   "fuente": "Bloomberg.com",
-   "fecha": "2026-12-16",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeTdxVC1ZaVZMejBMOFh1bGNjSWRpdnljU2hUMTlpanYxUFBUQ2hsRmwxOUV2UnFWeXhIdWpLSUJXOE5VSV9uUnpTSFNUa25TUzcxTUVNbEVNS0tORWJmREx1amNveUdBcmtzTFUtWUlJbkxHMWVGNEItdjRCWkt4YzBlT2RkdVdQdGdSZGdxZ0FmY1dLeFdnanRoWWVkcEJncnlXbC1mNm9HSEhJWUdzQURROHdid0k?oc=5"
   }
  ],
  "tes": {
