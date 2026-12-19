@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18",
+ "actualizado": "2026-12-19",
  "indicadores": [
   {
    "id": "trm",
@@ -26,7 +26,7 @@
    "nombre": "Tasa Fed",
    "valor": 4.125,
    "unidad": "rango",
-   "fecha": "2026-12-18",
+   "fecha": "2026-12-19",
    "detalle": "Rango objetivo de fondos federales",
    "fuente": "FRED (Fed de San Luis)",
    "url": "https://fred.stlouisfed.org/series/DFEDTARU",
@@ -85,46 +85,60 @@
  ],
  "noticias": [
   {
+   "titulo": "¿Qué tanto influyó el aumento del salario mínimo en la decisión del Banco de la República de subir las tasas?",
+   "fuente": "Portafolio.co",
+   "fecha": "2026-12-19",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPVERxYW5TcUduSHNZR1hNWFZKbGpXY3RjM2UyVjhycW1VUmdzcERFQUFUTkZ2MmIzVzg5ZWxWY195VEI5LTF3bXNFSXpXT3BMb25VMDJxb21xXzNUNndqa21HcDRHaHhvWWFEMXlPdkpXVHZSTkxBUDk4TmgwV05KejVIbC1MTXFlMFJXSEYwQWVnOWxHNU4yYm16M1dQVUFoTHp5STQ3YXVkanlDS0xoWGxGRDdEMUdDd28wNHJHLTV1S1FZQ0M2UTl6WXJFaUdoTTdHaGZFd3VXc0piVEZrZ1VucFlEbjRRUkctd0U2c9IB9AFBVV95cUxNMk1FOHhWcGl6WlJuZDVnRF9DTk4wSmpFdHZiMzAxbmUzczFjOHNrS2hQRDFqOUI0LUUxdXo2cTZjTU1KTDVNejlWRlBkcWFMd0sxU1NKV09FN1lxME5MYUtJZ1FwUldoTUpNLUZ3aVhmYzNZNXpYMm9fakhDQlJ0cFBmM0pjYk81QWRsRjc5bEdsVURwRTZfX0VKRWhjZUJFNm5CeEYyQi1PaTBDZy04YjFocFVVU2dLUDhqSFVzY1E3cWoxc2gzMjJVZXVIcWZWNlZNU20walhjaXBNM3JENHJlVzl0MTFuY3lqeWhjWjJHdndV?oc=5"
+  },
+  {
+   "titulo": "Congreso de Colombia aprueba reforma tributaria y Cámara revive impuesto a la riqueza",
+   "fuente": "Bloomberg Línea",
+   "fecha": "2026-12-19",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVVhFaGZMNlRlVF85T2R4U3AtanVXZ3hULVE1bjZrMkdReThQUGtrVEtJRkxneE14QUtZdkhxYUdtOWJ1VjVHWERQLVBCSkY0VnlCekFYdElxVUI0YjE2OVRMTEpLb1R3U245RnZRTWI5NDV1TzlCZ1dHX255b01sa0NkQzVDNHFVME1yWnQ2T3p6LVFTTGVsclFRZGVKcGJOaTY2LS1BcUJzOEdFNnRQaF9nSFFxLVF2Uk1aaXpPNlpORU4z0gHYAUFVX3lxTE9XNjRZalJORVdqaGJkNldvNFRFNmVQSkZRR2xqTWtKS2Y0aUcxbWlVY3B6SndadTF6UG1kTUo3TzBWTUpBWHFUeXFxRHFGeUgzbmFUcjlQVHpIZmVmeDlDZkk3WXkwb0gyNzVfMUktcjRBSjRSZGJkUWluOHhLLU9EQ2EzUmFZSVduNVQxR2tKdkRiYTQyRzhwamdKTVZNRGxLN3dkUFJiNW5SMWVTeGY4UzdKeUsxOVdobWVjcTRYV2VudVYtUC1sbV8yekJrckJQTHpCZlpWSQ?oc=5"
+  },
+  {
+   "titulo": "Decisión del Banco de la República podría presionar a la baja el dólar en Colombia, según analistas",
+   "fuente": "Bloomberg Línea",
+   "fecha": "2026-12-19",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONmpiQ042eXBmbEVKSFo2Wm9QRGo2SUpfVHM4R0NiVDRxS1hsVHVxTFVMdFQxNHZKNnBlXzNOU0g1ejMySUhXeEZFN1FMR05QQ1FPaUpTRkRYTVBIUFR0Y09KLVUyeWE1Ukd5TUpuMFl2dUp6Q0tWWlROOHpjVnBYQXA2X0s1MUFMZllWU3kwSUhfS2dtZ2dtSXEwdUMzWm1BUTNrTEhwS2tpay1vUlNCZFFKT2dza1hLb04ybzNycmc1enRDVmhpSHJGQ0Jsb3ZfbThpb2pB0gHqAUFVX3lxTE5rTENfX1ZDV1NaN2NhMlIwQlUyQTZROUxEZDg1U3E2Q0NtQXVzcUlZY201bTlUQ25MbE1uMjdfal9DbGswTmN4NW1IcnFObE9jOFA3WnROQU1rVF9hLWlnOVdHWEdPYzlXXzFoWjJQM3U0VE5WVmxuTHZKZmxFLWRwczF0UEFULWQ1b0FvZ1FCQXNqdEFaeTBxZ0xEeGV4VmxnbEpsWE9kelVKTnNGYXZqX2JxSzhySjF1Wk9iXy1tclNjR05KdW16RGx4SFlXUDBweFRCU2Y0b3ZXaHFybjVGTVJrVlY4SUQ1QQ?oc=5"
+  },
+  {
+   "titulo": "Junta del Emisor subió tasa de interés en 3,25 puntos en 2026",
+   "fuente": "Portafolio.co",
+   "fecha": "2026-12-19",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTkhOY2FsdHNXYUVJa3RYanpkSEhlU3k2T2d6Q2FCMUVvclA1MGdBUVJ3aEdzZVVWU2Q3bmZ6VDJQUFFNeklMV1ZiQmlGeGw4dWhsUmdpcEpTRHZlX3lMNDhpM0RCcDNKTm9xb3hwUVo5VGR3TUJzdEc4cEZLRkhzX25SN0ZTWHZoUE81WDZBZVlvMjZGM1lnSHdWSjfSAaIBQVVfeXFMT0ozNUdTZ2E1UldoQ3F0SEhFcTczMzd4QzR4SE5CQjZkS2dkZGhBRnhnUW91T0lpTnZuZS1XMHNsR0EzRlhscWZKTFhQenljbVVWdkl0N0Y0eGhGLVo1YmVJSEVvRXF3QVFzRGg4Q2pkcGs5V2Q0RUtsTkxaQUh1U1V3dDZPQlBjUVZ6eEdubjQtMXZCODFPOVVFRExKR1F0T3lB?oc=5"
+  },
+  {
+   "titulo": "Aprobación de la ley de Rescate Económico en el Senado causó opiniones divididas: facultades especiales al presidente De la Espriella desataron polémica",
+   "fuente": "Infobae",
+   "fecha": "2026-12-19",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQejllOUNKbFM0SkwtbWYzYzFmcUI3N2NFVmhPQ2RPcWJVeUNfekZ1M1g3cEtZLVFqT1IxYm1wMDBDYkQyUVJfdHBfdUJDNnNOMVBHYjJScFFMOTVJTUFscXZRV2FDeW85M2VGLUU5YzlaX0ZXQm52TU9OLTVUbk8wWmZ2bjhWYkFzSWxNMVMyVUlPbUtiNDRmYXU5cWp3c1JZRVp5d1JRWWc5RnN4azdWN0xpeUVJcU81cVk1bnVBaTBDX0hBTnhvdUV3dXl2NzI3SWwyX1Rwdzk4TkdJOG9GeGVPczU2LTJpWFF4VWljdDhFT2I0Zk5iMS1SdXVxTDlxUDAxVnBxTnllMGlOTWttd3J0N1BXQ0s4OGVHcXZXaExvd9IBvAJBVV95cUxOUjVta2RkQXU0LWthbWpqTUlILTNBRVhES0U3aVpjb3pzSFNjVmptT1hfbG9CeWlZa3NTY1hhLW9uWU9fTE9nYTdZNUFXOHl4bnZmcjBKdmh4NUpuVEFZVzlfRjFrTzdpbS1VdzNEOGszODMtNHM0ckpWdENqMU1xbDIyXzBvU3lDVVBNM0owUGpJcjdRTFJ5c3JMMFRKa1pmZVFaUWdHdENURmRCdWFPN0NjaS1KeGJyeDZCQXF6Sy1EMGRDeXVqV0YzcXhMQWJheE1Ec2NyRGxmdHhFYmhsbWRiT3BUcWw3aVNKM1NuVjNWbG1tY1I2elgybjl2YmJSN1pncmhuY3ZfdV85aWRPSHBEc2dHV29rQkZRN2ZNOVNhMGFpSzBmdTk2MEhZSzVWT0cyS0tGVk93LUlv?oc=5"
+  },
+  {
    "titulo": "¿Conviene abrir un CDT en diciembre? Esto cambia tras el aumento de la tasa de interés del Banco de la República al 12,50% | El Colombiano",
    "fuente": "El Colombiano",
-   "fecha": "2026-12-19",
+   "fecha": "2026-12-18",
    "ambito": "Colombia",
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbElQa0RETlktUElSRUdRbWx4eV9vUnVPZDhtT2lGaGpmaEs1SFNib1ljUGxYTTlLX1NpWkRuTVZFSE5JeXo0dFFlUW1RVjdXbEhjc18zZlEzVWZacDl3cjdvWXhudk5RNFlWTV9RVEtQX3hrRUFleFZPdXMzaU1SUjVvb2VSUHk0ZWVWNV9OOURmZy0zYjhsV2duQXFiZVFaV1AxYmZJWVBtV25aaGtfYkR1UHFUbXUzbFJKSk9BVFc2cXBpNUxqZ1VlbU9jVUdtaW5aQnZLRdIB3AFBVV95cUxQWkNJX3FRbDdWTDdXUTNId3lqaGVPTFNibHlNT050bVZBRERCeVpGWmM4b0xaekhwTWxmZE5fbTMwdEs2Mm1vZkktdm9fQWlNM242RWxEQ1JQd3dsQWE3RFlpdHdIWmdzTWoxdjgwN21CNGZYel9ZNE1qWDJHRmxhSEZadWlKYWU0a2pVRy1RYU9YZUNYRG55bHliLV9hcHdadHlpQ1BYY1U1MTZKZGFzeHYzbFdySGxXNTkyYzVRMGpaQ0tLMG9ONmlyWHA4TkNGdHZBRDRLZGdpNmRz?oc=5"
   },
   {
-   "titulo": "¿Por qué cayó el dólar en Colombia esta semana? así se comportó la divisa durante la discusión de la Ley de Rescate",
-   "fuente": "Portafolio.co",
-   "fecha": "2026-12-18",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZ2VwblhxbnVBSFcyM3hIX09BaEVFdmI5YmRiWTdMREpyMnM5UzZ6SkxLWTBfZ3JObEdMZ0RTbnFEUkF0NzRERl9HOTBobHdlV3JCcVdoVXpMVjVQSEZCVy1uRWtsYmVtUGVXaEhOc2h4SVJwbURWVkdhSnhvU3NPRVRjQl9sWXZ3bGQ2ZnI4UWVvYVJSLWh6eFhhd2xPaTR3ZzhmeXBiVXJaV0tla29YdGFTZm1lU2V2bjhLS0hiRm44NkpPOUo5NDRVZ3Z1R2tXUWZoc2hraWttSWdqelBvTExXbTdPQkRfbElB0gHwAUFVX3lxTFBQNzZTR1lFbk00ZWNKY2pHa1UtSk50VnA0bTkyVHRycXhtYXpUWERPYWY5RHc5eFF5cHFJYzRoMXhBOUVQXzFhcmtWdS1qYkRLT0czR3ZRRTE5akVEbGNpVGFucU9jWVV6WnpPLVEwbXg0cldYYzZ6cHp1WGxIdk1IQmRCUWdmTTlRanNMU1Z0YVNLbEZYSGpaUFdLS3RSZ3BEX04xd1lXWkFtV2ZKeWYxeVpIUDMyc21SN3dNb09ySEtJYTNhR1E5UldYV0JRTVd5cmZuVTlRaGxFNmNjeEl5cktEWGtTdFBpb1d6X0RUZg?oc=5"
+   "titulo": "EE.UU. modifica una regla de Wall Street tras dos décadas: ¿qué implica para los inversionistas?",
+   "fuente": "Bloomberg Línea",
+   "fecha": "2026-12-19",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNU1hvVmVodzFlQ1ZQczBIamM4b3Y2LWg5ZVQ3SjFZU3BsOFhWRFNsbnJ5eDZKOUFJZ1ktNnVBUXNiU3N5SkE4U2VFOUVqUVRROC15U2FicU1tTDRWZi1PNVQ0TmxnTWhBLWc3ZzhFNWlyQzgxdDB3TDV0akc1dmxHVGo3Skd5QjEza2Z1clNoUF8zZ3BzQnJBU2hva0o5OFJSendvOFE5T3AtN2h1TDczejFHZy1Jc2lMd183YUZlVjRjU1pQV0JEOW5JTGPSAeABQVVfeXFMTUIzYkdnc3ZZbnZBeEt1ZnVPWkZFaC1JelBQN3VIUHhrOEdDQ1ZweE9pcG50RjhEVk9FZ3dSMHVOelNidFFjVWg0VWdhRmRuUUUxQ0wzT3lyVlVnTXFkdnZURkRvS0N2dk1sSFNVdk91dnd3MTJTd3dSY2lKRHpvcXNVWl93ZmM3MURPTy1iUDVKRTRKdURFX1FycUcxOHFqdlNBNEhXel8tUWx1UnJ0SzFxMzhqVUhHRlZTME1PRGo2eDFKRGtIR2xQRzNpbnkwTDJzQ0F4SExsRl9sejJheUg?oc=5"
   },
   {
-   "titulo": "Ley de Rescate en la recta final: esto es lo que dicen el ministerio de Hacienda, gremios y expertos del sector económico",
-   "fuente": "El Tiempo",
-   "fecha": "2026-12-18",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNWUxQRUtMLXlXT0ZzT2dzdGpOa29DcnRrdkJOUUpiVmlDd0ZzbW9YdU9UV213QWRpWWYyc3BpSWRXZ3Z3Y1QwQUVJdElSczE5WDI2OVBnTnYxWDBpa1FRRlBMVTltVUF4a3RqY1lmOHZDTWNDUjUyVXBNRFBMLW1JTkhCTFI2bmZ1dVNwMlYzX1BlRVUtakpPMzl3ZzRfaDlUY1BLUWNRUE9HSE1aYVJZMUlGRnoxak80UWZPSzBWTXJxcVBGWUdua3dsVm1RMzZyYUxsZDRjeDZXZTI2ZEpRdTZZRmVhTmh2OU10YzVMSE8ybFHSAfgBQVVfeXFMTUNEQzRmX2MtTjRWR3VGeHFISEQtNk9KSG5OSVV0WmYydDM0SzV5SFFOZDIyQ1JEVEJfQW5MTmQ2VVlzTHRLeWVuSG0zMzBSMk1IamZsU3psMUJyMjh0QW5WdU91NWs5WnFDUllkdnYwVHVWbHpreTZaN3pSVllzb1djc09fSEJjMU93UVZ1N0lvT09CTW8xenNjOWQ2SW5sZThRdmFCc3NSQWhSVnBhVlpXWXVpWDdTVHVkaWFHR2RCaTZTbkYxdERCV0RHNnBWcVF6UzM4b2NqM0ZYdGFpUkM5a1NmOXlVelNfRl9ZSVRtak94aGFBTDk?oc=5"
-  },
-  {
-   "titulo": "Banco de la República sube las tasas de interés a 12,50%: ¿qué significa para quienes tienen CDT?",
-   "fuente": "Portafolio.co",
-   "fecha": "2026-12-18",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSXdJZm5tc0VfMlB6Y0dMSG5uMFFMdlY3dlF6cHBJYjVraTY5QkQtRFRVclBKZG91Tk1HMllDcS1hWEtfdTNjVk1FUjVwZTZpazdUc1dILVBrUkZoaXdwQWlQaUhKaHpNSWp1MElhYVoxeEZ0dVVLamxQWWtsNHJER2pnQjl4S3lLbDhUUFJ3VTZCX2xOMXBKSmRaZkp2dTVwbEJ1Y25IVFlXWGYya0x1WEJhNWNvemNrRjlJdVRZV05pQdIBxwFBVV95cUxNdGh0T3V2aHpuaXBpSWNCU3ZwMElvc2NpNVg4YjVqNjNtQnJMdjRHdUVhX1U5RDBXSW5WZ2FTS0RwVTNRNHFveU1Mbm9fOVp3cll6b1ZMQm9ickdDa0hJWUlFRHVZNlQxd2VEN3hyUFFIT1k5d3h1YXl4MTV0X05Zb0p6RVotSDRKdkxuSzVCeEdLZjg5VmZNdzU3YlExX1VHcHNpdTBZMHpCTXZrYXBvVk1xb19ZZkJGaEZjNDN5REkyNXlWeTRz?oc=5"
-  },
-  {
-   "titulo": "Por presiones inflacionarias del salario mínimo, el Banco de la República subió su tasa de interés",
-   "fuente": "Revista Semana",
-   "fecha": "2026-12-18",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQM01ycmV1aVlfTm1mYVFsbnlsZmJjS3JfQUItZlFkNWlXTm9lVngtRmRJYmdzbkxZanZxZjc3amFyWFAwekU2ZzBWY2JaRVl0dXgxMkNJT0pPNXl5Y1cwekRULWFhOWZCTnE0WUtrN0l6aFNOby1YRUtBUlJCaUZCdGc5dEFaVk0xQlM1eVNWSjhzdTNWYUJ4M0NMR29zYWNPbzRqNjNZTmxTdERvYWJPNHpOUTJTMjdGOV9aNU1Kcm5xV1dpRXduTmZDcVRIM1U0cHUwNmFEY1dBRmxINkVQUTl0VS03NVgzVXJGSHdDVjlBZ9IB9wFBVV95cUxQVzVWUUVqQ3N4S3UyQzZJWWdjTndsYUE5bGRKckwwWGJ0OGs0b0tMX3g5RDNkcGtmcHNiZ0doX0F3NlFsR1E4aHNDdzh3b1FaUThNT0ZtTUl1VHpjWGlCc0lQaFQxaElqeTJ3d3VqWkJTUlFfSHc0TDhTb3g3bm5zdm1pb1dvWXNEQnNrODNEOVBHRGZYdzlDRnpTUDZ6eFVMRUhaZmZwZjZYcUNScEtxUzU5ajBhdk4zTExOSkVCdUNsVjVNN1VMSDJSMUVaNE9OcXVJVnVjckJzemJKeDlDNmtFU1JtLVhOdTJZcW5Xa1EwZURCYmxF?oc=5"
-  },
-  {
-   "titulo": "¿Cuánto recaudará la Ley de Rescate? Hacienda espera el texto definitivo para entregar la cifra final",
-   "fuente": "La FM",
-   "fecha": "2026-12-18",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTjdPcFE0Ul92WUw2dWJmZ0JHTkc5OFdhNnNodTV0UC1PME5vWERsZWlMNmtBY2ZIcEhtTUJNWks3QjZ5aHFUMzd3b1hoSHZ3WE5JRFpTTEJDVW5uaUtpN050UUp5RmJ3Y2NHdm9ZQ2ZuYkh1U25QQ3NoZUtEMjNvSUNhRnVfa1nSAYcBQVVfeXFMTWl1NjdMNDlNLVp4ODNaeVlqMEZRcno4SkJ1UGRza3NNWFBnTWdyb0pKUEVqeTNCa1ZIWm8zSlFnZGRfZlVNN0czYkNPMjNzVFhRZDRtTjNLZEs1dm8xUHhETXFKaXFudXJlaVJncUx5eG1yUHlHdEdpVDJ4NGtydkFNQW9lRDBF?oc=5"
+   "titulo": "De Nu a Mercado Libre: las acciones de América Latina favoritas de los 100 mayores gestores de Wall Street",
+   "fuente": "Bloomberg Línea",
+   "fecha": "2026-12-19",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaHBxM3V3b0FiTWVtci1VR2g0MmxVenU4UGQ4cy01cklGaVFPLVlvRExMNVU3LWpjX2FDWm1pNlhaZXE4ZTdWUEZubkRfVEQyS3NENno0Z0VXMVNBbkZNZGtia25uOEVOSDZyUG05R004RmtDcHk2ZWZ5VDRlOWctOVZRNExpZUdMRlBwZExvTm9Qa2tjN2xDNjZIV295SDd2OFFJMUhJa3J5MW83SWFHT1JxY0QxMWhlYUhUZDZoVkh6UEs4ZG9sNWxzSVRrOU5YT2xOUjF5TlZjZkpOR0FZ0gHzAUFVX3lxTE9kVm43TUFESUl6YWVJWjBvd0M4WFgwbFk1QlQxUFFoMWxaa2VDNmcwcDJkeGlNaDBoNExOd09kV0YzenNfeWFVQUFySXBvd3hkbWs0dTBud3hNT1RGMkZSTzktd1hDYWpkcHN3RHA1ekl0cjBIOUxyNUZhNi1vbERHUFAwZVp1M3lsU0tzcVE0UTNEdkh3QVRZZUF0MjQ1N1BXbXotN1czMHRCV1BaS0pyYU5tY1R6ZzctRkZMZFdET3RrZmp6V0k3RlZLNXZFbUFUMEdZOGJkOVVjeGkxZTlRYU5RYnlaSml6cGhNVU9oa2NSNA?oc=5"
   },
   {
    "titulo": "Anthropic supera por primera vez los 2 billones de dólares en Wall Street",
@@ -141,13 +155,6 @@
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQajNiazBXcnJnRGc4eVhYaHZaeElURzY5ai1rMmN5LUxwd2Z6cjNjTExycXlkOWZIaV8ydFNSQ1FpOTJSYnpQOWNia3ROdTBPQkY4UXJETUU2cWFUTFRjb0h5c242eXI4Rk80a2ZXbjBja0gtT3RvVXduZi14VFNSZzRneF9GZXpWVVdpa2dMTnJ1SW1YLVFlQ3JYODJzcTJDQ1phRlFteUFiLXhnVTV1VFRvVGtTNXBfNkxoUXpQNVNheWxZQWc?oc=5"
   },
   {
-   "titulo": "Wall Street supera la decepción de Micron y prolonga ganancias en un ‘triple witching’ récord",
-   "fuente": "Bloomberg Línea",
-   "fecha": "2026-12-18",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcUktdDVOUTFTSi1Gc1dNQTZkSHoxZVBvU0tvVjdHSlpDbV9pVXp5TEwyNHFuLXBNU3R5VGdmUi05Y3VlZElpZ3Vla2tsdUpHaW1rbTl3S1A4SS1ZX0FwQmo5TEs1VDF3dWdKdmtOZFU3dkRUWm1zdjFnMUpHbTRZV20tWDZ0eExMbVVyN1pkQWFvcDg5cHJETWJ3dU9fYkJ0c20wbjZlakpTNzVOMzVYTGR3aUFDU1B1MUtXNEI5WXlBcTViQlk1UVlpZUk0NEXSAeMBQVVfeXFMTkRRTXBSMlJENUtfdDlSUDFxazFVYjh4eURTanhYcVI0andYQkI0YkhoWW5vQUR5QUJwZjdvUGt4RkhCYzQtc0w4R0ZHZktPUng0aDJMZlRzbUxYOTJlR1JONHJkLVc0NkdTWWtjQVNxOXMtSEZDTVlEVV9hMzZRQUJ1bXdCVGVUT3hxOTMwUFZzT2xqckJ3U204bG5fZFF4cWRROElPVFJyd3Jod2pkNGV4MHEzTFBFM095TmdjYnZTMVg1YkR4Wk9WZUs0bENsem1HdS11OWdYR3h1bUlxSVJzdW8?oc=5"
-  },
-  {
    "titulo": "Dow Jones gana 600 puntos y S&P 500 (+1.5%) y Nasdaq (+1.9%) cierran una semana de rebote pese al tropiezo de Micron",
    "fuente": "El Tiempo Latino",
    "fecha": "2026-12-18",
@@ -160,13 +167,6 @@
    "fecha": "2026-12-18",
    "ambito": "Mundo",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOLWFuRkVvRGNqME9OZXptRkxqeTc3aXg4WDAzUjlmZ2tLMnNXdFR5UmdENEZScHlXcHV3UmZkUFE3N3Y1dm5QRlFKemJHaldQWDhKSWx2c09kc09Ta1BYeFEzNm9hSEI2Ql85ZWdoMG9nQ2o2V1VLVXdGM2s5OHF6bDc4MWlhbmxVVU82c2l0emIxcDdkbkRoWklNUlA1TXg4UXMtVGhaLUU0M1BlcnNYVWtMaFRZQjVybnlLTHB0WXM5TXFwc3lUVkVVODN6TTTSAdQBQVVfeXFMUEFUbEFKOVlTLXJCR3lYOXVZX29Oa3RVWDlHSEN6cWMtWXZhazRGS0k3aDlTalU0b25acHVXLURNSnhlZ2ZzUTEyeVUzcFVHWUl5WnluWjhZWkZGWVFNNFFBRE8wSjM1QlQxWDlOQnFoNi0tWllkbEJxbG50UVkzRmJZVXhnbzFmNTlxb3lYcnFVWFlmVG14WVVibmpOcllhRHB3eGNsczFLSWw3Y010ZTJlM2dDdTk0b1VkOEZqdENta2QtRnVwLVlsT3RveU1Uenpqb3o?oc=5"
-  },
-  {
-   "titulo": "Principales bancos centrales del mundo entran en 2027 con distintos ritmos de alza de tasas de interés",
-   "fuente": "El Economista",
-   "fecha": "2026-12-18",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVmFhVlZQVnhqR2c1Q2JMRFc1V3N4aWpmQW15ZnVWZlQxZVVMc2hLUGs3V2V4THJQRGhUZVd6QzFFVF84UlNqYktvTUdod1FjdXBNR3lFaXVFalVibVFwVnRFSnBHYXlZVi1KekJJODNfSGs3TXA4MlFPYzdnbFppUi1UT2RHQjNPNVlhRk5UVjBnaGdEajVQdG16UV9Sc1Ftb1ZmbXh2Wkk1Y1VEcXRTUGE2WFFsU3NScnlvUGpNNi1Sc28yd01MaG41a0tXalRobl96d25vTnp1RGZP?oc=5"
   }
  ],
  "tes": {
