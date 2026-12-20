@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19",
+ "actualizado": "2026-12-20",
  "indicadores": [
   {
    "id": "trm",
@@ -75,15 +75,29 @@
   {
    "id": "usdcop",
    "nombre": "USD/COP spot",
-   "valor": 3427.49,
+   "valor": 3413.9,
    "unidad": "cop",
-   "fecha": "2026-12-18",
-   "detalle": "Precio del dólar en el mercado (último dato); −203,40 frente a la TRM",
+   "fecha": "2026-12-20",
+   "detalle": "Precio del dólar en el mercado (último dato); −216,99 frente a la TRM",
    "fuente": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/COP=X/"
   }
  ],
  "noticias": [
+  {
+   "titulo": "Petro arremete contra el Banco de la República por decisión de elevar al 12,5% la tasa de interés en Colombia",
+   "fuente": "Portafolio.co",
+   "fecha": "2026-12-20",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPb0ZqaXdfZmxwRVNzNXBWeUpreDgwSzdiTG1iQlRBejFOUEVTRF92QkRXdjh3aHk5Z2dPS0JJYThmc3JrRi1YRHJNZnRpeW51eElpQ19tMW5YekJjcno2bzNPc1A0dEpQUWhjLUU3Q1B6M1ZTRWEtbm9lYXk1dHlqejU0LWROYlpFQU9FUWJiQUpGSzVYeU9aSDl4UmtBOVVZb0NJZ0ZuV2dlZi1GeVI3a243aXpqWGRraFRoS1NGZlF1YXNRZ2J0NjRXSGRiUnNMTzBpQ0N2eDhXYnRYWGJULUFvVExqYXNqWi1kUmRoYURoR3J20gH6AUFVX3lxTE0yRFQzN2dtMi1GbE1lbmNfb19VT1czODI2SEtFZ2ZHazQtU19WTktJczV0VXNFMXJDczhqNl9zQVJXaV8wOGFha05meWVTOUcxRkV3aFRlbkVaMy1wZlhZVEU0WVFvbThFdHoyUFhCWm13WmVvQl94QlVHek9VaWFuT2tmanhPZzNaSlRZdE94TVF1RXBhZkxfa19QNkpKNkpNMmtJaHQwTGJrdUNoSzZwWnMzS0hjbmNBQlhJWGcxR1N1YWdXLVNqbzI0aTNjYmV3dkxBWWtTSjRHTDB3ZW44UEo2bVZPMmtMOXZPb0Z3akNCdVp3TkJUX0E?oc=5"
+  },
+  {
+   "titulo": "Todo, menos nostalgia / Análisis de Ricardo Ávila",
+   "fuente": "El Tiempo",
+   "fecha": "2026-12-20",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONXBMT1BsWmt3cmdJT1hkalhJSnZBNEdWMkhzRk1CMUlpN2RkZ1ptRzRGVm44Q0VnTVRSVDRCMkRyZE1veWdwd2JOMklBYm45VTdCTnM5Nk9oYWR2ZUYxLWlQYjN3bnJYbGduWExnNnd6QThwRF8xWWxlQmwwMFBSdGdiUVBIRUZEZnFDckwwbnRhNEVXZEkyQnZpY1FwQdIBowFBVV95cUxQSURCWDhvaVk2OFpXUUljRGhxSTdxZlJpQnhBNDR0aXBMZXlFOG9wTlExXzJfY2tSWFZzclQzcjA1ZjVoWmJtWnlrWU5wM0dmZ05tUV9Pd3Vkem5udTN5dmpXcTZxRmdDOVg2ellXMnBybkRPUkJMdmFadDN3VVhhN3Z6enZZRkpBbkUwUlE4bzN5N0VVcS1GRFNiZjJCTzJFdzRr?oc=5"
+  },
   {
    "titulo": "Impuesto aprobado a último momento desató polémica porque encarecería fertilizantes | El Colombiano",
    "fuente": "El Colombiano",
@@ -92,11 +106,11 @@
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOG1KYzFsRnlralduYVZkNVlyU1lwOGpud0RvMHBVTEViT3ZkdFhlLVBtd1BzaVluR3JRNmJyYlhKWUtfZ2pQZXJvZ2luZUUydURYS0tGSTZVUk85VGpUajFQdVZWaG5HelR2RVZSQ0hMeGlneUx3NnpEQ2o0TndzNzlRUDNUZ0E4cjlrbWpVMTFFR2hwNFpKQVp3dWpHaWItSl9xaDgyLWNteUcxS05MZ1hNNG1Rcm54M25LTjJyaWJsZ9IBxwFBVV95cUxQYXV3MmRnbXFxVTBhVzBobHU3ZGJHdzJRMnRXbk1TYzE2N1l4Ym1TWWtaU00ybjV4OWlSZ0FtdDF2QkpWc3F3MGxxcV8za3lIUVFsM1N1MnBlRHQ5Q3BIZEVwZTJPZzU5T0tOMGw5M2FTM21hbGxWeXlpOHA4MnBGeFl1VEh0OUxpWnZScmNNTEwxMDhpQjl3U3ctNXdheExSXzVraFB4Mnl6NDJIT090MExpTWt2V0prendlUVNqWFIyVEdKSGNV?oc=5"
   },
   {
-   "titulo": "Gustavo Petro arremetió contra la junta directiva del Banco de la República: “Decisión estúpida”",
-   "fuente": "Revista Semana",
+   "titulo": "Sorpresa del Banrep en diciembre: el porqué del alza de tasas y qué se espera en 2027",
+   "fuente": "El Espectador",
    "fecha": "2026-12-19",
    "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNdDdzMUVYYWVCb3gtanBEd3RrdG9JZmZ6YkFHTHV4djgxQ096OVRrMjNtaUF3ZENwYmNsdEJzWVNWYS0taHZnX1QwQTZqUHZTWlVxZ0stRTRveE9PbFdqZW55d29oTzJQRzRLVXp1LWlLSlR0TkF6U1VTUllSTjhhT1lKVWROVDJPT25hVC1vQ1lzMzJmWnFURzZIdWhRTFQtN1ZvRDUtTGFNWXotWEN6T3BrckFuMUxwUi1XaWdFVUlJWk5WVXNBaEJ1N0NCb0QyM3djWXlhWDlvZndWZnJqY1ZB0gHnAUFVX3lxTE5HVURPWGtSajFLOWVrVDV6UGlrUmoxbWxvNDdSVUhPb1NYamhoN1JySEhSeU5UT21YTno4dmpUQjBjQWRhLWZoY3Z1RUdFQThrVUc4dDhTdTVIUUNoR2RaMjV6cHlxbVpQMUFBVkU2QmJCNVpkTnVHQUtWLXFvSzAybGRZY2lBVjRoNUlsVnFqb3BsV0tUazJqa2swUl9rdlVQdW0wZG5ab3ZsTUgxSDlVcUcwaUw0emFHLWx1SWpCVXJZODkwRHFmaXF4dVpGV2pkYm82SkQ1NFlUak84b1lscFFEN21XZw?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNM1pVbkFQamZvbHpsMTN3OV8wUGJBNEMyMkVWcWJkU2NsM2wxUktWY1JwZFBxeEQ1QlM2TzhUWVZqVnRQeXBxZkJ4bWJpWHdtLW0xcmlOQmZybVVfT2RqNEVCSFJpXzRYTmNiR01Ja2dEeFc3MG1PWUNTbUxYcEphMUZFRHptUkFrWmF5ZGo3cUtfTW5WRVNMQlU4cHBUaUstRVhpVUI2bHVTeDVxZXVYSFNvdHdqNTRFOC1kSjB3blBwQTlJWURnTzNnckJ2ZGUzMVdr0gHnAUFVX3lxTE53QS1oTG1XUDM5ZTZCVzE1dnlDLVJIYXQ4MmhTWEdrTGxFck5rc2JRS2xpMTIwa1hXZG9VSnpMT2RlYndXSU9LUkJwLXctYVhGWlZHTzcxNVBSM0ZrTXNkY2Qzck0tMjR5ZXo0Z3I5cFlzZlhSVTluR25oRWRZWXJEOUQ1dXNobVhiZVN6Tzk4cThiSllOUXUwbUR0b2RacUFHdkdqT2txTjdYeEkzX0xQeHh3WTRjRm5OalAyZWt1VzNKZmhSTVB3akF2MjRwTkpnZDFuZXlCZEtoajlVdG5Wek5WWVBjVQ?oc=5"
   },
   {
    "titulo": "¿Cuánto podría subir el arriendo en Colombia para 2027? Dan primera cifra que pone a más de uno a pensar",
@@ -113,18 +127,18 @@
    "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNdkZCLWs1MEl2QVJzaXM3Uk9MN1dDWGZObWY4ZlVQSDdRb3dmeWNpTFh2SEdhaW9FVXpPcWxENlN3bmxkdzAzNGpPcWt2MGV1ejNlcG9wVzM1OG5lVlk4bGRQLWNfQ3NWaTA2dVdDTlprcVVyaVp0bk9DOUpsUlo5Vy0tMFZ1TC1xc2ZwT083WXc0TUpnbzBzRUU0dTNGZWYtLW14bi1UbHh1UHctU3YxX2pIU08wVWhFLUJ5NV81ZGNvLVhxZzVSR3BORmFMWFVYdFVsX1A1R2doREZNNnJSWnV2LW9iMGRsRDhYTnk5UjJva2MtY0RXMzljN3JXdWkxNU5OaEtJX25yMlhmV2Y1Rnd3bHlfV2_SAbICQVVfeXFMTllXTVRPd2tEMnRRYmJOOG1ELTQ2Vlc3SjRUS0dPaExGczZPV3FCSngzRXVGdHA2b1dDa2pwUXg1cjJkb0h1anY5NnhxYkdMVkFIdVBhOXhJN0k4RVdxYk1hRE52THQwX285MThreTdLQXFfRFh3Y2MyTjl3djdMMV90d0xhWm5EOG5pejh5b2ZaZ1RFeWh5QUZrVXRlYmZaN2xMSGUxR0lEOVBlcHNScjkxMFJiM0pIUXFzaVp0bGQ3Mi10S1BxNVQwOHA2ekJveDhGT25GTFpqREZuSVdRWk9LVUFRM19FNFNqWHlHOWRIZHFpQW9LYU91VnVpQnVUT016eUdBOVZYLURURjJiWUtGMGl3eE92cEZ3Mlpabi1rMnVCdU5jUU5Nanl0TDVjQWVR?oc=5"
   },
   {
-   "titulo": "¿Es buen momento para invertir en CDT? Análisis para 2027 tras subida de tasas Banco de la República",
-   "fuente": "Caracol Radio",
-   "fecha": "2026-12-19",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdWtkMFhTZU5DYkhDY2xEYU9aRDF4bDRBQ0MwM014TEU2cTJRWlc0TWlFOUJYYkRUWVU5T0hKSDYtTGtTckkxZmV2NkpLMnhXUzU0eElZNUdfNmhjcEs2aUNjeGlJeVhnSXQteWlablJQTEM1T3NrWFAyeGdRNzNtb0VFc0RaTlBXbzJZY2NrX3g1NzgyZUQycjVxOEtVZm5sN2kyRGJ6VWlCMXMwV0VSeUtfVnN2RFI4ckJ0clRNNHF0aVFIWGFGSUpwSWVBQdIB4gFBVV95cUxOTmlFTHlaR2tQdTlPMnNMYzNnZElJTkJmcWNJTlpVSk9LcklrUGdUa0otTHc3dzVsTjJLTDFJSFBvdTNjcnRFUWhwTDBDQ2I3a1hfdGNia0ptbHgxQnBMTmkyaHQ5cHlZYWZpQXFYSEFYUUFDeEhxY3VodUV6amFPVlRrNGZwOEZzRVJ1bkN1bG1oTURnUnlVVTJKb0hfZU1rdUZJTmpiNVp3MnVNekxnME1kb2syblNDNmo2LWotU0J3SjRHVmR3SHB0b0ZrR2ZvZzFYc0lkYTVLeEhTRzQzcEx3?oc=5"
+   "titulo": "De Pimco a BlackRock: las mejores apuestas en los mercados emergentes para 2027",
+   "fuente": "Bloomberg",
+   "fecha": "2026-12-20",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbkRDMktGbVpJd0JtNk83NEdjOU1GWk4yMDdLVVk4eGFMcWY4elBFaDR5cUZBenBKS0JZYmxCRjBKT2htdlBKVXRLZGxWSTJBNmJVSUpOYzFyQXJPc0Q2RVFUS3NrVFBDR1g2RG9hSm1mLWJYbnBFdUo1QURUX1dxZFRWM2FfVUoxWkNoeThjcjJBdFpBRVplUzhqekM1bGhnWEZmd3NrYVpydm9PTS1xOVFlckV6bmtoeElOUTRBTHZPZ2tqMjFHUHE0elcxRWI2Mml3Qw?oc=5"
   },
   {
-   "titulo": "La reforma tributaria de De la Espriella: qué cambió en el Congreso y por qué no alcanza para sanear las cuentas",
-   "fuente": "CAMBIO Colombia",
-   "fecha": "2026-12-19",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOM2N5aFNEN2o0aUJITk9nNVlwYVpJVElxMUdNSHNfUlhhdGJRZ0lqdGZHdUFDY0ZSdkM3WlNQbVkyQTUxYlFaSjd0Rm5ObFQteXhsZ1FYT0N0OHE3dmRvR1pKbVh1VHNjOTJVQkhmN2drVmZ6dHpybEgyYmdha29JZkVxNXlnSVluM045djhNM0F0Q0k?oc=5"
+   "titulo": "Wall Street apuesta por recuperación de bolsas chinas tras caída de 2026",
+   "fuente": "Investing.com México - Finanzas, Bolsa y Forex",
+   "fecha": "2026-12-20",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbWVzTkYwLUZJeFRkUHNlb0lRazhXYTQtUE9VNFlpSmJEYzBRM3pTQjhlZjlVa1Nqd1M1X1d6LU5TeU5FR3Zva0ZhUWdWYTV6ZGZ3R0YtQVF0VnR6b1BDaHl0VFhmZTF3enBOdWs0eVdqOGhGREc1cVVDc1o5WThqX2pJWVZpZVNzYzhyWE5LQjhGNlB2MzlfWDhieS1HU3VYNlZLYzdwNGdtOFVrd2ZhTmRYTTFLdWtMajVOeVFteW9YcjV4d3BJ?oc=5"
   },
   {
    "titulo": "Jane Street desafía a Citadel en el negocio de las opciones minoristas en Wall Street",
@@ -153,20 +167,6 @@
    "fecha": "2026-12-19",
    "ambito": "Mundo",
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaHBxM3V3b0FiTWVtci1VR2g0MmxVenU4UGQ4cy01cklGaVFPLVlvRExMNVU3LWpjX2FDWm1pNlhaZXE4ZTdWUEZubkRfVEQyS3NENno0Z0VXMVNBbkZNZGtia25uOEVOSDZyUG05R004RmtDcHk2ZWZ5VDRlOWctOVZRNExpZUdMRlBwZExvTm9Qa2tjN2xDNjZIV295SDd2OFFJMUhJa3J5MW83SWFHT1JxY0QxMWhlYUhUZDZoVkh6UEs4ZG9sNWxzSVRrOU5YT2xOUjF5TlZjZkpOR0FZ0gHzAUFVX3lxTE9kVm43TUFESUl6YWVJWjBvd0M4WFgwbFk1QlQxUFFoMWxaa2VDNmcwcDJkeGlNaDBoNExOd09kV0YzenNfeWFVQUFySXBvd3hkbWs0dTBud3hNT1RGMkZSTzktd1hDYWpkcHN3RHA1ekl0cjBIOUxyNUZhNi1vbERHUFAwZVp1M3lsU0tzcVE0UTNEdkh3QVRZZUF0MjQ1N1BXbXotN1czMHRCV1BaS0pyYU5tY1R6ZzctRkZMZFdET3RrZmp6V0k3RlZLNXZFbUFUMEdZOGJkOVVjeGkxZTlRYU5RYnlaSml6cGhNVU9oa2NSNA?oc=5"
-  },
-  {
-   "titulo": "Anthropic supera por primera vez los 2 billones de dólares en Wall Street",
-   "fuente": "El Economista",
-   "fecha": "2026-12-19",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdHNOUnZtb21KcFhTclRpLU5EbWRNNGR3NUl3R1A1TEw2V0NiclZrMHVRd0dYUVlkVXFRRFBmSjdERHNwV25WRVdVZDRvNVg3UDZWVXlOcHlqT2MteUUwaWRELTl1LXdCbnVUVEdHZjdKWTFoQ2l5b0RXcUd6c01fYm5McU44LWVvZ2pzZDVtLUNSTzdyRDk3T0lzMWxDZ1lTZlVsOXVTMkJiTUdTVHhPRURhaHc1Y2tfMi1zMHpB0gHDAUFVX3lxTE5HM0NyUlM1OHY2cTZmLVE2UElWMUhGcW9hZHpWZmMxa3JERGNsaXhHVXAzUDB1WkphZ0diTWdOZHUtcFhMZ1pNLTRoMXVRcEFrZ1hQTzZUVmIxQmphSG04Y29vUm9Pa0oxX0RyaDJ2Y051MGRkYV93SDh5TFRVOFpYWXpvV0J1eU80VW1IOGtGNnJrazl1eW5VUERLNUVDbF9uZ0N5cnBXSnJjOUx2Qk94MDlfNmFUandaeHFqbFg1bkZocw?oc=5"
-  },
-  {
-   "titulo": "‘Fiesta’ para Wall Street: Nasdaq sube 5.5% semanal; BMV avanza más de 1%",
-   "fuente": "El Financiero",
-   "fecha": "2026-12-18",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQajNiazBXcnJnRGc4eVhYaHZaeElURzY5ai1rMmN5LUxwd2Z6cjNjTExycXlkOWZIaV8ydFNSQ1FpOTJSYnpQOWNia3ROdTBPQkY4UXJETUU2cWFUTFRjb0h5c242eXI4Rk80a2ZXbjBja0gtT3RvVXduZi14VFNSZzRneF9GZXpWVVdpa2dMTnJ1SW1YLVFlQ3JYODJzcTJDQ1phRlFteUFiLXhnVTV1VFRvVGtTNXBfNkxoUXpQNVNheWxZQWc?oc=5"
   }
  ],
  "tes": {
