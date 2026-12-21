@@ -75,60 +75,60 @@
   {
    "id": "usdcop",
    "nombre": "USD/COP spot",
-   "valor": 3413.9,
+   "valor": 3427.49,
    "unidad": "cop",
    "fecha": "2026-12-20",
-   "detalle": "Precio del dólar en el mercado (último dato); −216,99 frente a la TRM",
+   "detalle": "Precio del dólar en el mercado (último dato); −203,40 frente a la TRM",
    "fuente": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/COP=X/"
   }
  ],
  "noticias": [
   {
-   "titulo": "Petro arremete contra el Banco de la República por decisión de elevar al 12,5% la tasa de interés en Colombia",
+   "titulo": "Así va la conciliación de la Ley de Rescate Fiscal: MinHacienda se reunió con congresistas | El Colombiano",
+   "fuente": "El Colombiano",
+   "fecha": "2026-12-21",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUlRONzBqWWdjSUZZWjFwb2JwWHlkdDFwNWhZV3VMaGVmdDU0dElzNXcxMGZYRklkR3djckxfdlVSZmx3LVN0WnpaSng0WEdQRllxakNxX2FvZnBuUnh0YUlBcFptSndOWUh3NFU1VWZacDZuOFAzWExEMXphdzkwblBieTJPWmhlVXluMm1iMnpNT2NXQlZ2YXdwUFZVdnRYMzFmYUN30gGrAUFVX3lxTE51X1VxaWpHeGluQlNfUDQ1bk84MUVfQVhYWlVJSllHdGdPeEIza0lhandQVG8yQm0tTjdURFNscHdTWkdmdUhSYmJGam1Id2sySWVIamJIZDlqNDZOcmVLM09QMldNdzVIaEZVcGc5NVJheElqN0FnZ3J3M1dMN1RobmdSNmJhMTBKdTdGVDZJeHdrQTlCTld6SmhSb3JkX2JWTXgtZGdUaFBtdw?oc=5"
+  },
+  {
+   "titulo": "Ministro de Hacienda se reúne con conciliadores de reforma tributaria: esta es la razón",
+   "fuente": "El Espectador",
+   "fecha": "2026-12-21",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOb1hSODJVLXJzeXZFOXFZUzBuWWIzeGVyTjllaW5WU1d6NXl6eWctdlFXMzBHMUNORFI1YkRacEcwQS1BLUpnUGMzT1k3aTFNYjh1b080R282Sk5abHNqVnVMZkFQNlVlYzJKSGIyV3lUVGF2aFc3bUVKSG1DUDR2UTF4OGNqbDliU3J5bFo1TmRveDlhUXlOSElhazVQQ1hsLTdUT2JLdUxpTW93bG40WGdVNUtzc2lRSHdzaWk1N0ZtTXPSAdcBQVVfeXFMUDVZRlo3TjR3dlN6dVVYRGFQd2tpdlBPdjZFWDNza0hUcWtyclBxQVJ3ZFVhZ1ZHSk9ySE5fVU9FQjd5NWFPODF6ckFKN21qaWE5RG56RmlmQ1FwMG1JckR6dUJSV0NlaUJqZTJxaFVPZzc0LVBsdUhNXzJHUFVBOHJNZS10MUIybHhxb3RGNTVuUFRudHRwci1sMEtrZWsxanRfNXl2Um1Pck1yS2NnSDhQSXpTSkpIREJCdC1vTDZTQU1sVjRzOC0xaUdhSkU5T0Y1V2V6aEk?oc=5"
+  },
+  {
+   "titulo": "Precio del dólar en Colombia: así cerraría en los últimos días de diciembre, de cara a Navidad y Año Nuevo, por el salario mínimo y la Ley de Rescate",
+   "fuente": "Infobae",
+   "fecha": "2026-12-20",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNVlhnamczMXZXMHo1MG9RcEQxd3RmbmhOMlgwek5wdHE5MC1Dd0ZiQU9CTS0tT3ZkUjBjNnJVa25EbTVfdkE3VWVUaXVJRnM4Q3pBT0xkRjhSYWlEUG5fSUpUMlFNT2pPUF83RWk4bzZLLWk2VDZ4ZEpyLXlLNWpHMjJiMGVzbTRya3Nwb1NnWlFOZGtzb0VEZmtHeGVRM3B4WWRxOGh0Vmw1dHJsdkNKN0dWeWRYa0wxYjZDMDFaQVp4VXNwX2lsRVkzLVhMSTZpQ01TMG14VEdkQ3dSdFFHX0FTaWpsamhZRDl2TllTMkZBZEhmTjd3elhzanRrdlQ2YVpicS1rdnc1WGIyQU51X19SRExKT3Yzakhv0gG2AkFVX3lxTE9lc0NKeXRUZEYxUjQzN1BWendpbnV1Q0g5bXUzYmxmQmdLZGRhX05SMURjcWRDcFpSMzlWYjZCR3A5cjhQQ1JSa2E0T2NVcVV3M05vd2lJTk5yY1Zxdk5DTWV1RTB1TFdUdFBhYzY0ajBPYV9oX1NGa3VUTFRKc1hHUmFiOEw5blQtNUtmSjZ1d3BtbHdYYkZ5Q1ZDRm5zRWhpLWYwQ0F3MThvajhSYlpzdVpMaHZJQWNXYVkyT0lJd3h2R0Z0UTVMc2ZTZmg1VE5ZVTRpbWNmNm4tWjJ3YmFEZGJFUFQ2SUo0bkJPM3c2NGtWcHZVLWdXcFRMenRycXcxRG5IbktpVEJTVEFLelZ3akxRU1VSQTk0c2tLVllnaEM1QV9CZHlZcDloMkI4ZVpWdkhpeFE?oc=5"
+  },
+  {
+   "titulo": "Ahorros de los CDT se benefician con la nueva tasa de interés del Banco de la República: cómo queda la rentabilidad ante el aumento del salario mínimo",
+   "fuente": "Infobae",
+   "fecha": "2026-12-20",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNZzYzekNuM0g1ZmVWLXA2LWxuNmlTNUg5YXdxaGM5WjBOTFBwc0dNY256Zmo3VEhHZ1BXTGFvakdSdk5oWVd2OFQ5VVpCSzlfYnkzYnp0UFM5dnBpU0FqeWZzOGdvYk1oWG94cTc5cTRnVjhoazlfNVdHZThrdi1RU0hWOEN3cmNSa0dBcmZMSHp1Q29aXzZ2c2ZfZkZzTUF3U2RkS1JxdXR3aVlhRC1ZVVA4UHQyUHdNYTAtbUN5ck1RWjQyM3g5azlZRlExcFl3Sktfc1lwQmx2eDZrNmZFX1BqckYtN3pNY0tvcE5JaFB1eUF2M29CMmRkdjFZS2FObV9Ca2RyYXJ0UDFtX2d6U1NOWHVOaVNfMHhRcWRFWdIBugJBVV95cUxPcnpMQllnaUxYQ2JNWXljUU9sQks2WUZXRXRQYW1PcGZ4dU90eGxvQXluRE9pU0N3UWhtdzBIT2Y5dGRXRHBWR1UxdUhuYTFxd1dRMW5fUF8xRWZJTDF4SkE0T0dJd1NzZDJQZzEwU2cyZkZlYWdXMUg5R0czTi1paTlOWEFOT0p2a2xiRjBvUTFFTHB6VnRWd2ZoODY1azhpaDRFWm1SOE1UNnFfU1JKd1B6S1ZZemo4NVE2Z29iUkhvbTFvV2t2eXpSbVlROGtQdTZIZ2NQYUNEWjFxYzRYeXJnZ3p4eHZhSkVFdnJKckdEcnRYNUNLRUpEYzh4MkxQcmh3UlZEMVR4RlA5QU5QZFBWTXhaSVFTODhQY091VGJDRERMSk5tZG1jM0EyaGlhS1JRYURjdEF4dw?oc=5"
+  },
+  {
+   "titulo": "Gobierno cerró 2026 con emisiones de TES por $82,1 billones y prepara nuevas subastas para enero de 2027",
    "fuente": "Portafolio.co",
    "fecha": "2026-12-20",
    "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPb0ZqaXdfZmxwRVNzNXBWeUpreDgwSzdiTG1iQlRBejFOUEVTRF92QkRXdjh3aHk5Z2dPS0JJYThmc3JrRi1YRHJNZnRpeW51eElpQ19tMW5YekJjcno2bzNPc1A0dEpQUWhjLUU3Q1B6M1ZTRWEtbm9lYXk1dHlqejU0LWROYlpFQU9FUWJiQUpGSzVYeU9aSDl4UmtBOVVZb0NJZ0ZuV2dlZi1GeVI3a243aXpqWGRraFRoS1NGZlF1YXNRZ2J0NjRXSGRiUnNMTzBpQ0N2eDhXYnRYWGJULUFvVExqYXNqWi1kUmRoYURoR3J20gH6AUFVX3lxTE0yRFQzN2dtMi1GbE1lbmNfb19VT1czODI2SEtFZ2ZHazQtU19WTktJczV0VXNFMXJDczhqNl9zQVJXaV8wOGFha05meWVTOUcxRkV3aFRlbkVaMy1wZlhZVEU0WVFvbThFdHoyUFhCWm13WmVvQl94QlVHek9VaWFuT2tmanhPZzNaSlRZdE94TVF1RXBhZkxfa19QNkpKNkpNMmtJaHQwTGJrdUNoSzZwWnMzS0hjbmNBQlhJWGcxR1N1YWdXLVNqbzI0aTNjYmV3dkxBWWtTSjRHTDB3ZW44UEo2bVZPMmtMOXZPb0Z3akNCdVp3TkJUX0E?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORHhmUEM5NjhUTjZVSFdwcUR6MFc3ZEJVeERicjlMbUU1djM3bTZtOEQtZ2dWS19JZy02UnNDQ194Z251THdnS3BZXzkwV1pXUGctd3FWV0dSTXJWdDBmTnllSjFFQzJwekxXQXRBeGFfMWozekczVzJfVldvcnJubk9DZFZibWIxZFF6eWo2dldMbl9qVmhfS09jZ196UFpiZURnX1JySUlQdzlsMFZJT3htOTlyWWNvWmI1VHZ5Ri1sc1pFNW9iMGpBZ1ppM3B0bGdjX0tjONIB3AFBVV95cUxPVnp4NG4tbGpKaU1vdHNQT1lXSGtzcnNrTUhjNjdjdHBvc1NQZDZZTUNqS2ZUVWJiR2Jhbk9LcWgtR2liSV84U0ZXUDF1LVZQRHhLalpHYXBTTEMzZVQ1N3ZHX3dOeEpnaUw2Vl81WW5UbzdJUURzZE1XcWlSYklJSnlsbGhxOW5VUWplb2pVRHFyaHA4ZHJRZlplclc4bFFBZ0pZYVJrY3hib2lyWlZ5YnprMy1wSFY3cVl6VkpJQnlFZ0ZYaW9kNnI3eldhRTVoUGF3RUxfQnlNdURl?oc=5"
   },
   {
-   "titulo": "Todo, menos nostalgia / Análisis de Ricardo Ávila",
-   "fuente": "El Tiempo",
+   "titulo": "Alza salarial presiona la inflación y podría elevar el techo del ciclo de tasas por encima del 12,50% actual",
+   "fuente": "Portafolio.co",
    "fecha": "2026-12-20",
    "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONXBMT1BsWmt3cmdJT1hkalhJSnZBNEdWMkhzRk1CMUlpN2RkZ1ptRzRGVm44Q0VnTVRSVDRCMkRyZE1veWdwd2JOMklBYm45VTdCTnM5Nk9oYWR2ZUYxLWlQYjN3bnJYbGduWExnNnd6QThwRF8xWWxlQmwwMFBSdGdiUVBIRUZEZnFDckwwbnRhNEVXZEkyQnZpY1FwQdIBowFBVV95cUxQSURCWDhvaVk2OFpXUUljRGhxSTdxZlJpQnhBNDR0aXBMZXlFOG9wTlExXzJfY2tSWFZzclQzcjA1ZjVoWmJtWnlrWU5wM0dmZ05tUV9Pd3Vkem5udTN5dmpXcTZxRmdDOVg2ellXMnBybkRPUkJMdmFadDN3VVhhN3Z6enZZRkpBbkUwUlE4bzN5N0VVcS1GRFNiZjJCTzJFdzRr?oc=5"
-  },
-  {
-   "titulo": "Impuesto aprobado a último momento desató polémica porque encarecería fertilizantes | El Colombiano",
-   "fuente": "El Colombiano",
-   "fecha": "2026-12-20",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOG1KYzFsRnlralduYVZkNVlyU1lwOGpud0RvMHBVTEViT3ZkdFhlLVBtd1BzaVluR3JRNmJyYlhKWUtfZ2pQZXJvZ2luZUUydURYS0tGSTZVUk85VGpUajFQdVZWaG5HelR2RVZSQ0hMeGlneUx3NnpEQ2o0TndzNzlRUDNUZ0E4cjlrbWpVMTFFR2hwNFpKQVp3dWpHaWItSl9xaDgyLWNteUcxS05MZ1hNNG1Rcm54M25LTjJyaWJsZ9IBxwFBVV95cUxQYXV3MmRnbXFxVTBhVzBobHU3ZGJHdzJRMnRXbk1TYzE2N1l4Ym1TWWtaU00ybjV4OWlSZ0FtdDF2QkpWc3F3MGxxcV8za3lIUVFsM1N1MnBlRHQ5Q3BIZEVwZTJPZzU5T0tOMGw5M2FTM21hbGxWeXlpOHA4MnBGeFl1VEh0OUxpWnZScmNNTEwxMDhpQjl3U3ctNXdheExSXzVraFB4Mnl6NDJIT090MExpTWt2V0prendlUVNqWFIyVEdKSGNV?oc=5"
-  },
-  {
-   "titulo": "Sorpresa del Banrep en diciembre: el porqué del alza de tasas y qué se espera en 2027",
-   "fuente": "El Espectador",
-   "fecha": "2026-12-19",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNM1pVbkFQamZvbHpsMTN3OV8wUGJBNEMyMkVWcWJkU2NsM2wxUktWY1JwZFBxeEQ1QlM2TzhUWVZqVnRQeXBxZkJ4bWJpWHdtLW0xcmlOQmZybVVfT2RqNEVCSFJpXzRYTmNiR01Ja2dEeFc3MG1PWUNTbUxYcEphMUZFRHptUkFrWmF5ZGo3cUtfTW5WRVNMQlU4cHBUaUstRVhpVUI2bHVTeDVxZXVYSFNvdHdqNTRFOC1kSjB3blBwQTlJWURnTzNnckJ2ZGUzMVdr0gHnAUFVX3lxTE53QS1oTG1XUDM5ZTZCVzE1dnlDLVJIYXQ4MmhTWEdrTGxFck5rc2JRS2xpMTIwa1hXZG9VSnpMT2RlYndXSU9LUkJwLXctYVhGWlZHTzcxNVBSM0ZrTXNkY2Qzck0tMjR5ZXo0Z3I5cFlzZlhSVTluR25oRWRZWXJEOUQ1dXNobVhiZVN6Tzk4cThiSllOUXUwbUR0b2RacUFHdkdqT2txTjdYeEkzX0xQeHh3WTRjRm5OalAyZWt1VzNKZmhSTVB3akF2MjRwTkpnZDFuZXlCZEtoajlVdG5Wek5WWVBjVQ?oc=5"
-  },
-  {
-   "titulo": "¿Cuánto podría subir el arriendo en Colombia para 2027? Dan primera cifra que pone a más de uno a pensar",
-   "fuente": "Pulzo",
-   "fecha": "2026-12-19",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbERERkdHbU9MNFJ1RDVadmxCYTZKbmNxZngyX3p1OXEzTEZYTHlwSmxaXzh6V09TYmVJSGR0WHMxS2s0ZWJNUlp6TkN3MlpkVFpncWFqcFlhNk5KUGg0Tl9HWFhVcE5POWNLZEpyRG9TWGZvbnR5Z09RRVVaam9kdHR6eTNDTXhmbjMyeHpVNllaWlZSNGJGS2VoMnlRMFhIWlFQTUFZN0tIcFBzdTFTbdIBtgFBVV95cUxNdXVEdDJKUnlhTEtiMzNyMjFpbmNfQUNQT0FiblNMelpKbmo3UTdzajBvUDJJWHlVNWtuLUhqMFdnbUZrN3dlMzRoT2RqdENFbU51Ymc4NkFlMnBONXdmRWc3R0taUjc3S0ctMHFSUExoQTZid1lVQUNjOFBZWHdBeUh6M3UxUVdhVVhVQ3U5ZjJlcGFWQ29zSUV0MlZJLTR6UXR0ck9BeUFrb29zczNhTzRmalc4UQ?oc=5"
-  },
-  {
-   "titulo": "Colombia aprobó el Ruge: propone 16 años de estabilidad tributaria para atraer inversiones bajando la tarifa corporativa para nuevas inversiones",
-   "fuente": "Infobae",
-   "fecha": "2026-12-19",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNdkZCLWs1MEl2QVJzaXM3Uk9MN1dDWGZObWY4ZlVQSDdRb3dmeWNpTFh2SEdhaW9FVXpPcWxENlN3bmxkdzAzNGpPcWt2MGV1ejNlcG9wVzM1OG5lVlk4bGRQLWNfQ3NWaTA2dVdDTlprcVVyaVp0bk9DOUpsUlo5Vy0tMFZ1TC1xc2ZwT083WXc0TUpnbzBzRUU0dTNGZWYtLW14bi1UbHh1UHctU3YxX2pIU08wVWhFLUJ5NV81ZGNvLVhxZzVSR3BORmFMWFVYdFVsX1A1R2doREZNNnJSWnV2LW9iMGRsRDhYTnk5UjJva2MtY0RXMzljN3JXdWkxNU5OaEtJX25yMlhmV2Y1Rnd3bHlfV2_SAbICQVVfeXFMTllXTVRPd2tEMnRRYmJOOG1ELTQ2Vlc3SjRUS0dPaExGczZPV3FCSngzRXVGdHA2b1dDa2pwUXg1cjJkb0h1anY5NnhxYkdMVkFIdVBhOXhJN0k4RVdxYk1hRE52THQwX285MThreTdLQXFfRFh3Y2MyTjl3djdMMV90d0xhWm5EOG5pejh5b2ZaZ1RFeWh5QUZrVXRlYmZaN2xMSGUxR0lEOVBlcHNScjkxMFJiM0pIUXFzaVp0bGQ3Mi10S1BxNVQwOHA2ekJveDhGT25GTFpqREZuSVdRWk9LVUFRM19FNFNqWHlHOWRIZHFpQW9LYU91VnVpQnVUT016eUdBOVZYLURURjJiWUtGMGl3eE92cEZ3Mlpabi1rMnVCdU5jUU5Nanl0TDVjQWVR?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOejA2OUp6UGczd0k3d0NpMXN2dkd5RmUzRW5xRGRJNkRualpuejg3V0ZQNE00QVY1V1Vna09zRnlRY2FwYmJUVExrU3dGOXFxV2dkb3hCTEU5NHlHOWR3STVjVVZVVXdkY2tzYVozM3UyUFhQWVhSTE8waEVaOERIM1NiR2NtYndJbGdkRmlqR1dkeFFRUE9SdndkM3pkM1NYVHNxV01BaVJVWWVTZms3MUdvSWlUQ08zS3Jla08tSTNsWEU0NW5uS1pjWlRRNExCcFphT1doRWxMSkNvaGhqZmpEQdIB6AFBVV95cUxPNUlhRGJFeGlEdUJDZ1NvSFJEelMtdFpweVFOR0lpdGRnd2ZYSk1QWERnRVNKOFp6aHVnWWQ0SUZFQTZ3aDRmM0ZKN3B6YlZWbGp1TmlOZWdMTERqTE9KYXk5d1FYd2pjcWh2R3lHWURraWE1aVVtanFiSTh4OW9KQmpPWC1VYnJaLTBJcnJlZmdkdWhnODNGakZvNlVfUTNrdjJmN3I2dEFmejE0bzIxM0RBUVgtZUstemkzeHNUWExFVnZ1TXI4Ujh1X3ZqOTVrVVNIbHpXM3A4bjhVXy13dnM2LUxudVR6?oc=5"
   },
   {
    "titulo": "De Pimco a BlackRock: las mejores apuestas en los mercados emergentes para 2027",
-   "fuente": "Bloomberg",
+   "fuente": "Bloomberg.com",
    "fecha": "2026-12-20",
    "ambito": "Mundo",
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbkRDMktGbVpJd0JtNk83NEdjOU1GWk4yMDdLVVk4eGFMcWY4elBFaDR5cUZBenBKS0JZYmxCRjBKT2htdlBKVXRLZGxWSTJBNmJVSUpOYzFyQXJPc0Q2RVFUS3NrVFBDR1g2RG9hSm1mLWJYbnBFdUo1QURUX1dxZFRWM2FfVUoxWkNoeThjcjJBdFpBRVplUzhqekM1bGhnWEZmd3NrYVpydm9PTS1xOVFlckV6bmtoeElOUTRBTHZPZ2tqMjFHUHE0elcxRWI2Mml3Qw?oc=5"
