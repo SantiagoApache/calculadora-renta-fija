@@ -26,7 +26,7 @@
    "nombre": "Tasa Fed",
    "valor": 4.125,
    "unidad": "rango",
-   "fecha": "2026-12-19",
+   "fecha": "2026-12-21",
    "detalle": "Rango objetivo de fondos federales",
    "fuente": "FRED (Fed de San Luis)",
    "url": "https://fred.stlouisfed.org/series/DFEDTARU",
@@ -85,53 +85,67 @@
  ],
  "noticias": [
   {
-   "titulo": "Precio del dólar hoy en Colombia: cotización de cierre del 21 de diciembre",
+   "titulo": "Precio del dólar hoy en Colombia: así cerró el 21 de diciembre de 2026 ante la conciliación de la Ley de Rescate y la subida de la tasa de interés",
    "fuente": "Infobae",
-   "fecha": "2026-12-21",
+   "fecha": "2026-12-22",
    "ambito": "Colombia",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZ0Z6cUo0Ykpzc2hkRXgxeWhRRmJmV1VhSnRqY3JzRGFDVDhTVW9ENjhKOV9TWnc4NlV2UmtXREpDQXVJaHlMbmxwaXRJNUpmOHRPWTFpRXVSUTl0ajZRTGxudFQ0VTYtTFI2UVEtN0I1d1BaWGZSN3JjaXkxOWZJdnNjWTFxQzBpTWNQX09jYS1wa1FUTGJGeEd0aERZYUhmWHZKNlZJTVRIdmNQOExScWNVZlBxYzVnZUHSAdQBQVVfeXFMTkhHdU1pYlQzYVNUdEdOcjlzN2d5bmwtdlVGZWxhd05GQUE1VUhzSHQyc1A0cUxJc1R5NDBLcHdRbWpGWDlyV1pxZE9jUWFkUHRCUUljM19HOTFQaXpWY2lkbXRDNkJHdC1Zenlqbm9DbWJBaUZnOWhab1VrSE5lYVhySjViMU9NaVlmV1pBbTFSa2N3b3pzOUZDcnFTQmZBMkRSeGh3N1JydnVPWHJOei13Z0hwV1Y5QkFLZGx3Tm9PbEpwSXlORUdaVHBIblFPd2VqSTU?oc=5"
   },
   {
-   "titulo": "Colombia: se desinfla el optimismo político de los inversionistas",
-   "fuente": "Forbes Colombia",
-   "fecha": "2026-12-21",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNV0dONzhpVG5wcVVWU25QYmZPQ2hZbWVucXlrZER2emtHOHdHU1RIcDJtb09nSXplYU11TFdsWVNTcXV2SU1zT2pTVmZZWUJXX2tXY3ZsYXJXNmg2RVBNa2dXUnJOTVZvaVd0VHZRNDJNZnVpWmFOOGs5VmhSZU5XOE84OEpXSENKZ3lodFpRV094YUtKeFNOTWE4WUk0V1FwWnJReXEwQ25zQzdKRWs0bmpEV3U?oc=5"
-  },
-  {
-   "titulo": "¿Inesperado? El dólar tuvo un nuevo repunte y así cerró hoy 21 de diciembre de 2026",
-   "fuente": "Noticias RCN",
-   "fecha": "2026-12-21",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMUN1UzZrR3oxNWYzUTQyajlwbEl2aXpxcnNwZkk4QkZwR2d3QzV6RHBsUnpXTEI4amVOMGFXS3JpdDRxc2tRclU2RDVRYkR5YkFqNXlrZ2lCMktRZTNXblpMTV9kYWc1YmF5YWdnSVNWUVVsTXhiZmlpaFFVUW5IZWI5WFpwYWtYSU0zNkdhOGR4QWE0U3gzNDJDZUxHVEJGRDJGWDJSYjZ6RDk2eGNjX2VYMU5CMGkz0gG4AUFVX3lxTE9Sc3IzSkFIZDh1WlhxQ1AwMzB4aTRlY2xlSjVScERLQ0FjSnh1Ui02V0sxZWZ4WjBCaUFqcXNxdHRvS0lvQXlERGtRbE9OVVhnMUg2V1dyRzNSaGZjbGJjWTVKRnFqYWJ0RFpsZ0hhS0VMN0VrYUlUdkh0dVBBRUJQNXY5bGRNZjdibDk1Um1yRHZXdzVCRzVKSTJEWFAzbGdOVHN0NDJ1bUZkSXJ5X2diTmIzM3FwcXg?oc=5"
-  },
-  {
-   "titulo": "Dólar en Colombia rebota y sube a $3.443; alza de tasas del BanRep y aprobación de la tributaria impactan el",
+   "titulo": "Reforma tributaria es una \"cuota inicial\"; MinHacienda anticipa ajuste fiscal con recortes de",
    "fuente": "Valora Analitik",
    "fecha": "2026-12-21",
    "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVVVyRkZlTFJ2MW16X0M1WWdxMUkwUU1rbWw0SVdKUHY1T25qcXBmdGdsZ3l1dWtoa2xHVFNCN2g2WDBLdkk0LU1wSHZnSF95eWFjTVpjcjJLUWk1WXcyMmVOR0s2ODhDZkpKMnlvTko3OGVNOVBSM1BXeTdZcktHSkdLaWd4Sk5rMGZjMldJQW5iRW1mT3FCT3pSdnZPdVZIRDA0LUNySENMUVg2RU1tWm5taTlJR0Z2UG9Od3B3Vjh1ME9FQzY5Z2V2VlhzSVY3a2dNdTZCX1FqcnZ2SzIw0gHkAUFVX3lxTE9UWXkzYmVFdVA2YU80ZE5xT3hvbW03c09LbGdWWUptandRYUd0Vk8xMXlpTk5ya3d0QUxrcTR2aWRxaDdkbFhyODQ4RWcyUlp3SVpKTUVKQ1VmS2RHVm9tRFBZSWpiVWY5dmdaRE5LYU9wbmlCSW9ZYXJzdGtUQ3BpY2RDZFctZWZaS051QTJ6bDV2Wl9DZDU2OHlDYzJuVDRVR3Qtd3hLeGkya25hOW5SaDRzbFFhRDFld1ZxRGtHOG9odmdCT3RpVWZMVWsxbDB5RlAxelEtd1R5TmFtRENUNXpyUQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPOTVOdFNfbG4zOFY5c2pKckZ2ZkpaYk1mY3lpMl80YVB4SXpzRjJiZFkxVU9QRHhnSWoyTTQxc1J5OUszMmRuVTJFSFU0Z01aWC1OMnUxQU0ycWU5VmtOdTBaand4YUZ6VzJRZFA3a2pXVklqVGkydEpEQXdBRzEyTmI2WjMxVFdlS3RyM1FOZkhlc0JJdHZOS0VkUktoVnJuc0kxY0tCczBiTXZHOFk5YmJzZ1RiSHd1aFhKMWUzUmdkbDBmYXpwRG5IT25SbVNINVh4dF9ZRDMzR0JaZGpjLWVYONIB6AFBVV95cUxOcV81MVBqaGk4d2JRbnh1cW80d2FsaWZlaWtldDRsUHlZY0ZIeXhuTWg5Q3ZKM0lJcTlkZE9KLWxuUE1CUTVBeHpfREZ0aTlPYVI4WF9tZXphNElKMEI0YVNqaXRnWVV1N3E2NDBidUQtN1pSdzJLcTFTalJkR3p1bG9DT1lVWW1TbUZjUlNsbnllaWtTSW5KdW91ZE1NY3ZGOVdjS01wRDk4QXA1OXBjY3Vwdk1XQVJMa2wwUVRrTEV4a2dRNjVzeEdGSVB1NVFKS2ZzMUd3Rm9HSE9SSzhCYW5rNTlQUVJJ?oc=5"
   },
   {
-   "titulo": "Dólar abrió la semana a la baja: se cotiza a un precio promedio de $3.402,06, una caída de $43,63 | El Colombiano",
+   "titulo": "Golpe de la Ley de Rescate arranca en enero con IVA de 19% a compras en línea y celulares | El Colombiano",
    "fuente": "El Colombiano",
    "fecha": "2026-12-21",
    "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQLUQ0dFV2ZkZ6ZXRtdlRHXzRENXJONGpLdS0zT3JyLTlFRzhiM0NTdnpXRThPUkItbkxTSUM4QUdKVmtUMkdMOWZKb3NTSGp3NmhmVFF3U29zNnBVdnNzcFB0em5pVUc2Rld5NzZFdlpxYmZsSmdzMkhnZ09jOHZYVnV2SHZ1VHV0d0hWZmdKNjhKZWdRVTJXME1B0gGfAUFVX3lxTE1KM2dGN09sX21hd1dhNzNnZWJVcFEzSlhUSWJCSGFvTzM2bnp2LWktbndKNE1aNzRBdzI5M1Z1YnpuRVdHYThyZDhacHdxYzVaNU0yUFVGZXFzWEcyMXVtSlFqcUhGeG94RkxzSFZPR04xcExjRGt5b2JFNGJleVgxVG9CX3lVT0NGQVRxUjN2NGEwbFp2S2ZESmY3V0h1cw?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSXdnekFPak13MjIyRkdMZTVsdFFQX01EQm9SNXRlMF9RVUhwVjB6ejZvZ0lVeHVKcVdaeWtvei1iTTMzRjhfM2lFbzhXMnNmUmhjNzFLZXd2U0pjUHFobXdSdVFxVnpaTUstQ0dTOEFOYlBOOUozbk1SQlJoYU9Dd1NYcWVVMlZKb2E3R0NzOV91akpjMkJRaVNrVTJiejjSAaQBQVVfeXFMTmRXaHc3UXRHVUh6YVR4Ykw4c0xPWlJFVHNreU5Lbnp4aGpLM05xSHdqcE5QOGtPU2Jyajc0bmcxS2RocjJvYkt6WFlSUHhUZHZlMVhyeVJyTTRkQUE3LXBaLVpnclhWYW50ZmhlSnZxOUpGaTFVVzNBTkt0eWMyN0FvMzRXNzFaQVM5MHB4WXpUclB2OF9tUWZZZlRvUzFLMG5vUlU?oc=5"
   },
   {
-   "titulo": "Precio del dólar sigue bajando: la divisa estadounidense cayó por debajo de los $3.400",
-   "fuente": "Revista Semana",
+   "titulo": "¿A cuánto cerrará el dólar el 2026? Estas son las cuatro fuerzas que definirán su precio en Colombia",
+   "fuente": "El Tiempo",
    "fecha": "2026-12-21",
    "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNlFVWW9iQnhpYkM4NWpjdGx6akdLU1UtRGoxMWlSaXpYYmJ4VjhFcnRESnlmMHZfZG9ldFZCdjdfcjZJQkZlT3hTeE91N3VNM2ozSUlKTl83eEk2eWtYSGlmeHkxQV8xcW5fQy15UXJYTFhzVFAwOTFvOElZVVFUa2Z5ejM0TTc4UjZUbGl1bXhDOTh6X3NuZ0I0WWNFRndCU09IMjNEZjBVbTYyV2E2cFpXeVh3aHNVY3NlbVF1d0lsU085a1lzVVczcGY3MzdiT1Qya3lUbzlzZFFIZXhLUWZRX0xmSGPSAewBQVVfeXFMT294TC1MV0pROEtwdTBNUFRfQnJWV2QzWGdzMUE1UWtUUXlkaFI3UUJ4bW9BREw0NDctQUtQYUZ5Z1pxS1VKNUU2UUpWNDd0akFqZ0dmY0xPSEJ2TGFPd1VVemE0Z1UtVEp6TEE2THpOSTd3YU5nMFdQNnlQRi04VmR6azBIY2N5c2RNY0dCenZMOVVRZG1xZjN3cWNoTlpaQ251ZmRScHpmc3BDOFhpRkpjVmZONFUyTDBsRzR4eFAtZG9OeGxXZVFDMHVCVHZncTU3aFVKY2dHZ2ZBbXdZSmo5WFBrYUxITUFjWkY?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPcXBITmlOdUdlR2hJaktIZmdsLU4ycG5PVHJCQmJQVloxZ3VvWXh0c0NDbWozazZHMVN3MWJPWEE2UGQ1ZnBhVkRFd2JxeElhRU1oMHNYekVOQjF2aDVNRzQ4SFg4bF9uS3BhYUxMX3pPMkQ1cV84aF9lUllza0E1MV9zMXl5dnVuNFp0d2k0WGRoM0VoeTBHeS1WYXFEcl84bVg5OS1YbkhuOS1Bc2tiVWRjU2JCbmwzclFlbkNtNHdSaWhGZnlLcnFBVXZUcldCanhwMTBjZDVuQnJwWlk3R1c1MNIB6AFBVV95cUxNSC1XWFNWWUxMWTVVZF9BY1BtM3BuVWUwLWZsbTdCSE9kNWcwZXNPMW9Cd3loV05YX016REdNcE95X2NicFh2UXZDY0pCYUZDZmV6NUwwa2E4cFR2SzhlVGZ0TEtIX1AtVHk3SDFHS3lZUEQ5Y3BZOXhMeHF3c0JjalIyOTZ4SUxNNXRaQUp1bU41MDdlZnAxX2FpcGVKOXRyRzU2dHhXM3J0X091emw0Z182ald6UGR1c3dtM1gxVjVQRGNpTHZPVXlkeHBCdl94aWRnZE4yakxKQS1zREthMkNVOVVLVldZ?oc=5"
   },
   {
-   "titulo": "La Bolsa sube el 0,71 % y recupera los 19.100 puntos por la banca y Wall Street",
+   "titulo": "Ley de Rescate no salvaría las finanzas de Colombia y el país necesitaría nuevas reformas",
+   "fuente": "Bloomberg Línea",
+   "fecha": "2026-12-21",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVGg3Ti00QzJkMHUzZlRXQXROYlczNTF2NDdYMEN4RVdvMmxySHI4OF91NVFNcUVSdnFYQ01vV3Yzc0k2MXdPck1Ob2hNaVVldDlBNllscFVhQi1Ba3RlRzFkSUJGUDlnZUd2UHMtRF9wV0ZZTmZXZkx1V3M2bEZlYk9wRkVmUG5XTnNSWS1NRmRwUXRDVzZJZmpNS0JJSXgxN0NodERNRU5UeTgyLWdrSVNlWVY1TnRiMmdGMDdJUDB1dWwxRm9OZXNQUkNXWnZRRUFKeHg5WE9oMnpy0gHwAUFVX3lxTE1pOWJHc2pHRTlQVllFbmRZaHpzVWRLSjBmZGpTWS1Hd00zX0Q5LXNjSjQ0LVl5TklpUEloXzhycjVXMUtZWV83SHlRT1JmZ1hFSXFtTGl5Q0RJeFpXTE9KXzJFb0ZJMWJ6QzlhazZJMDFOTWJ5MmVYMEV0eHZMdWROOTZFQUxBTzlITldFWUpGWVd4ai1vajI3VnMwSlVDM3FWNkdiR3VUTVdNZ0w5R1gxVmRvTDFhSXc5YTI2MXdpQ2NGWEJCaDJTWERkM2NUSXlkTmtNWG8tNHhtRGN0UXFUN0M4ZkZCdlJ1MUdJSThJMQ?oc=5"
+  },
+  {
+   "titulo": "Euro hoy en Colombia: cotización de cierre del 21 de diciembre",
+   "fuente": "Infobae",
+   "fecha": "2026-12-21",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUk4wRVRETWNXQ2dCOGR1WGJCZVd3ZkRDSDNLbzgxc3R1OFpsbWF0R2pOUTNNRlpwc3pSdFl1QlM3UXpyUF9KZ0pvNC1DSy1OamRNNl90UG5DMmJEbkhJUDF1SFUteFVvdnFKcmZKOXpybHdqZDdFbmM2Rm5VNVFLMXpKQ2pUUUpPRU03c043VGlYbnAtdFZHa25MazhjeW5nVlJWWHNneGtOUdIBxAFBVV95cUxNdXZQZjVtTW02TmV5VlhlNGxkTm9QU2xlZ256MmVpNlNhX2ZjU2p0XzlsQmhrX1RXSlYycE9HMnVucUVFbjVYS3hoZ0hVWHh2WFIwSS02SFd0dnVBc0NPUlBGdnFUOEJFdjNyNTBOajZsNWR5NXVjdVVjV2FDNXZxU2g2SEVxcUxJcVRrdGNJVGFnLXJLUUZ4QldyNHBCWU81cF9XR2RiWERpczRPQmkxS09LTXFVeVhpRmltODJub25iTWFC?oc=5"
+  },
+  {
+   "titulo": "Wall Street extiende su repunte por cuarta sesión consecutiva pese a la debilidad de los semiconductores",
    "fuente": "Infobae",
    "fecha": "2026-12-21",
    "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQajJQWXhkTDBqdnZkVFNnVVV0eHRTaE43WmFWU25wMTRPTUIyOEFnWEVEZVdsWkQtNFNUV2VzblpXTzEydkNuWjQ2cENEUzdheTI5RWwxaHV3TFRiY1JlbG5zVDNNbVZVbUtaV0ltVkJQN242TjJFV1I3ajI0Sm12SkpTdFY5cFk4Q0ZxY1ItMjUtdEVsTjVtRDNiQTBHVTlRNlo1Nk1QSkhsZGgzd0hpcFlyN05CX2Fxc1kyam9vNGVPMDBOWWfSAeABQVVfeXFMTWdTcHBtOHBheE8zMXVET0lQU3AxUklsUjVBMmxuX3lKaXZjRXdoT3Nnb2RTdHlaQXZGWHQ0YV92RGhUcmFDbVZvYi1aMWgtdDEwTldPYk1vZ1Ixd0hPaUxtRF93RU9VWHdCTGMzaUFfVFZHUWNJVk92ekRrV1A5b0U1REIyWUhzZ0RhWUVOVHkwamhzbGFsMUttZzF6Sk92MEhsTDZIU093c3FZYnlGWGpmX3BveVkzMFVyblZxUUdFazFjTWJSR2R6OHBURWNtM0ZZN0pPZ29KNUh3dXM1OHU?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNVFY4ZUktVHA3MUZRUkpPeXlOQm5uRVg3Z2xQcWhxYVVSb0l0WWFiNjFoZy1OcWduSktyeWE0dlcxV2JnamlmcXMtb0tZcWlOWm9ETFVaVE1NTTZyY0lmVEJmS2Y5cXpVcDQ1eWJLd2FQT3V2ZDRBMTdTaGtpNWdRdHpFaElPUk15QWNmckU1QTJ6LXE0eFp3S2VPMlhuaWxCc2dWWlFBVExvT19tYjNadV9uTnhZMjFmNkk2Y0NZSnhBdlAyMy1tUnFBbzlodURUSWFqbkwwa3NJRk5QeGtiTU1tbGtvelJtUHY40gGGAkFVX3lxTFBTLV9JOWVFaVZTSmJWQUpGOHJmMlZZbXVUUk9HY1lVVlNWcGd0dlM3Nm12aERGRTJnRUEzTzE5dTBwLVQzLTZESVZpbThvV0JnSFQzMkcwSzZNT0lLa0psZk5aM3JwYlB1RUhzR1FHSWMxa0VFQXg4bHRZekMyRGRIN0U4aFNfa2lTUXZLek1YYmxDRi1zTXV6cXVUVEhUYWk2akVEZFNkdzBYZjZlekI1N0N5WFNndGFTTkN2a1YweVM0Z3hIYmhMb3A1aHM1bV9fNXlReTl2NFFMNjdBY3FXLXVMRWl6a0IxTDhsRTllcmwtVVhWODNTbWI3QjFmX01OQllONkE?oc=5"
+  },
+  {
+   "titulo": "Wall Street suma cuatro días al alza de la mano de Alphabet: S&P 500 sube 0.66%, Nasdaq 0.52% y Dow Jones 225 puntos",
+   "fuente": "El Tiempo Latino",
+   "fecha": "2026-12-21",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQaUFQS3JhdDh4UEpObmtGY3A4T0JNaVJnamFhcmRKMnFlYng4ZlZnSzdLRDRrdk80S3ZudDZMTlgxbTVzajJJNlcwcnpKMndsamNZZlp6RF9XNW54c3lreXhqcDVzYnpYUWRKbHNmTjRvZzBMbEkza0g1ekFSZk9pUXJzdHBtdjdidzl1bU9FalRReVBtS0l3UzluSHhRZ3ZLUlFsSjJ0ZkdEOG1jczBXdHhCX3Q3VmEyRzFmLWR4RDI5b2owSXlOWXpGRkZXLXppNlhCNmNZSE16QUhsOE9Day15RTNrOVhVZUJDal82ZFlydw?oc=5"
+  },
+  {
+   "titulo": "Precio del petróleo sube ligeramente por la continuidad de los ataques en Medio Oriente",
+   "fuente": "El Economista",
+   "fecha": "2026-12-21",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUWxDanlHdDRIVmxhNVl4RUZna1VuMHBscTJha2xWVklJbUU2WU1SMkhTdlVESGM0ZnBNbmJVelJCMm5IWklGXzNFcmF0R0pPeFgyRHpyOGFYczZZUWdMSFBDN1N5WGlNUEk4a3g3Y1FUeEVRdzJiSnp4akp1VmVXeHdoeU5pSDFUUEhIQ2FyeWRabWJQdUVNeDRrcHlWckMyWWhZNThOZVFNSHRjWXF2MFhicmVUNE54RExLbTZOXzg0eENnV2c40gHMAUFVX3lxTE9OWlZmSjl2OFMzUWE2VDl4bFNjYzIyel9Wc2tVT0lDbzNlYzY4dDVUWjAzVnJ0dDJYWkhaWEI4aDR4N0hSdzBIV2RHTWxMckN2SEd6S1RYUUczQW4wOXNwS2daeTgtZl9MbGJuamxDZnVmdFNTNHNoMmI5WWFkN0hJZ2xsX0ZlZ29faGtVWlE1dTJWU0UwekFEU1FJY1JDZG5YZHhaYVpVSWFIbEdFN1VRb05jX3dKVENsc19zN2prbWZBVkJxRFJvd2l2Mg?oc=5"
   },
   {
    "titulo": "Wall Street abre con números verdes y acciones de tecnológicas se recuperan",
@@ -153,20 +167,6 @@
    "fecha": "2026-12-21",
    "ambito": "Mundo",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMDdEdWd2UDREVmFZSmhXaHk5VTBBaVJDb21LcG5iUGN6M3QyVWtrbDBHNTJMMTk1LVBWSUpEanAtOGhkOUhKTldXb3ZZZzFsU2ljaXIwUEd1cTZ6TmJWRk5iQjhSbWRHbHRwYUJqdTdyQk9yQ3JHZG9NQzI2UEZhZkl5UVM4amI2UGZSSHJNMzJNZnBLUTlrTkd3VkxGTmFIWG4zYnpVYk1FdGhvdnlHMmIxN1J4TlptQnBRWnB1OA?oc=5"
-  },
-  {
-   "titulo": "Wall Street se prepara para el posible regreso del rally de Santa Claus tras tres años de ausencia",
-   "fuente": "Bloomberg Línea",
-   "fecha": "2026-12-21",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZzFqdE1XZkg4R2FQTEZXMkhCUU9tV0FXUS12eU9DNURfV3lVa194R3Y5NWFubERtQWFnVzlVdi0wM3psVDRWZjlJaHFxSzVidDgtdWUtNTczd01tWS01SjR3M0FrRVdwQndPWk1QTmstUEx4TzVuR29BRzE3djVMVFhULTRpMkRWd1N0UEIwaUN1djFTRDJlNXl2RkozdTZOM0Y1bFZvYjRmcVVVLWhZdXBSZTN2YURpX2JGTy1tVnBMekdsbVFnYnJTdlktelNZOEs5NHFn0gHqAUFVX3lxTE9kWXU3TDVBcHJwaV9Maldnenh0d2JHWTlHVFdpcmpoSmZjeEk4cGJjSU5XcmdrUVNJai15ZGgzbHE5MTNCS1k5eXd2V254elYwU2N0ckRGZm9JN05FcVE2SGNzdGdjUjR6bFJFTXFGYkJ1NWtvSWQxa1FaQ1AtRWJoMEJMd2JGVGhjU1FsQS1EeUFJTDNRZTZhc0pLTE9kUm5IVW0yY3dDYUhvVzJCcWFMdHBZRzU5QTdUUjRSLWJ1UGtUbGJobjY1UGdKUVZwT1A2YXRVSXBpX19FTEhvN3NSQUctUWZBU3dWQQ?oc=5"
-  },
-  {
-   "titulo": "¿Seguirá subiendo la tasa de la Fed en los primeros meses de 2027? Esto pronostica el mercado",
-   "fuente": "Bloomberg Línea",
-   "fecha": "2026-12-21",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQT25naTEtS1ktdG5ia08tS3hBckdlWGFEVjJaZzAtWVB5U2NQMEVuTmQyQV9CUEoyS0E0QlhLRUdQQWNweDR3Z0U5ckhWT3h2bWJBQ2g4dVFnVG82UEdGOFdTd2xxbGR0QV9FR21TZWFpRWM4VDF2YTdlcUw4ZmtKYkkydi1COFJfZ2xnMUpxcGhpcGZhaE11TzYyRWhKUElzYjZBeDFXb3dyNVdtc2hSZFZHY0V3VnZ6aUdpXzZFeWxwZWdoRWxDUnphbGLSAeABQVVfeXFMT29tOWRXLWx3WXFZNEVESHVGUGVxSHUwZHFOY3VBc0wyamJmSEpzcHhqdHd1MGpQUmhrSkdSWThiNW1oMG9XNEFtUlAtMG81UVh3SVdEd3dTaWwzRGRaSlFqbnZsVFlPT3BndWhyWTBmZS1LeUQ3b1AtVnVjejJQUkZBbWVYd0ZZOEZRWWJFU3VqRDd3OXpyRm5CVnJnb0Qwa1FXaUdqbzNoSlBheEotWFZTWmdkWkM3aHAzd0NvV2pNNGsyWEdIakdlRVVwSV9fWTFnZXZNRGJuLUNnNHotMFo?oc=5"
   }
  ],
  "tes": {
@@ -517,9 +517,9 @@
   "fuente": "Banco de la República",
   "url": "https://suameca.banrep.gov.co/estadisticas-economicas/informacionSerie/640001/deuda_publica_tasas_cero_cupon_tes",
   "bidask": {
-   "fecha": "2026-12-11",
-   "pesos": 5.96,
-   "uvr": 13.66,
+   "fecha": "2026-12-18",
+   "pesos": 13.23,
+   "uvr": 11.6,
    "url": "https://suameca.banrep.gov.co/estadisticas-economicas/informacionSerie/640002/deuda_publica_bid-ask_spread"
   }
  }
