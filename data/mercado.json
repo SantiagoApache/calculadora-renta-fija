@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21",
+ "actualizado": "2026-12-22",
  "indicadores": [
   {
    "id": "trm",
@@ -26,7 +26,7 @@
    "nombre": "Tasa Fed",
    "valor": 4.125,
    "unidad": "rango",
-   "fecha": "2026-12-21",
+   "fecha": "2026-12-22",
    "detalle": "Rango objetivo de fondos federales",
    "fuente": "FRED (Fed de San Luis)",
    "url": "https://fred.stlouisfed.org/series/DFEDTARU",
@@ -75,98 +75,98 @@
   {
    "id": "usdcop",
    "nombre": "USD/COP spot",
-   "valor": 3433.19,
+   "valor": 3473.04,
    "unidad": "cop",
-   "fecha": "2026-12-21",
-   "detalle": "Precio del dólar en el mercado (último dato); −197,70 frente a la TRM",
+   "fecha": "2026-12-22",
+   "detalle": "Precio del dólar en el mercado (último dato); −157,85 frente a la TRM",
    "fuente": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/COP=X/"
   }
  ],
  "noticias": [
   {
-   "titulo": "Precio del dólar hoy en Colombia: así cerró el 21 de diciembre de 2026 ante la conciliación de la Ley de Rescate y la subida de la tasa de interés",
-   "fuente": "Infobae",
+   "titulo": "¿Subió el dólar en Colombia? Así cerró su jornada de cotización hoy, 22 de diciembre",
+   "fuente": "Revista Semana",
    "fecha": "2026-12-22",
    "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZ0Z6cUo0Ykpzc2hkRXgxeWhRRmJmV1VhSnRqY3JzRGFDVDhTVW9ENjhKOV9TWnc4NlV2UmtXREpDQXVJaHlMbmxwaXRJNUpmOHRPWTFpRXVSUTl0ajZRTGxudFQ0VTYtTFI2UVEtN0I1d1BaWGZSN3JjaXkxOWZJdnNjWTFxQzBpTWNQX09jYS1wa1FUTGJGeEd0aERZYUhmWHZKNlZJTVRIdmNQOExScWNVZlBxYzVnZUHSAdQBQVVfeXFMTkhHdU1pYlQzYVNUdEdOcjlzN2d5bmwtdlVGZWxhd05GQUE1VUhzSHQyc1A0cUxJc1R5NDBLcHdRbWpGWDlyV1pxZE9jUWFkUHRCUUljM19HOTFQaXpWY2lkbXRDNkJHdC1Zenlqbm9DbWJBaUZnOWhab1VrSE5lYVhySjViMU9NaVlmV1pBbTFSa2N3b3pzOUZDcnFTQmZBMkRSeGh3N1JydnVPWHJOei13Z0hwV1Y5QkFLZGx3Tm9PbEpwSXlORUdaVHBIblFPd2VqSTU?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPS0ZVYUxORng1bXJNN1VoRy1ZNUNfZEVuWHhBT093R2NMa3A0U2JsaWRnVHgxMzNxeEZiWUJWQ2VKb1pQZVEzWFZSU2ZKVEJUVUhhVzc4SEhDOU9sQUVocXRvRkgzaE1QcU13Vnc1V3F6eXdBckRSOFR4YlVMSUlSbWJQdmwycWt6NTJnUWJCN3hzc1pXeUp2RExkZjZqbUE1SFdoMk5TYlhOWXY1LUlSdWpYYTF2dkRmeHZQY1ZPU21qTXJlaWpid1JCWW9DYWxFMnprRXJISVo3dmtu0gHiAUFVX3lxTE9sekh5ejZGWTVfUjFhMHBESkMtMFp2QjRsTGNtVzF5QUp2NHhqY0pqTU1maUx3aEhfY3dfV3lXSGRZUWJweDJ3NHEtcVcwODZVN1pQUVp6NjRBQ0xqWHRjNTk3eUcxVEllUmxEdEFwWDlfcmRqWHltT3BpN0FZaGxrUklUNjlYWWsweHB6WFkxZUtMNUNLU1hBUTNNWEFQck1uRjUzTzlES2NvSXJIYU9SVmZBWl9ERjlVdjR3akZ3Y1NaVm1jc2xCYzN1a05pbHozNzNYOVlvQXh5bmFLRGNZOWc?oc=5"
   },
   {
-   "titulo": "Reforma tributaria es una \"cuota inicial\"; MinHacienda anticipa ajuste fiscal con recortes de",
-   "fuente": "Valora Analitik",
-   "fecha": "2026-12-21",
+   "titulo": "Dólar HOY 22 de diciembre 2026 en Colombia: La divisa internacional cae levemente",
+   "fuente": "Caracol Radio",
+   "fecha": "2026-12-22",
    "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPOTVOdFNfbG4zOFY5c2pKckZ2ZkpaYk1mY3lpMl80YVB4SXpzRjJiZFkxVU9QRHhnSWoyTTQxc1J5OUszMmRuVTJFSFU0Z01aWC1OMnUxQU0ycWU5VmtOdTBaand4YUZ6VzJRZFA3a2pXVklqVGkydEpEQXdBRzEyTmI2WjMxVFdlS3RyM1FOZkhlc0JJdHZOS0VkUktoVnJuc0kxY0tCczBiTXZHOFk5YmJzZ1RiSHd1aFhKMWUzUmdkbDBmYXpwRG5IT25SbVNINVh4dF9ZRDMzR0JaZGpjLWVYONIB6AFBVV95cUxOcV81MVBqaGk4d2JRbnh1cW80d2FsaWZlaWtldDRsUHlZY0ZIeXhuTWg5Q3ZKM0lJcTlkZE9KLWxuUE1CUTVBeHpfREZ0aTlPYVI4WF9tZXphNElKMEI0YVNqaXRnWVV1N3E2NDBidUQtN1pSdzJLcTFTalJkR3p1bG9DT1lVWW1TbUZjUlNsbnllaWtTSW5KdW91ZE1NY3ZGOVdjS01wRDk4QXA1OXBjY3Vwdk1XQVJMa2wwUVRrTEV4a2dRNjVzeEdGSVB1NVFKS2ZzMUd3Rm9HSE9SSzhCYW5rNTlQUVJJ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcm5WYi11QUhYaDNVQW8zbWZ5cnd0OW1hUmFJTTk3M3V4RUN5X3JnNjMzOVFDb194Y1JvVTVONTVLV2JUcFVTX2xWaTNCd0hxejRqTHdDNHExNklXbDF3U0pTbW5neU5aTEVJd1h4VVl2SkstZDR6OU9GM1BVSF9Cenp4MlZrYl95eE5PYjRtM2h1V1diM25pUFgtYjJmUjdBbFVLd3pZYzdzazJfZDZ0VjlWWHBBd9IBygFBVV95cUxOaVZmTE84TEZ5XzcxeDU3QlQxTktPSURMMkhRWjd3WkowU2Vtbm9abFh4eXYtYS1mb3k5Q3hSazQwaVN1WWg4dUtxblZZNUVWd041ZGRnNFRvb2szd051eG01RGwyZDRLcGZ1VTh6VE5wcnZzVmlwVmdUam40TXdkaE91THlGaE9CQVcxNklvQkxMRzN5Mno1Wk5TRGlyeXJITWxaLTZqczlMTzY1Mi1Qa0JWU0pDYUZ0VDVGSGNWVFFtOTl2UWlUY0l3?oc=5"
   },
   {
-   "titulo": "Golpe de la Ley de Rescate arranca en enero con IVA de 19% a compras en línea y celulares | El Colombiano",
+   "titulo": "Dólar abrió este martes al alza en Colombia: llegó a $3.455 y estos son los factores que lo mueven | El Colombiano",
    "fuente": "El Colombiano",
-   "fecha": "2026-12-21",
+   "fecha": "2026-12-22",
    "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSXdnekFPak13MjIyRkdMZTVsdFFQX01EQm9SNXRlMF9RVUhwVjB6ejZvZ0lVeHVKcVdaeWtvei1iTTMzRjhfM2lFbzhXMnNmUmhjNzFLZXd2U0pjUHFobXdSdVFxVnpaTUstQ0dTOEFOYlBOOUozbk1SQlJoYU9Dd1NYcWVVMlZKb2E3R0NzOV91akpjMkJRaVNrVTJiejjSAaQBQVVfeXFMTmRXaHc3UXRHVUh6YVR4Ykw4c0xPWlJFVHNreU5Lbnp4aGpLM05xSHdqcE5QOGtPU2Jyajc0bmcxS2RocjJvYkt6WFlSUHhUZHZlMVhyeVJyTTRkQUE3LXBaLVpnclhWYW50ZmhlSnZxOUpGaTFVVzNBTkt0eWMyN0FvMzRXNzFaQVM5MHB4WXpUclB2OF9tUWZZZlRvUzFLMG5vUlU?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaDRGaXd4YV8wbENEOTNEMkp5S1RsS2NkRXZNRi1JVGY5blhQRDlXaW9zT1lzVDkwcjhydDJKZTFxLVVHRTBxcEJoN09iQl9qMGxGVzM4b2J1VVNVakVmVHhDV3Y1UVdZcXRQZG13VGRVYTFRbFZBOEZPZ0p2MlBUZm8wZ1hhWXpybU5tdjZDejJ6S1VQYTE2TFdCbG9rVi1kNE9aRk1pLWHSAa4BQVVfeXFMUENydVlLNGN3T2dTSlM1NE4wTE1Zc0luWnBRQ3E3YlB6VFFCTVJIUU1fRFJpZkdvTDRxTUtrTlh5OVZsTlJENmM3LTVucFNCbXVuemRiaThDVEhkSU5sQ0JFOExINjBUcHFRVmpxUE9Gb29QYlVuZC11ak03cEwzVXdsLTZESEE2U0c4YUFJaTc1dG8wWS1NUHBtcUM3V1Q2bnRSVUx5ekFxZGh0cFRR?oc=5"
   },
   {
-   "titulo": "¿A cuánto cerrará el dólar el 2026? Estas son las cuatro fuerzas que definirán su precio en Colombia",
-   "fuente": "El Tiempo",
-   "fecha": "2026-12-21",
+   "titulo": "Dólar en Colombia arranca al alza a la espera de efectos de la reforma tributaria y decisiones de bancos",
+   "fuente": "Valora Analitik",
+   "fecha": "2026-12-22",
    "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPcXBITmlOdUdlR2hJaktIZmdsLU4ycG5PVHJCQmJQVloxZ3VvWXh0c0NDbWozazZHMVN3MWJPWEE2UGQ1ZnBhVkRFd2JxeElhRU1oMHNYekVOQjF2aDVNRzQ4SFg4bF9uS3BhYUxMX3pPMkQ1cV84aF9lUllza0E1MV9zMXl5dnVuNFp0d2k0WGRoM0VoeTBHeS1WYXFEcl84bVg5OS1YbkhuOS1Bc2tiVWRjU2JCbmwzclFlbkNtNHdSaWhGZnlLcnFBVXZUcldCanhwMTBjZDVuQnJwWlk3R1c1MNIB6AFBVV95cUxNSC1XWFNWWUxMWTVVZF9BY1BtM3BuVWUwLWZsbTdCSE9kNWcwZXNPMW9Cd3loV05YX016REdNcE95X2NicFh2UXZDY0pCYUZDZmV6NUwwa2E4cFR2SzhlVGZ0TEtIX1AtVHk3SDFHS3lZUEQ5Y3BZOXhMeHF3c0JjalIyOTZ4SUxNNXRaQUp1bU41MDdlZnAxX2FpcGVKOXRyRzU2dHhXM3J0X091emw0Z182ald6UGR1c3dtM1gxVjVQRGNpTHZPVXlkeHBCdl94aWRnZE4yakxKQS1zREthMkNVOVVLVldZ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPM2FPMkVUZzZ0TjFhcFZ6WmEwUWd4d3VqalQxWVJzd1NORllWUDNiLVZ5NlpSbnV1ZERkRzR1ajB5MEEtRm9IN2pITVBZd3JLOHU5ZWJJdVU1azZDVFlpVmo3XzJkNE05Q1pKVUxNMUxNYk9Sb3NIMjJTeFozX1Z1T3E2aFN3QlJtdXozSmo3NFFYaUpsTnE0dTRsTzZkRjVIZVpQNVVFSFZLN3VuN0l0TGpzOWhFWE5lR1I4Tnl5NElhYzN4dEplbVNhOWdfVlBwaFhOOFVna1ZVSEd5UVdz0gHkAUFVX3lxTE16YkhmM0pRYTNGQlJNRVIzMDhxb0p4MG5UNmQ0S043bGRhbEFFYjF5Qi1YSTBxMzZuVzZpYXlKS1o5NVNJTE82ZHRuUk11VFVGd3BVUUFOeHg0dldueUNqUU4yRE0tYWZPU21EckpvclIyTHJFRUtZVmZkeHZZQzM3NnZzcEdiTGpJeXVRWF8yeVRKdWFiU294ZkVKUXJvamZ2MXlIRi1RSFJtaHdvdC1ZaWR1WGNYMGV3QUlQZnEyRkVSR29GbDM5OWhWYVFaMmFMMTdFWm96RlpmSUVxdzRmTVdNTw?oc=5"
   },
   {
-   "titulo": "Ley de Rescate no salvaría las finanzas de Colombia y el país necesitaría nuevas reformas",
-   "fuente": "Bloomberg Línea",
-   "fecha": "2026-12-21",
+   "titulo": "Dólar en Colombia da un giro a pocos días de Navidad: así abrió este 22 de diciembre",
+   "fuente": "Noticias RCN",
+   "fecha": "2026-12-22",
    "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVGg3Ti00QzJkMHUzZlRXQXROYlczNTF2NDdYMEN4RVdvMmxySHI4OF91NVFNcUVSdnFYQ01vV3Yzc0k2MXdPck1Ob2hNaVVldDlBNllscFVhQi1Ba3RlRzFkSUJGUDlnZUd2UHMtRF9wV0ZZTmZXZkx1V3M2bEZlYk9wRkVmUG5XTnNSWS1NRmRwUXRDVzZJZmpNS0JJSXgxN0NodERNRU5UeTgyLWdrSVNlWVY1TnRiMmdGMDdJUDB1dWwxRm9OZXNQUkNXWnZRRUFKeHg5WE9oMnpy0gHwAUFVX3lxTE1pOWJHc2pHRTlQVllFbmRZaHpzVWRLSjBmZGpTWS1Hd00zX0Q5LXNjSjQ0LVl5TklpUEloXzhycjVXMUtZWV83SHlRT1JmZ1hFSXFtTGl5Q0RJeFpXTE9KXzJFb0ZJMWJ6QzlhazZJMDFOTWJ5MmVYMEV0eHZMdWROOTZFQUxBTzlITldFWUpGWVd4ai1vajI3VnMwSlVDM3FWNkdiR3VUTVdNZ0w5R1gxVmRvTDFhSXc5YTI2MXdpQ2NGWEJCaDJTWERkM2NUSXlkTmtNWG8tNHhtRGN0UXFUN0M4ZkZCdlJ1MUdJSThJMQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUHEtSEthXzRiekpvTHdscVA2U18xU0hjZkc4N24tT3JFeGxmRk5NT2QxeWNLUXhDcEdmbFRYbW1DalBJbVY0WDU1ZmxNcDBHNm0zUUxLNVgxSUxIYTlUNU42WWZKalZ2OHRFRGpSTFl2RWdacWtEaEM3b3BXZVRfUURTdjgyX2duRjRicjZwNkZJOFXSAZMBQVVfeXFMTmx0LWlMSXZBbkFNdDhUMnJ1bHdtUGI4NWc0R2VWS0hNS3Z6OXlsN0w0M1YtVDlidV9xRExDWU5QWGk2YmloWFVKeU85Smo5T1FVS1Y0Q3RZMGZQckw1YTRqTGY1TnNsWWNkNTBaRFl2LXoySlhJX2NYTzV5dmF3elBlWFVINWxSR19ZcE1vb2VYNmhj?oc=5"
   },
   {
-   "titulo": "Euro hoy en Colombia: cotización de cierre del 21 de diciembre",
+   "titulo": "Dicen cómo cerrará el dólar en 2026: hay cuatro aspectos que definirá el precio en Colombia",
+   "fuente": "Pulzo",
+   "fecha": "2026-12-22",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSmV3SEJGbl9udF91dmh1SWo5U0xWMUllNnRYN2Nud3NCTW40RDVVVW44Z0syckZkZ3ZXV1FFSFFGMkh5LTVPZE1teXJjRlJBRXpiRXZTNWNBdkJtQnkyQm9PNGJ2ZmVHNWttb09hMy14SDdQM1ZEOGZ2OE9rOUJjTlYwTWNKR0hoc0RZUlYzSUI3MXVzWnF1ZUtUc9IBoAFBVV95cUxPSDhDcUFPRTZRZ2ZQSU1UT1NWRDhQMlJWUWQ4OFdtYmh3UWNxVVA1RFh5SXRMQmIwaFdneFZvVFVveXVSS0twdGpUQnZoODItMktuXzZKejc3bUZPODVDQm9MXzdKOWhVN2hfNEt5dExZbHhlWTJBdXdtRDhLamFWZ0dGZ0hHR0UxcEJZTTJHejY4ei1LMzlRT0w1Nkt1SGNW?oc=5"
+  },
+  {
+   "titulo": "La Bolsa española sube un 0,84 % hasta los 19.300 puntos, frente a la caída de Wall Street",
    "fuente": "Infobae",
-   "fecha": "2026-12-21",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUk4wRVRETWNXQ2dCOGR1WGJCZVd3ZkRDSDNLbzgxc3R1OFpsbWF0R2pOUTNNRlpwc3pSdFl1QlM3UXpyUF9KZ0pvNC1DSy1OamRNNl90UG5DMmJEbkhJUDF1SFUteFVvdnFKcmZKOXpybHdqZDdFbmM2Rm5VNVFLMXpKQ2pUUUpPRU03c043VGlYbnAtdFZHa25MazhjeW5nVlJWWHNneGtOUdIBxAFBVV95cUxNdXZQZjVtTW02TmV5VlhlNGxkTm9QU2xlZ256MmVpNlNhX2ZjU2p0XzlsQmhrX1RXSlYycE9HMnVucUVFbjVYS3hoZ0hVWHh2WFIwSS02SFd0dnVBc0NPUlBGdnFUOEJFdjNyNTBOajZsNWR5NXVjdVVjV2FDNXZxU2g2SEVxcUxJcVRrdGNJVGFnLXJLUUZ4QldyNHBCWU81cF9XR2RiWERpczRPQmkxS09LTXFVeVhpRmltODJub25iTWFC?oc=5"
-  },
-  {
-   "titulo": "Wall Street extiende su repunte por cuarta sesión consecutiva pese a la debilidad de los semiconductores",
-   "fuente": "Infobae",
-   "fecha": "2026-12-21",
+   "fecha": "2026-12-22",
    "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNVFY4ZUktVHA3MUZRUkpPeXlOQm5uRVg3Z2xQcWhxYVVSb0l0WWFiNjFoZy1OcWduSktyeWE0dlcxV2JnamlmcXMtb0tZcWlOWm9ETFVaVE1NTTZyY0lmVEJmS2Y5cXpVcDQ1eWJLd2FQT3V2ZDRBMTdTaGtpNWdRdHpFaElPUk15QWNmckU1QTJ6LXE0eFp3S2VPMlhuaWxCc2dWWlFBVExvT19tYjNadV9uTnhZMjFmNkk2Y0NZSnhBdlAyMy1tUnFBbzlodURUSWFqbkwwa3NJRk5QeGtiTU1tbGtvelJtUHY40gGGAkFVX3lxTFBTLV9JOWVFaVZTSmJWQUpGOHJmMlZZbXVUUk9HY1lVVlNWcGd0dlM3Nm12aERGRTJnRUEzTzE5dTBwLVQzLTZESVZpbThvV0JnSFQzMkcwSzZNT0lLa0psZk5aM3JwYlB1RUhzR1FHSWMxa0VFQXg4bHRZekMyRGRIN0U4aFNfa2lTUXZLek1YYmxDRi1zTXV6cXVUVEhUYWk2akVEZFNkdzBYZjZlekI1N0N5WFNndGFTTkN2a1YweVM0Z3hIYmhMb3A1aHM1bV9fNXlReTl2NFFMNjdBY3FXLXVMRWl6a0IxTDhsRTllcmwtVVhWODNTbWI3QjFmX01OQllONkE?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMVZSTDA0cG8za2ZYWURwLVZSRUJZOUN4NVZnT3dYTlNOTXMzTFdMMTJFcVJQYjZBa2llNGlsTjRwVC1Va1lwRlR5T0VURkNqTlQtZXNhWUl4cWh5V05IUGxnVUk4MzBSTWpZdDl1RWwxdmgwNUkyTGN1amZGU1BxNFlRTDllMFNRWFpBSHVjR0hkUU05R2NsTExrTDRtY1BIY2IyVC1qOWpmeFlzZTJReXZnd2ZJRzg4Z09rejBxQWVYZXhENGRabEhsczVRS0RDTE9V0gHuAUFVX3lxTE5rSEp3eEoxSS1KTlFFTkpYZDV5ckg2My10THE3dlVnOHJYOG1HTTh4ZzkyM0s0SDU5RFExdDR1UnhwR3JlV01QU1docWtGU3NHbTAtRDF5ZE1PZUVzNGxmYTB1SjhmRFp5NmRvOXBSM0FHbHlNUDJzcXlhVlgzdGdZQVhYM1lweWZjUEp0RWtDNC1udmw3eDJZaHVWTGN2R1pfalBzM2ttNVVZRHlVOS16bXZnMm13ZzFqX09seW82UnNlTHYtbmp3U0VHMjNyX0xBR0VqWW14VUNlY0liaGZMYkd3ck5Pbnp3V3pSVEE?oc=5"
   },
   {
-   "titulo": "Wall Street suma cuatro días al alza de la mano de Alphabet: S&P 500 sube 0.66%, Nasdaq 0.52% y Dow Jones 225 puntos",
-   "fuente": "El Tiempo Latino",
-   "fecha": "2026-12-21",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQaUFQS3JhdDh4UEpObmtGY3A4T0JNaVJnamFhcmRKMnFlYng4ZlZnSzdLRDRrdk80S3ZudDZMTlgxbTVzajJJNlcwcnpKMndsamNZZlp6RF9XNW54c3lreXhqcDVzYnpYUWRKbHNmTjRvZzBMbEkza0g1ekFSZk9pUXJzdHBtdjdidzl1bU9FalRReVBtS0l3UzluSHhRZ3ZLUlFsSjJ0ZkdEOG1jczBXdHhCX3Q3VmEyRzFmLWR4RDI5b2owSXlOWXpGRkZXLXppNlhCNmNZSE16QUhsOE9Day15RTNrOVhVZUJDal82ZFlydw?oc=5"
-  },
-  {
-   "titulo": "Precio del petróleo sube ligeramente por la continuidad de los ataques en Medio Oriente",
-   "fuente": "El Economista",
-   "fecha": "2026-12-21",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUWxDanlHdDRIVmxhNVl4RUZna1VuMHBscTJha2xWVklJbUU2WU1SMkhTdlVESGM0ZnBNbmJVelJCMm5IWklGXzNFcmF0R0pPeFgyRHpyOGFYczZZUWdMSFBDN1N5WGlNUEk4a3g3Y1FUeEVRdzJiSnp4akp1VmVXeHdoeU5pSDFUUEhIQ2FyeWRabWJQdUVNeDRrcHlWckMyWWhZNThOZVFNSHRjWXF2MFhicmVUNE54RExLbTZOXzg0eENnV2c40gHMAUFVX3lxTE9OWlZmSjl2OFMzUWE2VDl4bFNjYzIyel9Wc2tVT0lDbzNlYzY4dDVUWjAzVnJ0dDJYWkhaWEI4aDR4N0hSdzBIV2RHTWxMckN2SEd6S1RYUUczQW4wOXNwS2daeTgtZl9MbGJuamxDZnVmdFNTNHNoMmI5WWFkN0hJZ2xsX0ZlZ29faGtVWlE1dTJWU0UwekFEU1FJY1JDZG5YZHhaYVpVSWFIbEdFN1VRb05jX3dKVENsc19zN2prbWZBVkJxRFJvd2l2Mg?oc=5"
-  },
-  {
-   "titulo": "Wall Street abre con números verdes y acciones de tecnológicas se recuperan",
-   "fuente": "El Financiero",
-   "fecha": "2026-12-21",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSWIyVDE0emZIdzFBWnYzeWkxZTl5cnhoM3MtWXh3enNHWm1iSF90ZnJMY1o3UC1IbW1WNnpJeWpXd2JoQWZPc1JyZlFHRnZLQ2NMQ2pOVlhQNkZkLTJlcVZ5VFV4eDBOVGZEb1Z2QjYzY1pCWXNqWkFrU2lkUGQwLXItS2N3UXliRURUcDJ2eXhIX1Q4Y1Z6S2lqQjA?oc=5"
-  },
-  {
-   "titulo": "Operadores de bonos de EE.UU. se preparan para un enero clave para los rendimientos",
+   "titulo": "¿Una burbuja en Wall Street? El riesgo puede estar en las ganancias y no en los precios",
    "fuente": "Bloomberg Línea",
-   "fecha": "2026-12-21",
+   "fecha": "2026-12-22",
    "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVlgxN1JlaFV4YVk0UGpqY3BjN0FheFgtQjJsenhaS21yTzlLemRIOFpNQmk3OVBFeE14M05fSUE3aGFYSmVPVGF1LU5KSGZ5MTNWY2p4anR4TnJyTndBeTV0cWlKVm5zdk1IQU5zQmUzRmd5ZllQRTlLN2t6SHpIN0p2LVljNTM5UFBDTGpGUUZGaW1MWWlORTBXTkZjbHRUMDliWEd3WFAyQnFQa0RvRmUwOVl2Rzdaak1hYjNhMNIB0wFBVV95cUxPTmRpeE81YXA3YTRkZG8tM2FhUmF3NWdSRUtjQXRzYl9QanVTMjRfNU1Eb3lHNE0zQWpTM2hJNl9TZXJKSEVVbkltXzN6N2dmMTR2RjlOVDhpZlVycnFEOTRGVTdaUnBUOG53QnU2MFZ3eVpGeXpNRFRIVWZGM3BqQ2dfTXA5ZWItV0lHRlZFd2ZRcVE4NDYxcXVLY0NOMDhaQkhjRXY1YlJ1b0xpZVUyem9EczBRN1lQdW13TUp1cDRrQUlqVDB5cE1rUEhDWjlGd2tj?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZ3lncHI3ODZXTWpJTU9SWVM2OVBWYXZIektPOHRyeU5UTDFyclNXS1hVWEsyZFNoZUNZOFY1dzZIS1RWQ1NjMl9BUDQzTFM3bjVQVnJ6dXdTSzJQUnJidE5pamlwLXpfdzZPWEVKMkdFckdyQnloOURtOEk1ZllHOEhrNHBvWGtWc2dsTlhYREg2QTg1VnV3ZHh6RUZJYW9kVmd4OEp3TTNxRGRPZWctV1E4cWc2Q0s5cUpoYjhrbWFpaGo00gHYAUFVX3lxTE1yZWZpc1F4WnBtWWpuLXZ3NFlWeDE4aWZnNlAwYWFRQU1kWGFkU3M1UDRrM2ZQcTE2MllVdGdrbl9leWJJcGNmbWs0RVI1RkNwNldESEQ0UUZKb1lZdUEzYXpZWS14VGdFVUdFSjNEdERQVVlNVk52OXZvakJVZUVEOV9tZ2xCZTRrdDBsU1d1TFJxc203M3prVE9iajY3d2VrREdSQnJWRnVQT2k1YnUzVms1dWRUdFBNZkJrVlBVTTNFdWZqdkJfYTItVjVoaElSY3p1YURFaQ?oc=5"
   },
   {
-   "titulo": "Petróleo opera estable ante cautela que reina por la situación en Oriente Medio",
+   "titulo": "Wall Street abre con bajas de más de 1% por nuevas restricciones a las exportaciones de chips",
    "fuente": "El Economista",
-   "fecha": "2026-12-21",
+   "fecha": "2026-12-22",
    "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMDdEdWd2UDREVmFZSmhXaHk5VTBBaVJDb21LcG5iUGN6M3QyVWtrbDBHNTJMMTk1LVBWSUpEanAtOGhkOUhKTldXb3ZZZzFsU2ljaXIwUEd1cTZ6TmJWRk5iQjhSbWRHbHRwYUJqdTdyQk9yQ3JHZG9NQzI2UEZhZkl5UVM4amI2UGZSSHJNMzJNZnBLUTlrTkd3VkxGTmFIWG4zYnpVYk1FdGhvdnlHMmIxN1J4TlptQnBRWnB1OA?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTmVXNThFUHZ6Mk9ubzNySW1RYXZUZFp6WlQxelZmVFJNZXVUeUI2QzJsWTFIcmlNd3R6MlNRWVNWTUI2UDVJODY5RUE2S1M5WFRYNHNEYkJKbTUzM203dDNsUXNMTU9VTTdhQWdUSXM5R2hPdVdiOEdHOEJ5cFhNa2djYnZ1aUc4a2FoZUNOb095dHlEQzY3UmRTZ0xrTHR2QTVNRFJfWFZlVm5qZE96bVJmYnFmX0FlakVfVVJjMF8wYVNlNHfSAcsBQVVfeXFMT3YtUEVCeGFJYkppZjNkcWNvbFNTZGhKSXdnLWhDUURXS0QtcnI5NXZ1WXA5Z1J0ODdnRkVGYnF3Yk1fUGlYY2N5UjJKMWIyQWpSd0ZLLV9taWRQRE9RRmpUSmh4OFFfTjEyMTVYZmxCblhfYXF0Z24zQk5vbTFoT0NubWZ6X01fdUQwV3VzMlhEVmlMSEhURzV5VG9uQk02aFB3bjdMRXQzU3RYQ2VYWVNnN29Sdi1HZXVWcUNmN00yTkUwTkFvQ2R2aUk?oc=5"
+  },
+  {
+   "titulo": "Petróleo sube 1%, riesgos del transporte marítimo compensan alza de oferta en Oriente Medio",
+   "fuente": "El Economista",
+   "fecha": "2026-12-22",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQOEF4QUc1M1EzRU8xa29IMXR1OV9RY1IybDVTX0FQVm9Cb1RyaUxKYTZ4bG8xbVg3TUNTY05SR1hfRjlhZ1N6OHdqUDZkMmdadWV2Ynh5eEhiT2ZvNG1lRGtpMnRYckZyS1FhbjBKbk9qSjlLb3pZeDd1bVhYajVUUnpjaGgyREVjbTE1RmMySDhqUllhaFNFMEtMY2taNEhxMkZ3UDhZZ1NrMnZzdGhhR1NQM3ZmS2E4eHZsbWtaTnd1WTlIUkM1MUNsc0d0M19qeHJYand4S2vSAd4BQVVfeXFMTlJUN1VIbWJReU9CaU40WktlTVFjSUJadkVKUDJRanI3U3NoRC1Zb3RydWxZdXM3SGViNHhnNjgxRG1CaEZQYWJiREZNZ250Q2ZlZkpmT09SNTJRRm1YTUUtc3JlOGVyTEoxS1M0RmtVb1RoRGs2RldyRVN3c004WERJQ3RVTENmSUlYN3cwb25EU0hPenl4LTNXTUxjNHZWQVIzX1EzWU95MXZha3F3eHA5X0tOcFZDVXRXblBrZkl3S0NPbWV2cEhkbnFSRkYtN3pDR2lfWFJYNTVWZDRB?oc=5"
+  },
+  {
+   "titulo": "Precio del crudo subió en la jornada por ataques",
+   "fuente": "El Economista",
+   "fecha": "2026-12-22",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWDRDM0dJTURJY2l3ZEZGSHpMM2RYTERhY1NCWDJwbTJaTUx3a29VSzYxSEhxNndjeG5TTlVxMURqRDRjclFzZ1JRbkgxUmhXU0pzV0MwTThHRFhjSmJYNTN5aEhsWlVDWnZISHFkX2tTWGUzUnJ0WVVlQzRFcXJzdEtlNkxfWE1xMVFpVnltc1ZwNEZIc3NVVTZYOG_SAaIBQVVfeXFMUEN4NlF5U3VIdEhSWW05bU5sSUQ4dmI2V0lGTlhQQm1rOGNoOVVTZjRfVWswMV9CMXhPT3JPYlo0TGZqWmNJWVhFQ3NMUURoRlpReVRIa0lCQlpOZjFwU1FLOHloRWp1TUJ3VVNDNERLQzNjYUxvZ0VsUnVtQzM3OEVPb3QzbFJvU2lERWNDRDFTOWcyNFg0SXpCZy05Y3N4bTlR?oc=5"
+  },
+  {
+   "titulo": "Wall Street avanzó en el primer día de la semana",
+   "fuente": "El Economista",
+   "fecha": "2026-12-22",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUy1Pb1BDdzhmUWgyMVVnUTBFQUVUY0h4czJ0MUdadUFZTkUtY3NaOHA4SjhBUm1neVBtWEtQSFlCZW5Na0hQbFdONmpzeldFV2tyeC1CYnZLVFJsaUVkemdFVEY3cUFhUWd3YzVteEZ0MUZ0ZnpYLTZ1MzhNb2pCS1g4a3JMLXppLTNZeXBWaWdtX2l5elR1MmUydHVrQUnSAaQBQVVfeXFMUGdCRDk2eG0wREdZdTZBSTU4LVpCS2dGYUlFR3VKcVhYamUwN2RiaVQzclpoYkZGOUk2MmdfWGxJcVhYeEVKaUVKZFRCSW5jalpKVF9VYjEzOWtYN3V3b3lnaDRJeDc1XzFTMlNIUVNzWTVBeDk2cHlma3J4V1VhTC1JSUI5QkNzZ1RUZFFuTGoyb1h5QUJRMjVmeXowNGN6QnQ2akE?oc=5"
   }
  ],
  "tes": {
