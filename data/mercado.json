@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22",
+ "actualizado": "2026-12-23",
  "indicadores": [
   {
    "id": "trm",
@@ -26,7 +26,7 @@
    "nombre": "Tasa Fed",
    "valor": 4.125,
    "unidad": "rango",
-   "fecha": "2026-12-22",
+   "fecha": "2026-12-23",
    "detalle": "Rango objetivo de fondos federales",
    "fuente": "FRED (Fed de San Luis)",
    "url": "https://fred.stlouisfed.org/series/DFEDTARU",
@@ -75,98 +75,98 @@
   {
    "id": "usdcop",
    "nombre": "USD/COP spot",
-   "valor": 3466.73,
+   "valor": 3411.61,
    "unidad": "cop",
-   "fecha": "2026-12-22",
-   "detalle": "Precio del dólar en el mercado (último dato); −164,16 frente a la TRM",
+   "fecha": "2026-12-23",
+   "detalle": "Precio del dólar en el mercado (último dato); −219,28 frente a la TRM",
    "fuente": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/COP=X/"
   }
  ],
  "noticias": [
   {
-   "titulo": "Codirector Villamizar: “Me preocupa que nos acostumbremos a incumplir la meta de inflación\"",
-   "fuente": "Valora Analitik",
+   "titulo": "Dólar repuntó en Colombia antes de Navidad: así se cotiza este 23 de diciembre",
+   "fuente": "Noticias RCN",
    "fecha": "2026-12-23",
    "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMnNsYm1hX3VaUWp1ZGx4NDFmdWlzMGZmcnpKYWoyZXVtaVNIR3EzUGlzbUwxd0hrWlZZWVJfUFB6WWJWcEdZOFpaSW5aY1E0SndKUHBOeWxqX21XZEgtSlp1Zm9DNmJaUlpwbGNhM3BIc21yLVc4S0VkT05tNGpGNndzVldRa1NUd2s0dmd0S2cxWXZHeUZ2NFFIUzBKZG5aTE5yRGRuSUo0UFBCMjJfR2hrOUhwbXVCZmhWMtIBwgFBVV95cUxPYjJlMkplWTZqcUlFYWRva2VXbjZHaldkZXd4RGN3a2Ewdk4zM3M0TGZmMlVXemJCMWNLOWNKV3FBenZpa3ZUZXRwTk1wdGVvc0VldTVkV1ZDTS1WRnFSbklWNXREbHVLc3RKUUFIaTk3ZmFyZ1N5TlBERi1LRHpPX3g4WWxodmdQVm5VcVhIckxKWk9FZ0FtWTV5clVieGppN2ZsWG9ZRVF3TUVILUhiRjZBTGVPVmhjaWlCZHA1M0todw?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMXFSYWpQUzV1M0dlODkxdGl3NDRKUEw5MnJ5Ui1McnZmcnJfT1RfWXJfSUlaZERxRHpVdnlyN0hLMVpmOTJyZW9vVEw2UjNSSWN5OE5WeW96NXBpZHdORElnaDY1RXBmYi1tbjViM0hOVFFNZ1pyNTJ6MGZMa19VMWFXb2djdWl5R256N3AzMnY4MF96b0pjctIBmAFBVV95cUxPUWM1a3ZhcHRVT1pTWnZmYTNPaThQNnFtNGNpRjR4Slk3STNVemR5MmxuTlV1Tk8tYWVDYXlyUWpZUFd3Z0VSQ1M3Ukx2eWNRX0ZWd3pvVEYyVXd1UWlUdUIwS1Z4WmJVN2FnUGxxTDlUMGN3a0ZRMU9pWFlLMm5oWU5zbnYydW9nOHR1T2NybkJaRGpfV0dYMg?oc=5"
   },
   {
-   "titulo": "Proyecciones 2027: analistas prevén un crecimiento inferior al 2,5%, reducción de tasas de interés y de inflación",
-   "fuente": "Portafolio.co",
-   "fecha": "2026-12-22",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRDhDVGdwWUNsUlRPN1pGVkhKbHlaYkl1bXZ6VmhEMF8tZ1NCal94Zk83ZEppcERXZjBkVXhBeUdxSloxWkQxakR5ZmFUSThlSERkUlMzOFhMZ3hDcUQwZkxwNjhXQk1aU3lrajZqaFd1UWlsM3ZsbmtMc2YweGJoNW92MUxheXZhdGVFbGNkSG9lenduQ0hzLUttRFVSQlVLajFzaVV5T0JDanpaY3RaQzUxZnNqODZSZDl1OGZzbWRBQzMybGtabFBlNmV1SUstalMxZ3lJNXpfNVFGeFBwVy1TcEhNMVnSAewBQVVfeXFMTzU5ZzhNR18xYUFrRGl5MFh3MFVvV3RjX0VuREJvWGc4b0tjclU5SXZWU0dZV0txQ3ZCOXppaHNiZGdkTmlhaHFiT2dseEJ4dzI5RGItZTI3aEROY2VoSk1feXJYcTF0UURHYlNFMmJqUXdsczRWYnJOZkJVZUhuTndkcktzX2NWcGVxcERjUFFWU3B1TVlqY2ZndTdGZkFVaDQ0TEkteFNuZzUtZHp3Z09RNFdlNHJpWWdLTlNOS21Uc2RESTgwaUE4aUp6MmoydlpGalpYNFFuYXJhZkxWcHJyQTlUSDF0YVItUDg?oc=5"
-  },
-  {
-   "titulo": "Ganar más de tres salarios mínimos sería muy difícil con la Ley de Rescate del Gobierno De la Espriella, según experto: “Nos vamos a seguir estancando”",
-   "fuente": "Infobae",
-   "fecha": "2026-12-22",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPYUpKeEV1T3RnRGFjaHdQNm1SUzVwdVFFTG00OUwwaXI0YXFGT0F6cVF4aDh5eWViSXRtQkZYbWpWM2pIVDZJSjRfb2NjWXJLNGVNN2o3NXp6dmdPOGZYV3Y4a01KOGNWUDZrNVdPMnBuVDZDVjdLbVlla2pUMEdRelNJeUZ4NXRqX0xFNXRwWV9WREhaYXNCWGo0b0FFbTd6bXRMbUF1TUF3SXItREYtS19wRHNudGNnRlFYczBRTE1sZ3pWTkx4RTEyRWp3ZHNOeEtmc0ZNbFVpZUZOSkFYX2g2aUJuT3U5a3NxcXJpSnBMejJ2WjlJbW5jT2FaanJsR0IzU2ZmWWxCSTdZeEpPT2JtaDFuQVdTZVp4ZNIBtwJBVV95cUxQaTl5NzJibk9GWEhtR1R4ZWFCRzJ2b0laTHRZSkNyOU04blBvU2dVZUhfQ1RFTGM5QVFhLWV3alZpU3pNWno0ZWhwc1JnaExTbFM3SWFpMDVvVWFORjRmYjFxcGROSUdzN0UtYlhFcHh3Z3JFOXNkNGZKcmNaNlRpbmpLcWxySkpqTWxMVTRPMF9ZNXNQdG1VT3d0MzhkWkdtWmtVYm00RWNYU3RjZE83OFc2LV9MV3BCWWhxak5jVFJiSE05RlphalkzbDJOemtJVTVMZFdjYWNrX3RTVWNCYmFqclFUc193djlkdmtfSlJSSXF4NWtiVFVISFdEam96WUNKMWNlOWhUV3JmRTRmM3VFLUxRMFR2SFFNTmkxLXpscV92Tm8wN3dfbDkydUlsLXpfb1puOA?oc=5"
-  },
-  {
-   "titulo": "Reforma tributaria no bastará: Colombia necesitará nuevo ajuste fiscal en 2028, según analistas",
-   "fuente": "Valora Analitik",
-   "fecha": "2026-12-22",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdlJSdWtJZXJBdFZWc3EwWkFHY2xGd29seVljRHRRLXRPQmJ6WThsaUNVU29NNnMtemNkQ0J5NFJtejZTcFRKR3FzYm5mM2xwZWE1c0tVemFHRHh5amQxOHZxMlRSOGtvTlh3c2lGcVZjOXg0VW91U2xILU45TFN0cnBDSnNwZXk0TFFvMGNHZXBObVdwQ2I3WjQ0QXFDLUdERVJKbXlsX1BRSmFTVDdTUkxEX25NRkE0VHdpZDJOTXUtTknSAcgBQVVfeXFMTUZ1ZUptdnRTUzdEZFREMW9QQXlacjczNXIwT3lLcnpkU2d5ZUdiUFZKZmZMRUZFU2hKU0xJNnNjX2twWXY1WkYtRDd1M0VQaDNvdzZDSGttMjdoQ0ZQT09UQTlaU21qWWJtMG5faDNJUWZZYllDNmdzaUN2eF9pRVowa2lqemFqdldSVTkxeU94T0lzV3BLdHdCRGRhRWVjbFJpUDdHTkFMblFjSjdFYW5jd3FSX0xzRll6RXM2by1OQWNtTDZwVjI?oc=5"
-  },
-  {
-   "titulo": "Precio del euro hoy en Colombia: cotización de cierre del 22 de diciembre",
-   "fuente": "Infobae",
-   "fecha": "2026-12-22",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYWpIemFGQk9VTkttcW1iY1E0OVRabUtkbkJleklaZ1BHNGJDbG45R0ktNE1hVmxjQTJwZ3BWenFuWng4UXUxVEZqVWpKMU4tTWZuNXI1bGcxbEgtRFdvbTVBZmdxajdQeGNPaUNvOTZ4eFRhdm1iZVg5cDFSTzhoc2xnTFdocWl2R25sam9ZRXQzUUkwQy1yUUR3M201NFZ4N19GWnFZV3BSMmc0dmlJUTFBOVlzUTEw0gHTAUFVX3lxTE0yQV9ZbGRlcHBicVZSWDRJaHgxN1hRdWQtYm1oUk4wdXY5R0dxTlczVi1zWjBiRUtRd3A0czdfNTNhcnpUX1JsSDdCV1ROY3VOaTl0M1Mtby0tenFVV2JnUUt3VkJRVEc5SV9sNHMzakpFN0hrMzBBSWJHYXNZeEJfeG94N21ibEw1MXFYeWVKWW9EczJtZG9zc0VZLW5OV1NMOVI4ZDFmZTV3NHVBaHFMZGpZWEJXb3hnM1YxLVh6cXo5bVNKbnRVUmNDOUJrTFhqdEU?oc=5"
-  },
-  {
-   "titulo": "En esta fecha los pensionados en Colombia empezarán a recibir mesadas con el aumento del 10,1% del salario mínimo de 2027",
-   "fuente": "Infobae",
-   "fecha": "2026-12-22",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPRW5nMEZCaUMyTmlSUkc1NUZ3U3RtNV9FN1NpeTJBeVlmRllsbUM4eVlWS01vaE1BNjlYTXlLYnFRVnZnOVZFRXBrMXY3eEZ5RXprSjdxc1I2QUhOSGdnd1pUangxTXBYTWFxaVQzTDRSZ0NkdXAyWURBMHV6YllhQURrakcwemFXTEE3Rktjd05FUXlNYnE3ZGNHNF9HZVF3eHZEcWJZUUtIRGs1MDB6WmVlLWoyaXM5b2pGV2VabnRXbTB3RmxLVWtpNEhsbVM1eGxjclN2N241RVl3MjRkMXZuTmlkT1lkNW5teXd1eFRPX1FOamZR0gGSAkFVX3lxTE52enNJTkZQZ3BCcnpPOUE5SEpiMXlYenBsdUNaRDdIdkR6WWZtSnA0aFRZTjFaVWJBdFUtQVpObWxEUmZwT2x2aDZHMnF1Qzd0c1M2Z2hUSVZNbll1WDE1NHBtNFdpcTEzRWFIamF2aTZCTHJTc2RrSFBDZGIxclp0TWVvUEluMF9VRWFVRlNGODhQZmNReDFPME9XeWhBS3EwY01TYjFweENUUWdUOWdESHN3Tlo2UVNFVTEyaU5pcE9NQk5kVFlheDNELVNzSjlQZmliajY3Y2w2Q3ZBNERnM3VUY2hKc2RlenA2azBzaEQxSHZMY3E4VFZIbDBzOGhsOUpyVEYtLUE4dHc5TUlLWFE?oc=5"
-  },
-  {
-   "titulo": "Ley de chips corta la racha de Wall Street: Nasdaq se hunde 1.1%, S&P 500 cede 0.4% y Dow Jones cierra casi plano (-0.04%)",
-   "fuente": "El Tiempo Latino",
-   "fecha": "2026-12-22",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPdElESHZBV0w5bG4wdFB2ZnNUcFRsMXJBazFpVkkzeVZvM3hBckE3MFdHb0ZwSVJiVGNFU1dFQ2FRX3JJUHd0LXdBZTFxck9haGdsb0pIQ1FKcGZXRXE3UENYamQ0R1Z4MXlBOW1ybjQteUc4MURVcXRhdDh0RVg0VzdtcXVOR3RxQUxXN1JvdW5YRjJwMm11VzloVWlzeENhTkxqV3BGYjdnblE0MDlKME5mQ1dweXRyUndMd2ExZFNRTi1CWlAyWnFFQmprMnh3ZmxmcXpPcVVEc0N5Mm82V2hzN2xGM0hNakNGbmZkY3R2NnpM?oc=5"
-  },
-  {
-   "titulo": "Acción de Ecopetrol en Wall Street ha caído poco más de 27% desde cambio de Gobierno | El Colombiano",
-   "fuente": "El Colombiano",
-   "fecha": "2026-12-22",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNY2NKTjI4WEcxUG55T1RRaS1keEthLUYydmZYbGd6TTRiUUVLUlVlc0dvanI1MmxFTG5HcVRCUEFzQVg3WXVucG44VFJLdW5mbnV6MDhEWmJJWkNrZk53TEVqM2JhdUFONmswYlFKbXVkZDVBaVhDcHhXQndEOEl3WjVwdVVrVGFRc28yMHdQY1Q2YTNCVUVldHRRMmZIQjJPN1BPeVdSbjBXcmQ3dEE00gG0AUFVX3lxTE53V2NHQzM0bFdPdndKYUtIMGJXZ2t6TUlfUHNBSHEtNzd3V0pONW85RmN1Wnp0MmxVYmxCTnY0UGN1bTg2NGdCb3REd1RpZmplUjMtTFpneFJMdXR3UWZfUEF3ODNhQ1Q4YUN5aTRQSHM5blRoYWdnenB4S3VJSDB6Z2dGMUFpV29wN1NOS2xnQ1hmdHM1RTB5elJLcUZ3ODVCZ09LUU5IS2tWTnBWX1h5YVc3cQ?oc=5"
-  },
-  {
-   "titulo": "Precios del petróleo suben ante ataques entre hutíes y Arabia Saudita y tensiones en Ormuz",
-   "fuente": "El Economista",
-   "fecha": "2026-12-22",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRkE4OEhZd1hWZEhFallueEcxbGszbC0wNXNWcTMzM1c4cmVvUHVkZl9aQnJHeEMwb1B0dk1fdFNsRXpMUjBtdmpVenJWcVJETlcwcUdhS0ZzSWxFUGQ1dkJ4M19HUElGWnVPbGpXZnp6Z3JzNVVFd1pFTnhza09ySFFUcEtzd3hlZkkwMHh6LU5rOFRrNTFyNTk3QVg1ZlNXQXlJYmd5OGlWV1ozSThtbXRBOWMtRkRwQmtaYzA0NVJmalpBZnM5NkpR0gHPAUFVX3lxTE05UUlQQWp4ME02Rm50ZGFTb0h0ZC1mNDdnanpDZEN4a0ZJVDM0Q3U4WXFRZW1NNDRNckpJdjlBVEt1X05wbWMxMklQMnJFbWowRzZ2c3VzUkFRdEFRRGxsc3FLV3N4dnk5ZjE3RWZiNlowU1psbG1UMl9UODYzbW43X1BlVFJ1cDZTYWk2U1ozcDR6N0JPWEYtZjJ5TGhmSzFxNzZMb21Gc0NNUU5yb1Nwem40ZnMxYWpxanQtZ3hRc21uNDFlRXlKcVZ5MGdyNA?oc=5"
-  },
-  {
-   "titulo": "La Bolsa española sube un 0,84 % hasta los 19.300 puntos, frente a la caída de Wall Street",
-   "fuente": "Infobae",
-   "fecha": "2026-12-22",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMVZSTDA0cG8za2ZYWURwLVZSRUJZOUN4NVZnT3dYTlNOTXMzTFdMMTJFcVJQYjZBa2llNGlsTjRwVC1Va1lwRlR5T0VURkNqTlQtZXNhWUl4cWh5V05IUGxnVUk4MzBSTWpZdDl1RWwxdmgwNUkyTGN1amZGU1BxNFlRTDllMFNRWFpBSHVjR0hkUU05R2NsTExrTDRtY1BIY2IyVC1qOWpmeFlzZTJReXZnd2ZJRzg4Z09rejBxQWVYZXhENGRabEhsczVRS0RDTE9V0gHuAUFVX3lxTE5rSEp3eEoxSS1KTlFFTkpYZDV5ckg2My10THE3dlVnOHJYOG1HTTh4ZzkyM0s0SDU5RFExdDR1UnhwR3JlV01QU1docWtGU3NHbTAtRDF5ZE1PZUVzNGxmYTB1SjhmRFp5NmRvOXBSM0FHbHlNUDJzcXlhVlgzdGdZQVhYM1lweWZjUEp0RWtDNC1udmw3eDJZaHVWTGN2R1pfalBzM2ttNVVZRHlVOS16bXZnMm13ZzFqX09seW82UnNlTHYtbmp3U0VHMjNyX0xBR0VqWW14VUNlY0liaGZMYkd3ck5Pbnp3V3pSVEE?oc=5"
-  },
-  {
-   "titulo": "¿Una burbuja en Wall Street? El riesgo puede estar en las ganancias y no en los precios",
+   "titulo": "Dólar en Colombia en 2027 tras la Ley de Rescate: cuánto proyectan los analistas y de qué depende que suba",
    "fuente": "Bloomberg Línea",
-   "fecha": "2026-12-22",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZ3lncHI3ODZXTWpJTU9SWVM2OVBWYXZIektPOHRyeU5UTDFyclNXS1hVWEsyZFNoZUNZOFY1dzZIS1RWQ1NjMl9BUDQzTFM3bjVQVnJ6dXdTSzJQUnJidE5pamlwLXpfdzZPWEVKMkdFckdyQnloOURtOEk1ZllHOEhrNHBvWGtWc2dsTlhYREg2QTg1VnV3ZHh6RUZJYW9kVmd4OEp3TTNxRGRPZWctV1E4cWc2Q0s5cUpoYjhrbWFpaGo00gHYAUFVX3lxTE1yZWZpc1F4WnBtWWpuLXZ3NFlWeDE4aWZnNlAwYWFRQU1kWGFkU3M1UDRrM2ZQcTE2MllVdGdrbl9leWJJcGNmbWs0RVI1RkNwNldESEQ0UUZKb1lZdUEzYXpZWS14VGdFVUdFSjNEdERQVVlNVk52OXZvakJVZUVEOV9tZ2xCZTRrdDBsU1d1TFJxc203M3prVE9iajY3d2VrREdSQnJWRnVQT2k1YnUzVms1dWRUdFBNZkJrVlBVTTNFdWZqdkJfYTItVjVoaElSY3p1YURFaQ?oc=5"
+   "fecha": "2026-12-23",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPRzVFTlNhSmhTNFJjOXUwM3FpX1JaWXNMbFVTSjVfZHpVYkVwRnhQOHBZc1RjSUhkUjQ3b1Z6b0hUSS1Kbnhockd2Tmd3eDJ3bkhVdkhGTC1GWjZhdlFzdEZYclRuYXlnSG8tX1ZGcTM3M09WMTB3aEwxMExTQVAycDJZb1Zva2xmV1g2M1ZUNDIzUzM0OEp3UEY3a0R0TTBpTmxmRnpvZFQ2WnZXdWlldkFQRlZjb24yX1dydHFXckVmRmM2RDl3VmlfbF9HdkFjUl84blFwZE1oXzlPYS1DeVpxMkJFbXRqUWJzMW9VLXBDUdIBhgJBVV95cUxQcG5aNkFkQmN0R2hIUjZIZlhYcVdiM2pCaXJGNDNCeXM5V2dPb0VVcHFlWjB4Y0F4Y3JpMndMN3BGX0EtRlQ4ZTZqTjM0LVFhejU0REpSb1N5bVoyNnVwdHRDeXNTckRQd0dwcDJzNVRpakgwZVJrV01zc3I4a2Q5QmYyLVpIU083R3hONTh0S2dZSW5la2hFZWN3ZFV0ZUtnd3otbE9kWDRUcGoxUkFuQ0tsNFNya3lOc0tYLVRsWU5rQmZyOVhIYjhSWGZxUjJfc3N3bDU3VDkzU1hSVktLMUdsLWFtYlI5dWJlbzVNTEdtdm9OLTRwZmMyMk5INHRRM2pZUV9B?oc=5"
   },
   {
-   "titulo": "Wall Street abre con bajas de más de 1% por nuevas restricciones a las exportaciones de chips",
-   "fuente": "El Economista",
-   "fecha": "2026-12-22",
+   "titulo": "¿Qué le diría Ibn Jaldún al Ministro de Hacienda de Colombia?",
+   "fuente": "Ámbito Jurídico",
+   "fecha": "2026-12-23",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQmwzYmd3STFJSDZTNUlHT25LaDk0RjE2TEtHWk9CVVVybjJyQjhYbzI2bDVSQ1hBMXF2UjVJT20wc3hSbXB0eDg5aTVGY2VGcjdTdEJ5VWtabUgtWkg3V3FWRW5kOHBpc0xsOVVlRlFDcXZWOVFibHRXZ252R3RNYV9nTF9qeGMzOG53OGpqamdEZDRER1ZYVUlENDFDckdCX0k3dkRENndfVnNKVFNteFJkRQ?oc=5"
+  },
+  {
+   "titulo": "Precio del dólar hoy en Colombia: la divisa abrió al alza, se cotiza en $3.482, $9,13 por encima de la TRM",
+   "fuente": "Infobae",
+   "fecha": "2026-12-23",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbXlnQ2QtQmx5cXZCXzg0YTIxRVEyMmNmVVNrZkVzb25BSnBhOGtnMjFaLUFadDUzRGJGUUt6QUs5dXdkYWREUENUcXloTWp5QjVLT081dnA2Y0o1X3pzdjZyeWJxSzJaaThLaTNXVW1zU3JEZ1VCeEpILUJFN1hKWmc1ZGhtVS1zVFYtekY1MzZ4TTR5U0VJYzlxY1hvMXczS3FrRi15VWhpeUlhbUx1N2swQy13VVdCbk1ScNIB1wFBVV95cUxOSzVTYnJHUnhuemtCb3NkZWFneG9QbVJoOU1Zb3lCLVJBbEtaMGFqdEJBZFoySy1HU2c4cndoS25LUXloT2dFS2VHem40b3FtRVpFSVJtQVZNQ1gxU0ducVBGRTRfYzVsRUp5cVUtOHYtMHFWZzZmdEo0UUg5VGp0b0FhalZIeFNuNDZnZzRjUy1nZ0RZQlhfWTAwQUpFSGFmOUo4RzhJVS1CWUNRaGp1S3FGQjhSdFNGZGVFaERpWXE5SVhJSTJlYzJPaURJY2dPcXE2Yk1BVQ?oc=5"
+  },
+  {
+   "titulo": "Tasa de cambio nominal y TRM: qué significan y cómo inciden en la economía de Colombia",
+   "fuente": "Pulzo",
+   "fecha": "2026-12-23",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWWNNcldfWkFRYnZ6OW1wODd6MGFxdVJYVXdBaU5XcmpzaHRGenJocGVfQUpxcldsdzU1Y1pZd21hUXBmNmhWa0hlMHlmRUU4SWRNWVRXbjFXeHQ4Z0Q1ZUhmNjdzcW9ZT1ZxSG80R0JDVFBMd25EWW1sanQ0ZjQzMmpLcnFCdWl0WHRnQm1Rak9nT0hQNV9WMnJIczJkaFVsd2lHd0NzMUs3QmVReVdjdDVnd0tEVmFQVmFKVHZWSdIBxAFBVV95cUxNRzEySVRhRHI4ZkVDbUpPTmM4Z2h0NFQwdGNEMVFQM0VKWTNGYkw1OXEteFU4Y0RwUlBoempHSmoxYXZpT3VTX2l1aTJWNlhaRFNTcm82dHAxdjBMcnExWGJOdTJhMjhWSUlucUhuT3M3YnBrSHdxY3Nhci1wdk8tbHI4SlJMM2FmNkhCVjdLYUxZejhzdXA4WVZmMG1UTXNmOFFBZ0ltM3lJSW9Gb0tCcHBTek1wTjBQQXJrdFFJaGt0SllT?oc=5"
+  },
+  {
+   "titulo": "Precio del dólar hoy: la moneda empieza más cara la jornada del 23 de diciembre",
+   "fuente": "Revista Semana",
+   "fecha": "2026-12-23",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaXkyM294SjQ2ZnVvRE9nb3BDZFJSRHo2SUZ2Y2lWLTR0LTJmdk95QXZFWHJsVzlPcFo5Yy1ZYUZrVzEzanExc1doUVEtdC1fbWlnS2lFZFp2VXRBck9IZjk1dzNIWkUydWJSLWZRQU14UXNhblJkZ1p6V1BhWW1WMUUzbDdfVXZMdTVZekhoc2djMVN0ZFdra1NObTlGMzJ0NnNlZUtqeGc2eWI4TG9LQktETFRFZkhWbVVPRlAzMi1udnVWV01CUlNXbU5YUGFtYVJoSXdfV1rSAd4BQVVfeXFMTXV2TjByYXBkQWJZMEt5cUJtVXdRVEh2Q2plQ25paXVtNHc1a0dXVzBTSnNkZnVhVUdiQkxLeHd4cklZcWpseUt5R0IzMDJNUUQwUVBzYWVVRFREM05lZDFfQ2JLZFJLSWgzLTR0anRTYldwaGFIUnFUcEJOODVGSV9CSDI5NnlZMUx5ZC1xYTVjU3o3bUNoN0pLSWl3cDluWVZTM3ZCUHV6YUxLUjR5b0ZNVVdwb0NWQWVkQmN4QmpPLVlTc3F5N1pKZUR2VS1yQ2pmWHRicVZmejlXaWp3?oc=5"
+  },
+  {
+   "titulo": "¿Cómo operará Wall Street el 24 y 25 de diciembre? Así funcionarán el S&P 500, Nasdaq y Dow Jones",
+   "fuente": "Bloomberg Línea",
+   "fecha": "2026-12-23",
    "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTmVXNThFUHZ6Mk9ubzNySW1RYXZUZFp6WlQxelZmVFJNZXVUeUI2QzJsWTFIcmlNd3R6MlNRWVNWTUI2UDVJODY5RUE2S1M5WFRYNHNEYkJKbTUzM203dDNsUXNMTU9VTTdhQWdUSXM5R2hPdVdiOEdHOEJ5cFhNa2djYnZ1aUc4a2FoZUNOb095dHlEQzY3UmRTZ0xrTHR2QTVNRFJfWFZlVm5qZE96bVJmYnFmX0FlakVfVVJjMF8wYVNlNHfSAcsBQVVfeXFMT3YtUEVCeGFJYkppZjNkcWNvbFNTZGhKSXdnLWhDUURXS0QtcnI5NXZ1WXA5Z1J0ODdnRkVGYnF3Yk1fUGlYY2N5UjJKMWIyQWpSd0ZLLV9taWRQRE9RRmpUSmh4OFFfTjEyMTVYZmxCblhfYXF0Z24zQk5vbTFoT0NubWZ6X01fdUQwV3VzMlhEVmlMSEhURzV5VG9uQk02aFB3bjdMRXQzU3RYQ2VYWVNnN29Sdi1HZXVWcUNmN00yTkUwTkFvQ2R2aUk?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZy1fcURMX3NuN2dONDBYUkJKRmd1ekZPRVN5ZjBtWTBTQnJKd3VOOFIzUDFOWXpVc3lnX19TMUtraWNRQ0J6azFaNVIxa1VhQ05fbVN5Q19TTVNMa1NnQ21SOTFVTGt4YzdBcW5WMF8xWHQzeHY3OThqRzZoRE9VMnNDaGlLVHFCY0FhdUcyZHVLQTFwcG91N1ZiQmNsTDQyMVVjRzJrTXpaMzVGdVZGS1AyRUl3R2prWkZ5ZVEyUVM4YktZc0o4dkFXNTNKanPSAeMBQVVfeXFMTmtKejVkaE1MOFpDbUtoQ0VlOGZtTVhKcmpmME9ZRHI4em9vNVdfWXQxQVFaaTFHZ1ZUeEdHQ1AxU1REVDhudS1TZVJYTVF1RkhDaWNDdFFaU0ZXWFdyNkQ3YkxCX3hZNmFBejk3akdRcUdVOGR5NXBlS1k5ZjRSeDh2SzVYR3BhV3RfWldZTTdhR1AweEY1ZE4xNlBzTkNXb3pCY2t2Q3ZjNjlQQ0R3ZTF1VkxhX2Z1QS0xQmN3SXN5Mzk2ZWR5MVd5cFdyNTdGbGFwVGw4TFJIVDFTVXl3bW1OT0k?oc=5"
+  },
+  {
+   "titulo": "El rally de Santa Claus ha sido tres veces más generoso con América Latina que con Wall Street",
+   "fuente": "Bloomberg Línea",
+   "fecha": "2026-12-23",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOX2d5SDhDOWRRR0lRZVBoUUNTV1dyV3R1WEpibXRIaXZrdU42Q29ocTlUVm5xaUtSb0lacEQwRkQ3dVZkOE5WT05MSUJxOVRQWE1wLTNZSnpuRC1Lc2FFN3gydWFLbUhIRzhtNWpMOFVOd3FGeWt5bll1OFlIUHNVTG50a2ZuTlNKekFIemk1RGNzbGIyd051RzhpUHVXTUU5bUtLVEVBcjd2aHZLYVNsYjNwbFFQa01OQl9hRmlQVHB1ZWN6SFFrcUFoU2JYVmc40gHkAUFVX3lxTE5udXBsUnE4Y1FpNzJTVVpPWGpqanlSWlFwcWJZVWcwNTJvNEpOR0NndnNrbTk3d0tDVGdpR08yRlJGaW9NcEI1TWtKUFZ2aU41c0VoMW5nNUJUMmFBdGc1dzZ0SUItejV6clVZY0YzUHZOd3FtNFJmNE1RSk1aMkhZMkhhVmctS2NsVGpQYXNGdnI3SDBfRlhfOHU0MEc1bjRieXVVLWxfN3N5dGVQa3lKbWdtcEh6SXdvaS1NdHFLMzdYT2VpZ0c4UHVCQzB3VXMwcVJqX1J1LWFQdmk1Q29mVVUtVw?oc=5"
+  },
+  {
+   "titulo": "Wall Street repunta a la espera del dato de inflación clave para la Fed",
+   "fuente": "Bloomberg.com",
+   "fecha": "2026-12-23",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdVRySGNPbFNJTkhDX28tNDFtNzFpMmFaZ3Rqdk8xR1RrM1VJMFpHQ1hnMjI0S19ZeGM4QU81c3lfRG01YXRBb1RJekN0bWdSMlJGSEFDQURIOEM0Rl9lX1UtY0JhTk05eldCM21ZU0NLdVhtVHp3QW1SV05CYjJ2WFpIQUJEUzVvaFBLcExsd1FTS1hMVDBwUlZGalRNY2E0RnVHN2RocUdPaENtSWZmSk9WNlRVV054a0xOX096VQ?oc=5"
+  },
+  {
+   "titulo": "Wall Street publica sus pronósticos para 2027, ¿pero qué tanto ha acertado en el pasado? Esto dice un estudio",
+   "fuente": "Bloomberg Línea",
+   "fecha": "2026-12-23",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNa2JIMkx1eEJsZ3IwdUwtZ0VOS2ItZGlaVWkxbW1kM0lxUGJYUy1sbHNWejUzNllMVC00SXNFUER2cHVMTDRKbkZFS1JrdEtxVll4ekNlcFBJZzBZWnVBV2Vtdk5DZEdCSVhkY2wzelJrNktqVU8tNFotcDRYR3Zqd2N6QXY3NGdfMUViMTlXb25WNV9fZjRSMFJqc2FpUmVCdnd6WVhPOE9XTF9QVVJFa2pJTUxTNDRoSk5NQ2JUaTBtZUVGUFVVZzUtR2tpTlFTOENvOXZFY2lhN1dHZVQyS9IB9AFBVV95cUxOcmpNRGhDenJjVUpvTy16Slk3b2RCRTRLUkIzQmtXWEJYTmprSktYWkhFOEJUZXplLXpnOGVHUzA3by12WUhsNHUyUG95by1DRmVUYUYtVnpBbXNCcWNZdGVrRVdKeDg4Q3E3M244cTJFMVVXNGk4ZHQzN2VwaWZ3WmFDalpUYTYyVG1aOV9PYU5oSHVzUFRnaFhaOTYwai1VYndmdUs4Q1h3SGNqNGQ1ZnBSNy11VG9PNWxYTm5BMllnOXVwam14SEpjZXNNLXVKTW05X3NZWXZnTFc0b1l0YTVCVGVkdHJabExQU1h6R3ZZN0ty?oc=5"
+  },
+  {
+   "titulo": "Precio del petróleo se incrementó 3% en la jornada",
+   "fuente": "El Economista",
+   "fecha": "2026-12-23",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeXR5clQzMVBLZE9iQWtGRC1nUlQtUjkycW0xcGtQUEpveEVhdFp6aFpHWFllY1dRYlBwTEIta3lIdUZRZktFTGFORTJ6eGJwdWhYUjFlaDdWTnVtZW1RLTJybk50ckFlLW1fUG5xOXlHTFpJMHpQSEFEbXJTLV9WMWI3QVhDcFM5N19UXzBYVm5zS1hsMTJpTTF1RlhNS1HSAaQBQVVfeXFMTVpxR0phRmlkV0FXOWVrTUxDcWg1SWdBUy1rd2VvZnNmdHVfTUZwVXM1eklLMnR1VVVuWk0xN1dfWDRVbUhSQkpTZ19FczRyMVp3SUpYUVVUQlNJTWlEWjBwcnp1eE4zQ2twTTBhb0ZWUEVIUElUZ0g0WFJkWFc1V1dIbUkwQ1JmRWdWa25uNnMtMU9JcWg5Q29PaVFEeldpeko3VnY?oc=5"
+  },
+  {
+   "titulo": "Oro a la baja por tercera sesión consecutiva",
+   "fuente": "El Economista",
+   "fecha": "2026-12-23",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRFJrbEtoa1dvTTE5dzcwXzJOQnlycVpIcUpkU1pWWDVvNWs5RzAzdGpIeUs5MDdpZGZBSTBTM2VId0ZPMXFtVHo2TUh0VmpaVmJtRUtqREcwcFRCaFpVb0ZaOWprWVViS1dESkxmMllrSzMzdlJNUWNfRWVpQ2N1M2dOeFZUX2syVVZlRGRxQV9nS0ZkaXU5bWV5OVQyUdIBowFBVV95cUxOTjVpUTZxX1hTVWozNnF2WDM0UXNoSTFySDdNYUxzQ1ZfUFh4NUlsQkRZa1dUaVpnUXkyU0Z1M1lsRHYzYXpyblduMXRuZzhWZ0o0STRuLWdkYXQ1dFZCUVY0YkNMN0VpeFVSX1FEa1dPOUxHbTZGS1lVVWN0UlZHeGFzd3ZFbzROa0IxZ1ZxY2lwQ1RmNnNNVm80eTFWNTIya2RV?oc=5"
   }
  ],
  "tes": {
