@@ -75,56 +75,70 @@
   {
    "id": "usdcop",
    "nombre": "USD/COP spot",
-   "valor": 3411.61,
+   "valor": 3411.87,
    "unidad": "cop",
    "fecha": "2026-12-23",
-   "detalle": "Precio del dólar en el mercado (último dato); −219,28 frente a la TRM",
+   "detalle": "Precio del dólar en el mercado (último dato); −219,02 frente a la TRM",
    "fuente": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/COP=X/"
   }
  ],
  "noticias": [
   {
-   "titulo": "Dólar repuntó en Colombia antes de Navidad: así se cotiza este 23 de diciembre",
-   "fuente": "Noticias RCN",
-   "fecha": "2026-12-23",
+   "titulo": "Junta del BanRep consideró elevar la tasa de interés hasta el 12,75 %, según las minutas",
+   "fuente": "Valora Analitik",
+   "fecha": "2026-12-24",
    "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMXFSYWpQUzV1M0dlODkxdGl3NDRKUEw5MnJ5Ui1McnZmcnJfT1RfWXJfSUlaZERxRHpVdnlyN0hLMVpmOTJyZW9vVEw2UjNSSWN5OE5WeW96NXBpZHdORElnaDY1RXBmYi1tbjViM0hOVFFNZ1pyNTJ6MGZMa19VMWFXb2djdWl5R256N3AzMnY4MF96b0pjctIBmAFBVV95cUxPUWM1a3ZhcHRVT1pTWnZmYTNPaThQNnFtNGNpRjR4Slk3STNVemR5MmxuTlV1Tk8tYWVDYXlyUWpZUFd3Z0VSQ1M3Ukx2eWNRX0ZWd3pvVEYyVXd1UWlUdUIwS1Z4WmJVN2FnUGxxTDlUMGN3a0ZRMU9pWFlLMm5oWU5zbnYydW9nOHR1T2NybkJaRGpfV0dYMg?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbzFSUVJrcDNDYmpuQzFpdFJoVmlpRG16aUIwMUZMcjNnM2VPd0FBV1dkMm1OOXRSUDQ4VlZIMHlXN2RjLUZsenRJQWJiOW1mTmRXVlJsRmNldk5SNURRWC0zaWxzQjZOS1FTRlZUMW8tcC1GeXZHNnJ1NHh3cVdSSUxoQ2phZUNOSnYyMkpzMEk5dTVITWhMekZiaDJMY2Q2ZkRZZXpOcG4xTVV0TTJZWERKMzZXYVnSAbwBQVVfeXFMTmNrS18zeHJjbnZPWFk5Z2ZoZjBrcWF5NUdnT0J0ZlFrMDQyVExURll3RXhzTjU3VmY3UGRPaF9pY0hDODd2NXd1anlXUFRSLVBYMGxZUVludnZTWkRWOEFkaEFWS0NDSnhnblhfZDR2X25YMU52TzRoNURtbFRXU2U4V01CUjRsdzlfR1JHUFFIYWpMbWQ2ajZhTFQxTmludS1qc1paUURLa08yR085dUhYSDM2b0Y4UkVic3o?oc=5"
   },
   {
-   "titulo": "Dólar en Colombia en 2027 tras la Ley de Rescate: cuánto proyectan los analistas y de qué depende que suba",
-   "fuente": "Bloomberg Línea",
-   "fecha": "2026-12-23",
+   "titulo": "¿Dólar a $4.000 en Colombia? Exministro de Hacienda, Mauricio Cárdenas, explica qué puede pasar en 2027",
+   "fuente": "La FM",
+   "fecha": "2026-12-24",
    "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPRzVFTlNhSmhTNFJjOXUwM3FpX1JaWXNMbFVTSjVfZHpVYkVwRnhQOHBZc1RjSUhkUjQ3b1Z6b0hUSS1Kbnhockd2Tmd3eDJ3bkhVdkhGTC1GWjZhdlFzdEZYclRuYXlnSG8tX1ZGcTM3M09WMTB3aEwxMExTQVAycDJZb1Zva2xmV1g2M1ZUNDIzUzM0OEp3UEY3a0R0TTBpTmxmRnpvZFQ2WnZXdWlldkFQRlZjb24yX1dydHFXckVmRmM2RDl3VmlfbF9HdkFjUl84blFwZE1oXzlPYS1DeVpxMkJFbXRqUWJzMW9VLXBDUdIBhgJBVV95cUxQcG5aNkFkQmN0R2hIUjZIZlhYcVdiM2pCaXJGNDNCeXM5V2dPb0VVcHFlWjB4Y0F4Y3JpMndMN3BGX0EtRlQ4ZTZqTjM0LVFhejU0REpSb1N5bVoyNnVwdHRDeXNTckRQd0dwcDJzNVRpakgwZVJrV01zc3I4a2Q5QmYyLVpIU083R3hONTh0S2dZSW5la2hFZWN3ZFV0ZUtnd3otbE9kWDRUcGoxUkFuQ0tsNFNya3lOc0tYLVRsWU5rQmZyOVhIYjhSWGZxUjJfc3N3bDU3VDkzU1hSVktLMUdsLWFtYlI5dWJlbzVNTEdtdm9OLTRwZmMyMk5INHRRM2pZUV9B?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSnJUMTJSbGVMY2VoZ0VPVElnTWJXRTFqekx5QUpKU05yZEdBUGJjelpaYkVMT0Jka1F3RU1xWHFPQzBldllKeUZVVXlQanNlNllXLTV3OXl2dTVka3JqMEVBTzZQUEo2YkhFVXVydnVtanpPVGtuTHFGMGF6VmR5amUtR1lsblJRbVZ3OVJzMWZ1YVg5M3dIaElCX0p3NWk1cEpN0gGjAUFVX3lxTE0xNjFSanlFNnFzamZRdWtSZm8ya3FnRjhVTjZGTTZoaEw5X0FJRWVlbzVjRlMtcEJRMnl2UTJSd1NvY0tBRnM4azJaYm9QaGd1YVhBUGhqTHZmVXlhQTE1WFFWUlVaVFQzejd3RW40SHBob1R0UjEwaHdhRl82VWlJWmVrMlpHTWtNZGhCUXlnb0djLWRvTmJvV290bEN5dlVVSms?oc=5"
   },
   {
-   "titulo": "¿Qué le diría Ibn Jaldún al Ministro de Hacienda de Colombia?",
-   "fuente": "Ámbito Jurídico",
-   "fecha": "2026-12-23",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQmwzYmd3STFJSDZTNUlHT25LaDk0RjE2TEtHWk9CVVVybjJyQjhYbzI2bDVSQ1hBMXF2UjVJT20wc3hSbXB0eDg5aTVGY2VGcjdTdEJ5VWtabUgtWkg3V3FWRW5kOHBpc0xsOVVlRlFDcXZWOVFibHRXZ252R3RNYV9nTF9qeGMzOG53OGpqamdEZDRER1ZYVUlENDFDckdCX0k3dkRENndfVnNKVFNteFJkRQ?oc=5"
-  },
-  {
-   "titulo": "Precio del dólar hoy en Colombia: la divisa abrió al alza, se cotiza en $3.482, $9,13 por encima de la TRM",
+   "titulo": "Así habría cerrado la inflación en Colombia en 2026, cifra que será clave para el aumento del valor de los arriendos y las pensiones",
    "fuente": "Infobae",
    "fecha": "2026-12-23",
    "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbXlnQ2QtQmx5cXZCXzg0YTIxRVEyMmNmVVNrZkVzb25BSnBhOGtnMjFaLUFadDUzRGJGUUt6QUs5dXdkYWREUENUcXloTWp5QjVLT081dnA2Y0o1X3pzdjZyeWJxSzJaaThLaTNXVW1zU3JEZ1VCeEpILUJFN1hKWmc1ZGhtVS1zVFYtekY1MzZ4TTR5U0VJYzlxY1hvMXczS3FrRi15VWhpeUlhbUx1N2swQy13VVdCbk1ScNIB1wFBVV95cUxOSzVTYnJHUnhuemtCb3NkZWFneG9QbVJoOU1Zb3lCLVJBbEtaMGFqdEJBZFoySy1HU2c4cndoS25LUXloT2dFS2VHem40b3FtRVpFSVJtQVZNQ1gxU0ducVBGRTRfYzVsRUp5cVUtOHYtMHFWZzZmdEo0UUg5VGp0b0FhalZIeFNuNDZnZzRjUy1nZ0RZQlhfWTAwQUpFSGFmOUo4RzhJVS1CWUNRaGp1S3FGQjhSdFNGZGVFaERpWXE5SVhJSTJlYzJPaURJY2dPcXE2Yk1BVQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOcWN2NkFpNzY1MFcwVUdWN0RSOWdySkp0R2NZdURjeHl4RmRibVMzcXhvSXM2ekNqQUwycnpwSkpGMC03eldwRkdMcnJOQW9hdW1vOHRnTWp5SVU1OVdIWWNPUUpQdDJya0p4Z2ZmSTV6ckpadWxaUXhJRmZPTkNYZjY1Rk5zNUp2U05wUUJuNlVvVGFZVGhmZEpzYU1fNVJaZDJYVGpvNnZQUklNWnJaQi1WRmowN3Z5bEpvbm9FQ1NPa0s0RldRSWlDM2QydkZXbExpYmZqendjRkpJamFOOFdLM1FoanlIeW9adno0RmplZHJmVDFDV2dBU05kMkx4MGJqNXhqc9IBogJBVV95cUxPOFJ6X1FhTkp4dzBLZExBZ0szQU81RXg1ZkFhZzA0NkhKb2FOdVVKRm1saFRpOWlKYmx1dHNkM3JJM1pHaXFESXRZRk1YenpCaEtaTUVzelY0Z25IOFdYWTFndmFhVFU1VTVOQUV3TmR1ZF9TcVRKQXAxTldPa1RVSGFPbEhfY1ZVTENEMjIxaW9BN0lKUEhpWXV1dzR4N2pIa1kxa3FMcktuTjFmRi1XWUt2RWlDVDMwYTh4eVFRVjIzRXhGSzRjUV9aX3V2cTVQaTc4WXZEQTBnaU9CVk1ybmZrY0hYY2Rpb3ROcENxUjVSdm1QNmx2UnVHcEhEM0pULUVwdmVLc09veFdQd3FxNTdFZGdKcWRpaXc4eVMzTGd1dw?oc=5"
   },
   {
-   "titulo": "Tasa de cambio nominal y TRM: qué significan y cómo inciden en la economía de Colombia",
-   "fuente": "Pulzo",
+   "titulo": "Precio del dólar hoy en Colombia: cotización de cierre del 23 de diciembre",
+   "fuente": "Infobae",
    "fecha": "2026-12-23",
    "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWWNNcldfWkFRYnZ6OW1wODd6MGFxdVJYVXdBaU5XcmpzaHRGenJocGVfQUpxcldsdzU1Y1pZd21hUXBmNmhWa0hlMHlmRUU4SWRNWVRXbjFXeHQ4Z0Q1ZUhmNjdzcW9ZT1ZxSG80R0JDVFBMd25EWW1sanQ0ZjQzMmpLcnFCdWl0WHRnQm1Rak9nT0hQNV9WMnJIczJkaFVsd2lHd0NzMUs3QmVReVdjdDVnd0tEVmFQVmFKVHZWSdIBxAFBVV95cUxNRzEySVRhRHI4ZkVDbUpPTmM4Z2h0NFQwdGNEMVFQM0VKWTNGYkw1OXEteFU4Y0RwUlBoempHSmoxYXZpT3VTX2l1aTJWNlhaRFNTcm82dHAxdjBMcnExWGJOdTJhMjhWSUlucUhuT3M3YnBrSHdxY3Nhci1wdk8tbHI4SlJMM2FmNkhCVjdLYUxZejhzdXA4WVZmMG1UTXNmOFFBZ0ltM3lJSW9Gb0tCcHBTek1wTjBQQXJrdFFJaGt0SllT?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSTZMZUJkMkQ3N2NsaklLRk5QQ3JMSExiZVRnT3ZXSkgwd1FqbDh6dmZiSmxENE9hd2VKY1JES2ZnVi1MZkc2Nzh6RFBweV8zT2R2REE3TnY0d3k4bjV2NTZlVXhtOWRKdWJvOWxTemtfZUxYSHNvRENWNWFCLU5YV3N1aEwwTGhlX2I5MHpoNDNFYzFQMlZSTmVrU1dZeHdlNnBfUHR2Y3djeUFVSFFqOGlaVjZjcWJfeHfSAdQBQVVfeXFMTjEzZW9qTHBmbmhDRHhyd1F4bmdzdThmVUE2VGppZTItWHc4SEpFem8wdzBfYnh2T1VPeUNTM0VFVWQ5emJ1UmZkclhLVzlfZ29WS0dKVzFWbEZZWXhUenZHbjlkTzhvaXFnR0hnaHNCNGU5VXl2YnA5LWZqNUxZaWhEdXFaaFlURDU5dmNqNHlYS1ZKdFF6c2pFem1CQjJja0xOX0lPS0RIQVVBS0llZi1HV1pmX2xfakswTFJvelIwaEpCVFd0dHd5aWVaVy16djBZLTI?oc=5"
   },
   {
-   "titulo": "Precio del dólar hoy: la moneda empieza más cara la jornada del 23 de diciembre",
-   "fuente": "Revista Semana",
+   "titulo": "Precio del dólar estaría por debajo de $3.400 para fin de año: estas son las razones | El Colombiano",
+   "fuente": "El Colombiano",
    "fecha": "2026-12-23",
    "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaXkyM294SjQ2ZnVvRE9nb3BDZFJSRHo2SUZ2Y2lWLTR0LTJmdk95QXZFWHJsVzlPcFo5Yy1ZYUZrVzEzanExc1doUVEtdC1fbWlnS2lFZFp2VXRBck9IZjk1dzNIWkUydWJSLWZRQU14UXNhblJkZ1p6V1BhWW1WMUUzbDdfVXZMdTVZekhoc2djMVN0ZFdra1NObTlGMzJ0NnNlZUtqeGc2eWI4TG9LQktETFRFZkhWbVVPRlAzMi1udnVWV01CUlNXbU5YUGFtYVJoSXdfV1rSAd4BQVVfeXFMTXV2TjByYXBkQWJZMEt5cUJtVXdRVEh2Q2plQ25paXVtNHc1a0dXVzBTSnNkZnVhVUdiQkxLeHd4cklZcWpseUt5R0IzMDJNUUQwUVBzYWVVRFREM05lZDFfQ2JLZFJLSWgzLTR0anRTYldwaGFIUnFUcEJOODVGSV9CSDI5NnlZMUx5ZC1xYTVjU3o3bUNoN0pLSWl3cDluWVZTM3ZCUHV6YUxLUjR5b0ZNVVdwb0NWQWVkQmN4QmpPLVlTc3F5N1pKZUR2VS1yQ2pmWHRicVZmejlXaWp3?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRnJzU2tyQThydEswQmpfSmNaN0EzR00zMElMRXVQSXNOdi14a3VVMlUyZmtENHFwdkNrNWY0Vi1vbnBXT05EaEgxNW5CdjY5XzVtc1NkVlhjVmR4NWtXNTV0M2djNkJHZ3FDb0FDUzdpUEhOa2VxSHFtWUxwLVJETEpzMXdJZTB0M05Zem5HMEFUc1pyVHhjRTZLTUR2anQ3X2FGMtIBqgFBVV95cUxNaFluc2o4aEN3TkZVSTVmZmFaZTFDX3ZLd3kyWUhYaWxNTVY5TW4yakhkd3BPOUl2Z2l6YjJTMEg1V2pSeGFHMnBFdWRTXzF5OWw3TXRDTmY3enRrWU44NGF4YTUwSnlWLXVrWlN4U3dFckNLNFItVE40WXptWkxkc3BnUTBvZnpOUFhyblJFSlRUY0wxcVlrb0JsakJqdXJ4NHFxYkJ6aWRmUQ?oc=5"
+  },
+  {
+   "titulo": "Los 7 eventos económicos que marcarán a Colombia en 2027: inflación, tasas y empleo bajo presión",
+   "fuente": "Portafolio.co",
+   "fecha": "2026-12-23",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWXR2NTBJb2QwTXRLVFhtR0t4eVUtWXZ3aUNfQW03a1BfTnA3djVleUZOSmdKdEc3eHVGY3VFTFFZOGVwdzdXalVhSGFzcHhxTWpDWU9NVE5PcHJ5TUwzaUJkV2hVeDRSUGJvd0NaZUtmbEdGVVowUmh2TGVIZEJFb3JSaE9BNExpajB3TUhza28tVFR5alctUEtOZUhCWFh0ZkRJV21VRjdVN0pTdkN0Z0Yyb0NVQ2MzMDlINnJfc0dlUU4teHVwb3VUWlBHbFNOeFlWWmRra3lUZGpOMHfSAeMBQVVfeXFMTXNzc01qVERUUWFnNTU0aTBCYTEwU3VEeGV4eXJRYlI2ZDlaQU9QNGp3TkUtcWdQWHdvZ2FYSHNLb19vTzhlaEMydzg3YmlJUUFXMDFlTkFnRFR5aC1sUUo4YVM4UTBiN1VfaC1udUh6dWFBX2E5bFlpYVFkSzhSWTZ3eHhHbTFYaWozcWhvZ21TX0E3SlNNVnlFV1N2TU53VFZxZlpaUWJsd3hvVWpIeVhhc3Rfc0VGWnBFcDFMVDJTVEpVM3o2T1p4RkN2Rmp6V2FGUU1kbzRVcFdmZmg0V0xwSlE?oc=5"
+  },
+  {
+   "titulo": "Precios del petróleo caen tras declaraciones de Trump sobre Irán",
+   "fuente": "El Economista",
+   "fecha": "2026-12-23",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaG1rZWFBYU1BX3UzNEFrRVM2UGlqTklwYjUweWk0elNxR1owdXNxMWVoazdQSTByWXRpT0ZJSlBUdUxkZ3N1U0RVZXM4TmdLWXJYM3pKeXZqWlRkbktMNWFPaGp6dnVqSzlUenJlWXNJWXhlWE1nY0ZleHhVTnBsTkJndDJMSm5iR3FIRkdhSkFzRmRqei1IX1Z3X1o4bzVYQ2RweTI5NkMzc2g0TTZWYS1rWmTSAboBQVVfeXFMT0RIWmt6dmdWV1phdFFMMWFPY29HQlJvaWk3V2ZhNnU0YnhheTlfVktPT0pibTgxWVdCalRKNC0xNXhfalowbmFzV3B4ZlB4MHVfelB6VnhYWDdnVjEyV25FSi12N05yamY3NFJPM211VlRTQ0l5MDBlMk9pMnBSQUhDWmhQY3R3OUYwcnM3SXp5MmFSSW12UkdpbHM0aXkzZ3JCSjlPUTROU1lJa2VVU0tIS2VpYnVzXzd3?oc=5"
+  },
+  {
+   "titulo": "Wall Street se contagia del optimismo navideño: Nasdaq lidera las ganancias y BMV cierra al alza",
+   "fuente": "El Financiero",
+   "fecha": "2026-12-23",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMmN1MEtxcEhXcGdjSy0tQk45eGVoSXI3R0NjcHJfTzlMaXRaUks0aFUteWNoWUNTVl9Ld1lybTBleHdBT1dWX3k1VVRodEFzbjZrdmUwOTdCZEUteVp3NVJFVXRucEJyRzRiMl9HWVdKSmJqTVFSV05DcXNXVjN6OHVhanNHMkNQODlua3pxM0RqRF93dWpTQzNwMkQ?oc=5"
   },
   {
    "titulo": "¿Cómo operará Wall Street el 24 y 25 de diciembre? Así funcionarán el S&P 500, Nasdaq y Dow Jones",
@@ -153,20 +167,6 @@
    "fecha": "2026-12-23",
    "ambito": "Mundo",
    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNa2JIMkx1eEJsZ3IwdUwtZ0VOS2ItZGlaVWkxbW1kM0lxUGJYUy1sbHNWejUzNllMVC00SXNFUER2cHVMTDRKbkZFS1JrdEtxVll4ekNlcFBJZzBZWnVBV2Vtdk5DZEdCSVhkY2wzelJrNktqVU8tNFotcDRYR3Zqd2N6QXY3NGdfMUViMTlXb25WNV9fZjRSMFJqc2FpUmVCdnd6WVhPOE9XTF9QVVJFa2pJTUxTNDRoSk5NQ2JUaTBtZUVGUFVVZzUtR2tpTlFTOENvOXZFY2lhN1dHZVQyS9IB9AFBVV95cUxOcmpNRGhDenJjVUpvTy16Slk3b2RCRTRLUkIzQmtXWEJYTmprSktYWkhFOEJUZXplLXpnOGVHUzA3by12WUhsNHUyUG95by1DRmVUYUYtVnpBbXNCcWNZdGVrRVdKeDg4Q3E3M244cTJFMVVXNGk4ZHQzN2VwaWZ3WmFDalpUYTYyVG1aOV9PYU5oSHVzUFRnaFhaOTYwai1VYndmdUs4Q1h3SGNqNGQ1ZnBSNy11VG9PNWxYTm5BMllnOXVwam14SEpjZXNNLXVKTW05X3NZWXZnTFc0b1l0YTVCVGVkdHJabExQU1h6R3ZZN0ty?oc=5"
-  },
-  {
-   "titulo": "Precio del petróleo se incrementó 3% en la jornada",
-   "fuente": "El Economista",
-   "fecha": "2026-12-23",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeXR5clQzMVBLZE9iQWtGRC1nUlQtUjkycW0xcGtQUEpveEVhdFp6aFpHWFllY1dRYlBwTEIta3lIdUZRZktFTGFORTJ6eGJwdWhYUjFlaDdWTnVtZW1RLTJybk50ckFlLW1fUG5xOXlHTFpJMHpQSEFEbXJTLV9WMWI3QVhDcFM5N19UXzBYVm5zS1hsMTJpTTF1RlhNS1HSAaQBQVVfeXFMTVpxR0phRmlkV0FXOWVrTUxDcWg1SWdBUy1rd2VvZnNmdHVfTUZwVXM1eklLMnR1VVVuWk0xN1dfWDRVbUhSQkpTZ19FczRyMVp3SUpYUVVUQlNJTWlEWjBwcnp1eE4zQ2twTTBhb0ZWUEVIUElUZ0g0WFJkWFc1V1dIbUkwQ1JmRWdWa25uNnMtMU9JcWg5Q29PaVFEeldpeko3VnY?oc=5"
-  },
-  {
-   "titulo": "Oro a la baja por tercera sesión consecutiva",
-   "fuente": "El Economista",
-   "fecha": "2026-12-23",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRFJrbEtoa1dvTTE5dzcwXzJOQnlycVpIcUpkU1pWWDVvNWs5RzAzdGpIeUs5MDdpZGZBSTBTM2VId0ZPMXFtVHo2TUh0VmpaVmJtRUtqREcwcFRCaFpVb0ZaOWprWVViS1dESkxmMllrSzMzdlJNUWNfRWVpQ2N1M2dOeFZUX2syVVZlRGRxQV9nS0ZkaXU5bWV5OVQyUdIBowFBVV95cUxOTjVpUTZxX1hTVWozNnF2WDM0UXNoSTFySDdNYUxzQ1ZfUFh4NUlsQkRZa1dUaVpnUXkyU0Z1M1lsRHYzYXpyblduMXRuZzhWZ0o0STRuLWdkYXQ1dFZCUVY0YkNMN0VpeFVSX1FEa1dPOUxHbTZGS1lVVWN0UlZHeGFzd3ZFbzROa0IxZ1ZxY2lwQ1RmNnNNVm80eTFWNTIya2RV?oc=5"
   }
  ],
  "tes": {
