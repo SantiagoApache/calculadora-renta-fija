@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25",
+ "actualizado": "2026-12-26",
  "indicadores": [
   {
    "id": "trm",
@@ -26,7 +26,7 @@
    "nombre": "Tasa Fed",
    "valor": 4.125,
    "unidad": "rango",
-   "fecha": "2026-12-25",
+   "fecha": "2026-12-26",
    "detalle": "Rango objetivo de fondos federales",
    "fuente": "FRED (Fed de San Luis)",
    "url": "https://fred.stlouisfed.org/series/DFEDTARU",
@@ -85,6 +85,41 @@
  ],
  "noticias": [
   {
+   "titulo": "Ley de Rescate tendría efecto en la inflación de 2027",
+   "fuente": "Valora Analitik",
+   "fecha": "2026-12-26",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9YSU83V2hqX1BvaDBvOEtWQVExOFJSMWx0ekpTVms2b3c1ZVJBUDQzNEZWMm9VZHU1SHhEMm5TN3FUbG0ySmZJUTk0YXVldnUyUmZmWHdBWVg1MGpwQXZFVGhyTzU1aldoWEZzUHNacHFZazNvRzgtadIBfkFVX3lxTFAycnBMQ29WVld1VWp1NjJKVU8tY01IUmJVZ2pyWDBrb3ZabzlVWHdJa3JDWk5aQ1haZjVGRzRHalIzZUZwaHJST2NuWElMSG9wNlp0NkhrTWVtX3AxQlVXN3lneFN1NU93b2NibmV0ZndKVS1DMzZ3cE81TEctUQ?oc=5"
+  },
+  {
+   "titulo": "¿Qué pasará con el dólar en Colombia? Anticipan lo que pasaría en los últimos días del año",
+   "fuente": "Pulzo",
+   "fecha": "2026-12-26",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPclBOR2czM1JfOGxEc1JEOC1Ybldmd3pYNldBc3JiRjUtOVVwV2t6M0w0RjlxMGNTU0E3NWVOc0RnMmxId3oyZVVkekxQX0ZJZS1DbjkyZmxVaFM1VEktc196elZ6MEcxdFZhUHRpMjdkcDVVRG5yUFA0SG1jYmJyOXJZLXJxUmQ3bVV3MTFXb1hKcGNETXpqOUJ4VmhqLXZGcTduaWZR0gGrAUFVX3lxTE5WZ1UxdDd2a0F1bGZRY3hlY1MwUGdfQU03ZVRLc0pVWXRmZkJzOV9EZ3hWc3lqaTk4OTNva3MzRzRIME9OX09aOVhCREVyMllOaGhnb2FXOTNZSTRadkxEQWF5OXhvaEhaM3BJc0FaWUQ5MFUwWFh4ZGE1dVhSSlI2VFJBbUpZbWd2Nk1Bb1R5Y2Ixc21VaFlFaElicnA4YTg5bjFxcmUydzlnbw?oc=5"
+  },
+  {
+   "titulo": "Cinco partidas absorben el 91% de los impuestos en RD",
+   "fuente": "Periódico elDinero",
+   "fecha": "2026-12-26",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTm9VRTJRcDZlZVgza1R5VXozOUdfYlh6dmdTSFFQSUN4LVR1QmJRb0RlLXlHcHZhRFdiR2UwSDI3WDRtM1J6dzBjNHcwWndjNHhtNi1UZ1RKUXdPYjZUTmtYV1R2WXVOMXUtc0VXdUk0aDg1TVVackdZZWhRSFlZWUdaWGlsb1VKU3Budw?oc=5"
+  },
+  {
+   "titulo": "Colombia enfrentaría una reducción más lenta de la inflación en 2027 por nuevos riesgos económicos",
+   "fuente": "La FM",
+   "fecha": "2026-12-26",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRkIydTlkcTN1T29fODNCSzQyNlVMYkNVaklqNVFuZkZGYzJEMGJ4LV9qTGdSc05nMXpwYWdwN25QYUFucUVDcE13SnI4WXRPQUROSWp5a3Y4LTI5dEJZSjFVUVI1bzlyd1FwUi1kVDlrR1RIaTBTd1cwRFJJbnctSXByTmVOdnRGQmtSOThEY0F0VG1LY2kxYdIBmAFBVV95cUxOV3dQZDNkQ2QyM3NSNzhRVHVSRUpMSEFzejE0SktKdTl0aXBmbVJ2a3Q2R0ZlaTVHZVoyVzdvbk1lOWxmN2psUG00WnRNazY1M2NnaWtFajJGd3pObGhKUklJUDJJQVYxMEI5TXhyMEw1Yk84M1JTYktWQzFmSlZYbjRsY0tnM3J5X0prVE5Ccms2ZEdHS2xhag?oc=5"
+  },
+  {
+   "titulo": "De la Espriella y Petro encarecen a dos manos el empleo formal en Colombia",
+   "fuente": "EL PAÍS",
+   "fecha": "2026-12-26",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSGJBM3hjZjV2ZmxVcDVKbmtuOUlWMVE5THg4aS00T3oxQWdKOXRCVXRUWXlBZ0tLWDk2aEhVX3NxZmVNbW1rWXJxMVpJcGZpaDdBa3FFcDRoUDJsbzBJRzAwYllzcWpkLVNBcW0zck53ZTBYaFdZYjRFTTNhM3o2dTZEME9RU2pNMmdsOGN3UjlkRTZmVkNWVjRCQmlWczBTWkJfMGJPT2xDcHQ5TkV2d2w4MDQyb3kyMW5ucDROU19yTkpk0gHYAUFVX3lxTE9aaTZLRktUWThrMXRidXZ5S3ZxTnlnR3BoT3I4b2Q5UHZ3N08zN2NmTG9ZUUUzMnZXYnZqdEYyWmVpT3JSNHJRZURud1pYSDlDM21wV0c2b1l5V2tuWGt5YlYtNGdoMExfYmEyX0NRdlk0UmE0WkJDMTNWRDRRc1ZVQTlLWFA1dlZRZ0VVUWZPRjRQR3pnNV9WWUN0TzNfMExNZ21RalM1dzRaeGhMQzN3WmwwS09VYS14cDgyemtZcWdFYUI0a2IwTl8tZk5WRlZvaTlraVFZTg?oc=5"
+  },
+  {
    "titulo": "Salario mínimo 2027 en Colombia: empresarios y centrales obreras revelan sus propuestas, ¿en cuánto quedaría este?",
    "fuente": "Newsroom RCN Radio",
    "fecha": "2026-12-26",
@@ -92,46 +127,18 @@
    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPc2dnNTlmc05teVgzZ1h2RkhPcU5MUFIxLUdKelpWSWdLdl9lREE3aDlXenQwQVIyZDM0NW1aSUt1VU12MG1Wa3VLVDFlMmk4M1pqS3FXeXh0dzVTLW51TXRuN3hqQnhPUDF6U2xuOWhKUFloZ3k1VkZjSHRMajNYM0l2WnFSTkNJSmRrRzJ3SEs1WEtyYndvR3hDdnd5eGRVNzhoX2RGclJjRnBHU002ejlqb0NTNjMzRm9MLU1wTDhSQmpSOU0xRktFeXI1VERKUThYZ1VaVTdha3ZZWUFJSGEzMA?oc=5"
   },
   {
-   "titulo": "¿Cuáles son las divisas más caras del mundo? No son el dólar ni el euro: así está el listado",
-   "fuente": "Caracol Radio",
+   "titulo": "El imparable ascenso de Anthropic en Wall Street: sus acciones se disparan un 92% en un mes",
+   "fuente": "Forbes España",
    "fecha": "2026-12-26",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdHJpdmVNUVd2b3NwSUNaMmd6R1VlQ0Uta3VCNVRxRVp2Mk5CeDd3SjJIRHJnUU1wbjhCTWE3Y0ZZeWR4RVBsVGRmclhtaFJTZU00LTBkeFFHWVNhNEFpLW1NazZjZ2pMakJHc2FiM216SDY1TzdIN1p5X1NiMkVOVDVsVmU0ZTk4OWVjSzQ1b0UwN0hiVTJ6elVhOTJWd1pIcVdId1ZiSlhNMU9QZHZ5VHRJaEwyUzJ1cnV1ejc1UDBXUdIB1gFBVV95cUxNNFVJSEhaVTJMVlY4OXJ2TlQ0a2k4dHZlcjZwMG1QcXRWdU9iNnNZdU5zUVM0bWVmNTRSOUdYMXJHMTN4dXN4MjgzVnpwOXNaV1R2RW9zQkhWVm5UdVY4bEloTmx6Tk53RWxRYU9SOGd6b0pMYjFCQkZ4M2NNRVdiaXlNWEFDdFlXMUl5U09GZVZjbUdsOHRVSkxuYTYxWkpEbExrbm9EQUJBeWxwcGNVNFZvbDlxb3plbDhhdURZajBTdC1qOV9NRkxxeXc5QjlsajVTaFln?oc=5"
-  },
-  {
-   "titulo": "Precio del euro hoy en Colombia: cotización de cierre del 25 de diciembre",
-   "fuente": "Infobae",
-   "fecha": "2026-12-25",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNDZKOVhrSTNJbTAtRnRqQnV6Y244cTJjTmZIQ21Obi1SNnhPNG9SaHVJZ3NCWWk5TGZQMDduTVQwRGhocVZZMHkzOUsxYldGX1EwOXdrRm85UXJCdG5hQmlCYkd4NWdiZHhBQTJpSGx5UmxOWms1V1JSdVdwdndsLWtESUJOQnpxSmF5QkZvb1V3UGVxRFluaEJ4ZkFWeXlQZVFTNXBUTnlWTFBtdzF5c19aRnVZUzBq0gHTAUFVX3lxTE5QSno5dDFPbEFKSUVuTC04OEVocnc2dXFjTjlfOHNQbzE4alQwdDBhSWNoenFCZjk3Y0FQaGdvbnE5RUdLOW5DWXdhNHFURmVYMktlbG0zWWJLZ0p2SlIwdjVVcFE0eDBsNUI4VHE0dzBwTzJ5X0R6YWZzbE5FYUJsa3dESzYxeXhsMS1OcGhjZEpTWlg4QzROYU16VW9OYk9aN09ITURJMU80Z1l2U1BoZ0VmcEhzUFh3TE5rQWhTd1QtdmNfNzNEZUNlVmtTYk5sWTg?oc=5"
-  },
-  {
-   "titulo": "Inflación en Colombia cerraría 2026 en 6,86 %, por encima de lo proyectado en noviembre",
-   "fuente": "Valora Analitik",
-   "fecha": "2026-12-25",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTTNrVjFYb2RPaTZFQ1AtTEhsSzlvMnRtc0E0SlROUEZSY3dacWNoN2MzLVRRQTA4cllKZHJvRE4wWDJ5UjVLRUdHZThWQktBbjNyMm9vVHdIUWtFc2VOX0swcDBMLXB5cE5jbzZTeXNMdGI5bG1jVDgzZFB3aHY2aUdTdEdMck0tV2dVVzVGenVSOFVhQjN6UTB0V0FHRWYtRDVrWXc3QlpwbDctcHkzTHdZUDNrQdIBuwFBVV95cUxQdDFBRzVmTnJ4aFZlNlRFa2cwQWZCblhEakw2cnR2WTBiZEQwSzJOVWI3YmUxcmNMR3E5M1BacjFvYVJ0akdUbWFUUzRldnlMc2QybXU3dEhiUFNNdGpKODNjckJ2dkViXzIzNWZnekRlTFFYX2FtX2hhTmVRTVl0RG5QdGlxTldIWlRwT0VlczRfcDk1RWlHbmVPb1U5ZkNrTTlWeE0xR2RLVjNxX3drVGozSVJxNjFPRmZz?oc=5"
-  },
-  {
-   "titulo": "Dólar en Colombia: esto se espera de la divisa en las tres últimas jornadas de negociación de 2026",
-   "fuente": "Portafolio.co",
-   "fecha": "2026-12-25",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPajViR1FlVzZHRm83ZWVHalpfY1JIN1NhcG1yYVdiNWZMam5pMVFvQmpCOU9NYTdlVmYwenpsZ2FBbF9CcGZQV3JwdlNIOWhCYnNqUUFJeWdwbE1aaXlsMUtHX2RKeE5nc1I5R05rNURESGdLM0RSTzZ2WUh0QllkREVaSlFKcXROWnNuLWFXaEd0MmJaajJIWXJCOVhNTWZCRTVXVTdKUnVNQWh1Z3Fjb3o1MzFTYWpubTV6LWxDeXIzMW9xNG12elIxWmFMaUdEdTM2dkZfUThsT1EtZDNKOFBFYUlzMUNGZEHSAe8BQVVfeXFMUFBxYldaRFg1aWFCU0cwNlgwempORWNvRVNmODg1NGJlcW9OVjRjaEN1T3NYOHBHanhYbHZhZkJXNk01aFZ0eFYzSzk0eTVESWd1c3Y2T2hYTDk3QUh3N2lkcWxVcC1nanpzSFZDNWdpTTFISk1KXy1xZWlCMUdwSEFaVnRlSU03eXg2NzJpRlpfRFg0SlZac2RZZ1hhakRtQndESnN5Q214dFMtdTdydlQtSmtpWmw5bmJVNWlWelkwMXlva1VUWXp1eVU0U0lfWGJIdkZwT3lGVjRQbHVzWG1NZWVhTF9GeDVucExxR1E?oc=5"
-  },
-  {
-   "titulo": "Dólar en Colombia podría superar los $4.000 en 2027: exministro advirtió por lo que sucedería",
-   "fuente": "Pulzo",
-   "fecha": "2026-12-25",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZ1dPTGRMWXBpRXBuQjU0Y1lnNlZ6UVd2YmpOWFpHazRFQnMtS25FcUJoNWxvbExqcjNtdnVCTGZNbnJqZ1ExS2xKTXA1dnV2bzI1d2paQzVXVjBxV1piSGVLWG5USFdtTkQ5Undubks5Z0phYlhnNkZxaE5mN2RkS3FaSDVENjloTGl1UHRveXo5emJSemNaX0c4Y2lKdjlja0HSAacBQVVfeXFMUElRdmE1MTRZSzNGWlJhclRvOEV4TDFWQ3hBWXJJODFMY1VFaXB1RklYVDNDNWNNM2NrNGdnNjdFTmx4MlQwUkxFN29FVlZDSTdsS29kM2cyMnpzLTRYdHlvSzdCRUg1cFVscWxrdEVMNndra0ttcFRzVDFWYkY5UmJ6Mmk1anlXSU9LUWxlQ25BemVDb3RUTkVKZGlNaUFRZlhPRXNkTTg?oc=5"
-  },
-  {
-   "titulo": "Las biotecnológicas se perfilan como una de las grandes apuestas de Wall Street en 2027",
-   "fuente": "Bloomberg Línea",
-   "fecha": "2026-12-25",
    "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZ0NORnQ1Yi1GNmUyRmtyR0FvWlVFSE1NUzFLbVFadnprR1M3OXgzdVpFX2EzV0VCN3Q1VTZ0VjZfdDZBVUMtMHNHQ0NSdmF0SnNwb04yZnpKZlVBQnVfUTd5d05OVHJzRnl3OE1zOHQ5MGh2YVRYdkVEVC1hbGtCNDVLZ0dBOWI2LUVGLWdsTnF5Njd3YkhQTlRsNWFnOEo2LXA2VHBrVXMteVdieW45bUlHWnFydDhlQUUtWEJEcF9BZWR1aG400gHbAUFVX3lxTE5ySG1RSDdraS1rem9rZXJnZ1NYWWxtYTJRNkFqcmJWWEhRdGVPb0ozU2hjX3B0MWp2TDJfcmdlS3JpMjNwZkJROEFTUDk0U2JQci14bk42WERXR0xvLURMeTNTcElXT0RFTzB4QWcxZlJmakVtRnlMazI0OWdzR3ZlMy00RTZBVnVfSVhKNGJ3UmJwWlVYNEwzUlJCWUdvY2VNSTNqVW82cGlzSFdYZnhqb0gtWldtZ1djUmwtVDQ4RnZVMmtEWVVWSEdDSGFKMXNrQ2t5UFJBdi1jdw?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOU0ZxZF9Rb1YwNnJ6ZTZoNmkzdW1kZnhnN1FTSjhJXzlQa21aeG1HLU92Q3lmdHdFUV9uLWItRHJnOTRuOG1mWjdmLVV1RkZvcjR6X1VXMjJSdVEtZ3Fqdks4bDEycTBCZXA2aThEV01MSndKQkhkZXdGLTVJZjdyOWpQWVFpQkR4VlBUSFpUN05GUEM0djc5VzhNMS01elNpenBtYVpPQmkzWmRIc0dhNXNRNzJOWXQ1ZzAyeUVfZzRxUHBpdHc?oc=5"
+  },
+  {
+   "titulo": "Semana financiera: los activos argentinos consolidaron una recuperación de fin de año",
+   "fuente": "Infobae",
+   "fecha": "2026-12-26",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYjhab29FQWwzMUMzMG1maG96dXNKQS1rSFJsc1ZiWW92cXo5SVJBOGFTMndxU1FMNEhQVjVLQ0RNUlpRZjBIa1ZadzBZU29tRzRVVFhYdWpqaUtUZUMxdGh3Z1NGYlNlNVNxZWF4WDUyb1d6M3M1Y1NfRjh4MF9EaHFnaE1LcXJMQXU0NFFpTmhIbXVJXzVra1JZN0VrS0xzcWExLXlQdUt3TkN0RFc1ZjJpeWJnc3NfWUhmUUVmTlBacHVDaUowRNIB4wFBVV95cUxPdTNtVVZfM19LZGhWcW53eGpNZ1pUUW90QUprVXl2SzlZekI4T0tScEVGQktvekoyTVVIWDhtT25EbEpHcE80aWo2cFNNRVNiNmZrbk9jWUwwUThaVzNMWS05TzhNdk01WGtwUE5aNlBoS0RFeU1WOGNENkZJbEpYdV9taTZvcEVMRU0wMmlzckpLV3lhcnVqc0JnN1dQS01mek9ncFYweWg0eHp0cU04R1NEclRJdnI2VW1QRGN3UXlrV1lsbkJCZl9lNnA2NEhuSE9MaU5COHZYNU1yeUZSLUR4VQ?oc=5"
   },
   {
    "titulo": "Wall Street solo logra batir al Ibex en 2027 gracias al efecto divisa",
@@ -148,25 +155,18 @@
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWFRzZFhXQVhRLXU5MEJfLTRDZE9pWEdjZ3YwUm1rX0tYd1BpRkNoblB6bU5uTnB6WDNOSjhBTkRaMlVsYTJCZmwxbktmdUNMR0NKUnN5aUtvZ1FZUy1wWXJQTEJPeHBPZlBJNGZfVTBnblV2dWtJRVhvbm1LS3BFWUpxdFB2WmVFZ1ptRE9ITVBZRlNzT2F2aHNTN1BzU2k4clpXYmhSbWNBTnlMd0FSYVBXY25IZnlG0gG-AUFVX3lxTE04dVlyaWlXMWVXSlVqMjdtOVJRNEpVZU5uOTYyZl9UVE5xZU9rYlNmd08xQlQ1UFpVMGZHNTd6N3RLY05oT0tESXZMQ2w5cnljLW51VllrOElwUmdKUldaT1MtNTdGWEF0SU93NmlCS0d4aVoyU0h2cUlPa0VfSTI5alg1b2Y5QTM4WWE5NnJna203Tk5IdWd4TWhVOE1IdV85aURqandmQl9QUUFQZjVmX18tSFBMdnJqbGUtMWc?oc=5"
   },
   {
+   "titulo": "Wall Street cierra al alza en la víspera de Navidad",
+   "fuente": "DW.com",
+   "fecha": "2026-12-24",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOejA1ZTlwWURkRHVYRjBRb0NrZ0xENlhkT19TT05kTXB3QVRNLWZ1NXZmQnY3V3dVTXQxMXhuRF92Wl9qUjJTTVVCOTFFeEE3UTY5cER4aXJOanVSMlRZWUtkR1FtVDZsUlFiU201TFgxNVRVN0NsNklpN2ZoakR6N3didGk5dzI3QTB2YU1tRWlIQU3SAZMBQVVfeXFMTkw3MEktak5xSUp5NzRRczY0ZDg1UTdJNmk0YXhQb1VQdHBHMzRuVDVCMl9KYjU0MnExdkhjYnp6bXctWnotcUVvV1Vjek1uLUI0YXduazlfLXB3SHBVNHg1OEZCZ0p4WmNUR2dvbnI2Y0dWSVplcWZBWXBINFRQdjJqNzlmSlVMVUlvVzZ0MVI0Z2Nv?oc=5"
+  },
+  {
    "titulo": "Dow Jones sube 433 puntos hasta 50,539 en Nochebuena; S&P 500 (+0.71%) y Nasdaq (+0.63%) avanzan con la tregua con China",
    "fuente": "El Tiempo Latino",
    "fecha": "2026-12-24",
    "ambito": "Mundo",
    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQZUNNQzBFaXZzZkdnblpyRFZxSWhLUGs4a2dhWkdTUURQN3NJczFQMFh3andBQVNtYVppVWFodGZSSkVUM1ZOcm1CYjJwUkpYSXR6UUg5OGxzRW1jWVBodkhuQUwwYXQ5a2I5U2NsalNIVTNSak8wWWhVeHRHTlpHYXJaNGttWnNlSkFHcVVIaG1wVVlXblhFN1FRTEtMdV91NTd6OVBPS0RvbTZmVTdEY1gtOGlqajFRbGVlQXd1cTFUdVlDbl9NYkc2QWhBX1kweWNHVjNGcUlWSkF0RHhiOVQ3SnY0YzR4enBxXzdCc3E?oc=5"
-  },
-  {
-   "titulo": "Las acciones y los bonos operaron con leves alzas, en una sesión positiva para Wall Street",
-   "fuente": "Infobae",
-   "fecha": "2026-12-24",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNW13ek9haUJyRGVuZTR0a3J1UWNCTndkeEY2ZlhWREw5QzlrMExjX3FrVEQ4djFlMWVuTm1Sa2xFNVhLRDcxVDBDcVpva3ZITTFhQktsVHU0S0dXWXByaXJxUkJTMGtleGhYc0dqSlU1b3hTbUx2RW9na2k0SGxKeEVCNDNmQjBIaTdIWDJPRHVxdVlGYjFHaEdYUklFT1dlOFlpQ0lfVlV0MEZCZi1zT2g0Ni1mdHNvUzFEQnBGUkdpY2VEbXFTd1Z3Z9IB5gFBVV95cUxPSC1ZVldEaU9nU2FTeVJrSl9wNXd1WFJ1WkJOQllGTVNqd3EzVFIxRkl1aXlWMWdSbkM1cDBKbXk4VkJoekhhTUxxWEZzVDEwVHpRUFFoZkNlQXFJWEdkb2FjM2NhVkM5OTFVTmUyMm8tSEdZczNDcHBIdFVydEF0OHFIckppWm5GX1Y5SzB6bk9SaVJfcnNmc1p2b3ZZOGNzLVIyY1UtYlVEeEJURlRrQllkWFRPTDkwblhZYmJ2M2FPNUl1QVdyaTV3LXZRWThHRmpwb0tNOU0xZWRLT3FiUGk5MTdodw?oc=5"
-  },
-  {
-   "titulo": "Wall Street completó su segunda semana con ganancias por el impulso de las tecnológicas y la tregua comercial",
-   "fuente": "Infobae",
-   "fecha": "2026-12-24",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVUZOM2ZHU2VZNGZUNTZyMEl1VGxzRjkzbVJTMWRZQUJUdVVnRy0tSnAyOFprWk4wemFEZ3RfOWNQTWFQXzBQMUptbzg0azFIbXpqUnFUNU8xanhZQWxHU0FIOEtVMHhvUGE1azFmemdNSG9uMS1yQmZIeHZGS3V1TGFHSzYzdVVHdENQbXNWbFNJakNUVnQ3NFZOa0dNVWViZW1EaVVFakFIWkZNRU16cHhvcGhRazMzVzdyWnZkbWltcWdiRFJIYlVNdV9Oek9LMXJqZWpUTDZMMlFGQlAwckRNaW5Sd9IBgAJBVV95cUxNNndWN0JIdDZITmh6b1NHUFFDWHFaNThTSXJPUHlZNTdNcVV5dGhwNnVjaUE4OGRhMzRhZ3ZheUtkYmh3ZmJzNkxpWUV5dTFzZ3FLVUF2NGlZb25xR18xd1dRcG9Wb0xkaXN1MEZzMFJMaVpaaW5ZX0ZaV044NDFCa2xZcGZNelEyUlpLbk5oWXl2Q3pMS0VkVWM3WlZoc014OU5uQVJHdWVheU5VdkVDN04wMmI1dHVFRWNSUF81bzlaTHVxT3ZGN0VkdWNZbklIWnhSNmZjcW9jZ0VKN1RoV29TblVDLWVEcE0wU2FpdUZYelI2MEdqX1hDc1Z1dVhE?oc=5"
   }
  ],
  "tes": {
