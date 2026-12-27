@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26",
+ "actualizado": "2026-12-27",
  "indicadores": [
   {
    "id": "trm",
@@ -26,7 +26,7 @@
    "nombre": "Tasa Fed",
    "valor": 4.125,
    "unidad": "rango",
-   "fecha": "2026-12-26",
+   "fecha": "2026-12-27",
    "detalle": "Rango objetivo de fondos federales",
    "fuente": "FRED (Fed de San Luis)",
    "url": "https://fred.stlouisfed.org/series/DFEDTARU",
@@ -77,7 +77,7 @@
    "nombre": "USD/COP spot",
    "valor": 3381.76,
    "unidad": "cop",
-   "fecha": "2026-12-25",
+   "fecha": "2026-12-27",
    "detalle": "Precio del dólar en el mercado (último dato); −249,13 frente a la TRM",
    "fuente": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/COP=X/"
@@ -85,46 +85,60 @@
  ],
  "noticias": [
   {
-   "titulo": "Atención contribuyentes: nueva ley del Gobierno De la Espriella permite reducir hasta el 95 % de multas con la DIAN",
-   "fuente": "La FM",
-   "fecha": "2026-12-26",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMjdmaFo3a2czTU03Z3Nxb2hubk9kek94N1NuQUJUeW9mcFdLUnE5YUFLQ3JiYjY0RU1lZERpMHY0M2JTOXNxQlhsQm1MbGVUMy1Zb3VYSTZMS01MSE5UcnhSTDAtWnUtMHBXdHl3djQ4TEU3WDdWSTdlVHdyTEpFT0pXckFaNjQtXzctZXV3R3BtekZiVTdUbmN2Vk5aalp6b2ZtN1ltZ1p5OE1DMURwTndPSTJ2V29ET1dJRlhMOV9LUzNjc1dYaDlwNkdXWnfSAc8BQVVfeXFMT2xMZnBVdjJheDhVdFRUZ25NOTMxb0ZyVEF2TldaR21JT21JQ2JNQzhmTWxZaF94RWNBbE9ielVwS1k1aU9iNkhMZW9KRWlxcmJLdHNaQU5CZFVESXJvamJhUWQxMVRRbTRDcGo1WFRENU93dU9KMnp3czhURlRMZjM2dFYzUFBjcGY5RlNiZXdIUXZTZEpfODJQbHJzQVAxWmlnLWI1TmNIU3VhTDlqVVZQRkFLc0d4TC15UGpQZ1NxMUtMQnFWa3lyMUVnY3pR?oc=5"
-  },
-  {
-   "titulo": "IVA Creí en Colombia: así podrán pequeños transportadores renovar vehículos sin pagar el impuesto a las ventas",
-   "fuente": "Infobae",
-   "fecha": "2026-12-26",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQYkdZYzZ2VUZEanZtOEM3UWc1RGR4c0Z5Z3h2MWZkZXhmUHliYjVhWWZKSDRqZk9qc1ZhX2hyc3p5b3pzOVdsYnZqenlBQkhHNDBYc3Jyem9zanFDMjB3ZlFrWE1qZXJmdkRQWS1FSnZLNGxaNkZQcmI0TWZ6emYyS2xFc2RpamxndUVIQkNQYWpZXzgzOHVHR0pCYTZreUFtUTFWYWpLYjhtZkt2eV9jVHFWcjlkVU4tMTBsdzl6SEhGdW1MMjJ2ZVBmZlZVXzJhYXdDUEJXaTEzYmx2WGVYTHA4Um5mcXJURkHSAYQCQVVfeXFMTUhFeUEwbFpCaGpyMV9vQjBCTHp0WlpSRkNjRjR6N3hGcUR6dGVnNUdIR3otVDh6M2Zoc2tKU09sbm05T3k3VkhmcHNFRlhtM1NWNE9RRk02dFE3MHdwODVLTW9mbk85MnNXajFWOTYza1d1M0l0N3liM1dvWGlKWVJYNlhZV0MzRlBxLTVraW16b0NJZzV5VmVaOTdmV2szekxSckJ6TU9qX2lNekEzaVZrb2s5V2MzOTZhM0VaeGpxbm5DcXVqTzVtd05kRHZBNGpVeTdnMndzVlBDSVhFWkRUTmc4anRGbnY1a1cza3lweklZZFlTWk5uRnI4cWgzWW92MUk?oc=5"
-  },
-  {
-   "titulo": "Gobierno De La Espriella reconoce que su nuevo plan antidrones sigue sin financiación",
-   "fuente": "Caracol Radio",
-   "fecha": "2026-12-26",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQT29GUU94T2lHVC11a1ptbld5X3RTVXBTYXU3ZTFyQ3dSNjdXbDdMbS14ZEpEbVFDQWhaM2ZGckF3SG93MDZmc2tUZS1pa2JOaV9yam9HeHBWVEtaWVpkMnZiRVpNbDVpNDREbDN3ZzhLY3dpLUdhWWl5eVRQcEhDTXNuNjJvcjNfcjdfUjdHUlE4TmMyTUc5OENvWVR5SGdoZ01kaVhMZ1YxWTZ0ZTBFdG5XMkpYWjJjRmszRNIB0AFBVV95cUxQeFN1dEZjMjFsdnZDLTkzSFg2V2w2bDNFaTJnQk9obVVtZ0h6WFE0eWtxWEtnbTZEY1hhTmsxRWlDTXM0WVk3eVNXSEQ5S0wzLW5qZGtlYzJwR1MtLS1zYngyTFZCS1pBeXkxMmhSXzJOX0VHX1k3c2JLUUtRQ1VvYjN0a0hVa0ZienB3QUJaY09tcFQ5NGZUSHBIZExxTzVKdXdpRmVmSENzTkFSVzBac2UtamRkaFBvSEQ0YW1PdUtHb2tPaDVhb2hkMjVSWF9a?oc=5"
-  },
-  {
-   "titulo": "Ley de Rescate tendría efecto en la inflación de 2027",
+   "titulo": "Primicia | Carolina Escobar vuelve a Fiducentral tras su paso por Hidroituango",
    "fuente": "Valora Analitik",
-   "fecha": "2026-12-26",
+   "fecha": "2026-12-27",
    "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9YSU83V2hqX1BvaDBvOEtWQVExOFJSMWx0ekpTVms2b3c1ZVJBUDQzNEZWMm9VZHU1SHhEMm5TN3FUbG0ySmZJUTk0YXVldnUyUmZmWHdBWVg1MGpwQXZFVGhyTzU1aldoWEZzUHNacHFZazNvRzgtadIBfkFVX3lxTFAycnBMQ29WVld1VWp1NjJKVU8tY01IUmJVZ2pyWDBrb3ZabzlVWHdJa3JDWk5aQ1haZjVGRzRHalIzZUZwaHJST2NuWElMSG9wNlp0NkhrTWVtX3AxQlVXN3lneFN1NU93b2NibmV0ZndKVS1DMzZ3cE81TEctUQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSkFwdmIyQUJQSEZmTUdIXzllbXQ0X1p1OTI0a0YzbWNta21FLUdDNy1FUVNFVU5nalBxME1uSGdOQzRtNzVzaTJEejlMUUtlSXVvLWUyNXVfc0plLXJVVzdRei1adGlPb0l6dXRRRUhncEhFX21yZDBhRGN6MzVYN2oyaGxQQWhxU0NNRDlRNlbSAZYBQVVfeXFMTnFYeVd1WUE1bnVjYmJKZ1JpXy1HbFR5S0tDU0RCYjFIdDFDVGtCLVd5TEVxeU1Ga0hWTklCR21GeHQxcmc5dUNXZmtrTF80ekIwRmJOZU12d2hFY1ZGdDhPaXdrRHVza1VLeUhRYkYxNzk4TjR0aGk2WmpzcXlFUzdkY0dEelAzUGpEUzBNUm0wWHJrMlVR?oc=5"
   },
   {
-   "titulo": "¿Qué pasará con el dólar en Colombia? Anticipan lo que pasaría en los últimos días del año",
-   "fuente": "Pulzo",
-   "fecha": "2026-12-26",
+   "titulo": "ABC de la reforma del Estado de De La Espriella: fusión de ministerios y recorte de contratos",
+   "fuente": "Caracol Radio",
+   "fecha": "2026-12-27",
    "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPclBOR2czM1JfOGxEc1JEOC1Ybldmd3pYNldBc3JiRjUtOVVwV2t6M0w0RjlxMGNTU0E3NWVOc0RnMmxId3oyZVVkekxQX0ZJZS1DbjkyZmxVaFM1VEktc196elZ6MEcxdFZhUHRpMjdkcDVVRG5yUFA0SG1jYmJyOXJZLXJxUmQ3bVV3MTFXb1hKcGNETXpqOUJ4VmhqLXZGcTduaWZR0gGrAUFVX3lxTE5WZ1UxdDd2a0F1bGZRY3hlY1MwUGdfQU03ZVRLc0pVWXRmZkJzOV9EZ3hWc3lqaTk4OTNva3MzRzRIME9OX09aOVhCREVyMllOaGhnb2FXOTNZSTRadkxEQWF5OXhvaEhaM3BJc0FaWUQ5MFUwWFh4ZGE1dVhSSlI2VFJBbUpZbWd2Nk1Bb1R5Y2Ixc21VaFlFaElicnA4YTg5bjFxcmUydzlnbw?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWmVQZW56bjlaeHAydXVzWGM1RDFxN3hJcllzUHVtdGJzdm4wd0JaZElIXy01SUJ5WnE4ODdWUHhfNEFibUQ5aFp2aTU3RjZYRjRQelJQTFhpUXc0VlBKWjExdWVicDR4aS11NHpMQkw5VVRjNW5sVmVyX21DZ1Rpd1oycG1HX0VWa25VWmlDWWVUbmhWWHBuWjJ2cndVaFBSUHZRNVFDSTBETE1lVExtaGVqTk8wQUc0MmV1VC1aRWgyV0FzUnfSAdoBQVVfeXFMUDR3amsxR0c3LWhETFRabVpOc0tUc1hISnlYdWttMU5IblZzRlNwMTdLcmlXRS1nSDdsTElyNllOS1RnNmFUS3FoRmhxSXhORXV1b1hCQmdZYTFFV1duM2FoZ0JId1FCbjc3S0Q5SnkwVGthcVkwaVdJSUVoUmt6cmk2dTRtYkl5YkVtU1diUDlTS3dPcVQ5WDJpUVFabk9MYnVjbU1SeVIxeXFXTDYtR3RwS0ZmQzV0NktSTjJpZW1tOU5ZTDVRUnVfZDNXSGtOSHFRWFVzSnoyZFE?oc=5"
   },
   {
-   "titulo": "Cinco partidas absorben el 91% de los impuestos en RD",
-   "fuente": "Periódico elDinero",
-   "fecha": "2026-12-26",
+   "titulo": "\"Vamos a vivir un año de vacas flacas\": economista alerta sobre el panorama para Colombia 2027",
+   "fuente": "La FM",
+   "fecha": "2026-12-27",
    "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTm9VRTJRcDZlZVgza1R5VXozOUdfYlh6dmdTSFFQSUN4LVR1QmJRb0RlLXlHcHZhRFdiR2UwSDI3WDRtM1J6dzBjNHcwWndjNHhtNi1UZ1RKUXdPYjZUTmtYV1R2WXVOMXUtc0VXdUk0aDg1TVVackdZZWhRSFlZWUdaWGlsb1VKU3Budw?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTjdYV19BQ3JINUdtR3pKUXh6Wk5uZG9pSUlWRkVHWkJpazdja3JhWGYwLUp6RzlsZEZXaUt3VEdQSjFlSy1FN0xIRkJPMXRaQ3U3NzBYdHVRNVg1V3luRHVzQWMxZllOQWx5MHdHRXpQYW9ES2J5RURVTTB2eGdzaEdGSEhRZ3VHeml2WTdKOEd4Y3pBbFlz0gGXAUFVX3lxTE01d0FVckExU3pTbFk0R1E4OWRBZnlqV3VHa1Y5M3hrTlo1WnJsYnJMYnJyZEs5bXdLNi1WS2VZaXhmVlVGRHpZLWc0LWJGME4xQlc0SGQyUWJMaEhPUng2bWJNTjdaczd4QWQ1M29mOEJmeVFMQmhWb2tGQTlxbEV1VWNTOFFNQTdDa2JjdTF0S3RfRjBIa1U?oc=5"
+  },
+  {
+   "titulo": "Economía colombiana: los siete factores que marcarán el rumbo del país en 2027",
+   "fuente": "La FM",
+   "fecha": "2026-12-27",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYl9rZjNrQmNJRjRiOS1RWGM2YWM0SWVFNnl4NGpPLVZOM2MxNkxNZi12MmNGN1lwTUp6N2UwdEc3SEtQTHRQZkFiNFByM0VtaTFyWlpzN29DbzhqNjBnVmY5aWpkVGxWNGJrYUVxRTNlMVBQN3dLY0MwSUFleWlxcGtQWG1NT1gzRHh1akRpY2tERjFrNlkw0gGXAUFVX3lxTE5jVmY4VnI4bl9DZnprSmZBRlhOSm9qSlV6UzJjV3NpeS1ad05UVjBEdG5jSU91WXNWM29aMHk3NEZWWjFZSlFqcS1yaDd6alNYSlVoVTZfNGtNeURpTjFLN3p0S2RVb2xMcXlPeXJjM0NablNwR1hyUG9aa2ZnalQwRkpuelQ4blhRMDZabVRQdVdHSDVuNlU?oc=5"
+  },
+  {
+   "titulo": "Este es el plan de Abelardo De La Espriella para eliminar y suprimir ministerios: SEMANA explica los detalles del documento",
+   "fuente": "Revista Semana",
+   "fecha": "2026-12-27",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQOGtQX3BBRXJfa2VTdzd4VGxyeVA5OHdjSG5FdFRBZVZNLUUwS0NQLWFJVWJvWWMyMGRCRzdOQUhrV2xRNE9mOWVqdFVQNF92MkpEUGphMGtaY0RraFRma01BRE1PWDNLY1VFamk1WGwzemh3WU13ejBjaENpc2NxMzN4UkpFZ1JlVXJ1V3pnZDNsUk41RGR1UktYalNFSGpOTFV0cE1TNTA1bGViQ2h4QjFMcDhNb2lYbUo4SlNEVGx5ZllncHNIbXNqcHFLZXhrN215WjBWWUthUjcyc3ZzbXB5RWZpSXpucDlNajExdTNLNDZoNl9OMnRkeENUQUFp0gGGAkFVX3lxTE1RaDluQmJJV2tkQy1xbW5vMGhPYnN0djBSV0RmUHVBN3FDd0hmQUtERjA1ZFlDa1kwV1hYM2lmVTRZb3BvMjRVSUhja1l5SWZOaDJMTnB6RFVtUVVnUjVQNkxGcmZzMnludFBEZnFSZ1ZpQkh6QzVhV016RHllRDZjdDhTOFNaYzl4cHc2S1hCaDdTOC1DaGhNeGhjYVdnSXRkck9nN253ZVlKbTE2ZlBvNDhhdlBqaWZpZ2ZKZUEwMm9fSE1TckE0bm5KUV85REJhQXYxSk1vTnhGTnZZODlnenJrbGc2SW5Ob2hLaTV1Y0NsOU93dFRMbWFmZGVQdDdpd25nRWc?oc=5"
+  },
+  {
+   "titulo": "Polémica por el Escudo Antidrones: qué quedó en el acta de entrega y qué dice hoy el Ministerio de Defensa",
+   "fuente": "Infobae",
+   "fecha": "2026-12-27",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPdndlS0VjdTd0QXktbE1yQmFaTDRheXg2MjA1dEs1Nk1qcVVyTTJ3SHhpN1dVUUVZNjdjdEhKOHpvQlFXbjdlc3NWRFJkaS1YVzlCVDh0eHR2WkM5aXBEeUhMakpMTF9kQ2lTOHhvUDhsbFpDSVFoV255X2c5cnpPRnpsSHpRVHlzdmZXSFFsYmh0YWdnbmJZbzlyaXlPV251bXZhWTllMlJGUGZqSmFoNUd3cnJreVdtVV9zTWNpRV9EcXI2Tm5LRS1mRFBRSmdwcUJMYXFmaFQwYzluVUpSc2J1UFjSAf8BQVVfeXFMT1BXR0hoOF9GeW9QTzdQMG9VR012bFU2RkRJNkZORGk4TEp4M1ZWMDh3bl9ZWE9TdjF4Y3pUc0ZLR2NNNnBhR3BSdjRRT1dqTEdiQlVxTWRjN1RNSFlXbmZVVk1HMUVJNDMxT2l4b2pfWERLc1VLMTYwWFZVd1ZEZC1zQ1BkZUpPVTM0T2RRejRiU3VjTzR3R2pJNU51eFNFelEwWmJlTzdhY094QXRiQTJqdGo1NzVVQ0I1NnRmWHhkbVhzYmlqRS1acWMyS1lNZlNJM01teEZGa1BvR21OWTBoVDY3V05lbkxSU3MyaHZ6TWQ0YTZJdmU0bS1HM0ln?oc=5"
+  },
+  {
+   "titulo": "La Fed será más agresiva que el BCE con la subida de tipos en 2027, pero asoma la posibilidad de un recorte en el precio del dinero",
+   "fuente": "El Economista",
+   "fecha": "2026-12-27",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQUzNkUVNRa3BYX2N3TW9QXzVMWUUwck9EYlJCZ1RabFhTMFh5Z2l4aEd3WDlVZGhxTEJYbzZOWVFRQ1A1c1Ixejhhdi14X2hfaDd6VXE5Q2cxd1doX1Fxb1d2T2psTm82YzRhSngxOHJ3eVJUcElJcUJVYnU0Vkp1QzRVUWJuRUk5N3c5bW5wWTlXYjlpVFA1dDJidnNPdXUzRUozYnRUTjVIR0tLdmVDdFhlQmg4RW5aUEpORXlXRVBlRm41R0hnb2VHTXJDbVd3U0VHX241RThDRG15RzVHeFdYbFBiZlBDZFZHd190WnM1WW11NGlXZE5kLW9Pc0N2eWFkaDJtV185ZnlCeU9mX1FpV3FXNkgxYW80MmIxS0p6cmlzN05UVG82VGd4UWNNVFB30gGeAkFVX3lxTE90b3BwRWgwanBaSDB2RjRLejhDUjNFanpUbVMwclVIUHFUY2FqcmliV196LW1GWlRlYmxqaGtmdE9UM0dpTWF5Q1lHWVFvelJrN0pRcy13eVhaSmtuU0Mxc1BVTDVnWHlmanNaVHdwMzhTRzlkNVIzeVJYYy0tTTRvdFVrN1Y5a1NNNE1PbDlkN1Q2WGMwQ1FpQ0hxWERySnpBTlV3Y295ZDZkb1JhQXYwRERNUnF3V2d0c1BiOVJlVGEzZ1BpZTF5TTdyRGt1enpCUEJTd29BNzhCbk5iamZkNkhzNUViVFNlYi1ieUtJMUNNUDNQQ3IxX0pDSHNIX2QwZHd3S3VXVTRkaEF4NjJuVFBFTm9pNm5mellXWUE?oc=5"
+  },
+  {
+   "titulo": "Un curso de altibajos para el petróleo y el gas",
+   "fuente": "EL PAÍS",
+   "fecha": "2026-12-27",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNalU1bnRGOXN4NXFWS0JRYUFaVTM2dnlPU3JRMDZYVVNXR1g1SWxqQUZ4cTFFQnhnTUpIRnJncU5NOVNrbTdZY09pSWxBTGVSQnJ1TkZxcWxxblN1TXNNamszanBJOFpvTFA2VDdrQ1FzYzlxWVZsdzNJYXFsT2pJbzhON040N1lVZHBBVExwMnUzOW5YNWt1aXVLNEpIQW9adEHSAbYBQVVfeXFMUENVMTM5dzdUSlo2NHZQNGxQbWFkMnNyRVBrLWJrT082QWh1WkdVU0FSWUo1MEJ0eUxrQm9ZeV9QSy1OV2JLdG51Z2tvbUp6aDQ5dmozRHhORU5OSVdXa2dFT3FFbVZyTjlISWRQbjhCdFNIamZ1RkxZSnlocjlIVjI5OElLdXZzT3otWWtTNWdWWFlSRWlRZzRSWjdjUFZwMjlDakdWN01wVkM5LTdabnBfZEJ4S2c?oc=5"
   },
   {
    "titulo": "El petróleo argentino tiene nuevos clientes y ya llega a cuatro continentes: cuáles son los cinco países que se sumaron en 2026",
@@ -153,20 +167,6 @@
    "fecha": "2026-12-25",
    "ambito": "Mundo",
    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOREVDMVBHUE5sSUdTS1I4Y2VKby10bTZWOEZZSjZfRk1BSUh2Q1RUSGhNZTZfbnNFY3NoM0FaeUFIWVdaQjNEQTQwZjZ1WTlhTWQtTXFmTlBTWWszc3VtR1RCYW9NSzlYOERuSk1BT1BZRFNzdzdvcjMwVDQ3djlUdUtObVNkQnhqY3FJY2l5djVwTV96dGpwTlVpVmRFektkaVJSMUkxSEJCSU4xa1lCSDJOSldrZWVQeXdpck56d281LXQ5cFlnSlRONUZyUG1XanloSUMwLXg1VXY0WlgydHpn0gHMAUFVX3lxTFAzMzBrYkhZQTVjb01BTkoxVUVIMDdsOWtFLW1LUjJYeUNxenU0bHZTbkgyTHNBRGE3U2YzaUx6a2prdFFFYTJJajJycHFlY0d2eVlreFVPSVNQRFlSRlRaOG1sTWRuVUVhVVZSYVcxZTc5UnhPUkJTajJFUHVhNnpvS04wM0U1M3FocUhPS012SXh5R1F4Z0ltNjJiT0xnTWladnZQUFlrQXpyR1NkTUpSa29ZcUJkTU9QMDhKQjllb09lUjFwcE5yaG1HXw?oc=5"
-  },
-  {
-   "titulo": "Analistas anticipan tasas de interés congeladas o al alza en la primera mitad de 2027",
-   "fuente": "Valora Analitik",
-   "fecha": "2026-12-24",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWFRzZFhXQVhRLXU5MEJfLTRDZE9pWEdjZ3YwUm1rX0tYd1BpRkNoblB6bU5uTnB6WDNOSjhBTkRaMlVsYTJCZmwxbktmdUNMR0NKUnN5aUtvZ1FZUy1wWXJQTEJPeHBPZlBJNGZfVTBnblV2dWtJRVhvbm1LS3BFWUpxdFB2WmVFZ1ptRE9ITVBZRlNzT2F2aHNTN1BzU2k4clpXYmhSbWNBTnlMd0FSYVBXY25IZnlG0gG-AUFVX3lxTE04dVlyaWlXMWVXSlVqMjdtOVJRNEpVZU5uOTYyZl9UVE5xZU9rYlNmd08xQlQ1UFpVMGZHNTd6N3RLY05oT0tESXZMQ2w5cnljLW51VllrOElwUmdKUldaT1MtNTdGWEF0SU93NmlCS0d4aVoyU0h2cUlPa0VfSTI5alg1b2Y5QTM4WWE5NnJna203Tk5IdWd4TWhVOE1IdV85aURqandmQl9QUUFQZjVmX18tSFBMdnJqbGUtMWc?oc=5"
-  },
-  {
-   "titulo": "Wall Street cierra al alza en la víspera de Navidad",
-   "fuente": "DW.com",
-   "fecha": "2026-12-24",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOejA1ZTlwWURkRHVYRjBRb0NrZ0xENlhkT19TT05kTXB3QVRNLWZ1NXZmQnY3V3dVTXQxMXhuRF92Wl9qUjJTTVVCOTFFeEE3UTY5cER4aXJOanVSMlRZWUtkR1FtVDZsUlFiU201TFgxNVRVN0NsNklpN2ZoakR6N3didGk5dzI3QTB2YU1tRWlIQU3SAZMBQVVfeXFMTkw3MEktak5xSUp5NzRRczY0ZDg1UTdJNmk0YXhQb1VQdHBHMzRuVDVCMl9KYjU0MnExdkhjYnp6bXctWnotcUVvV1Vjek1uLUI0YXduazlfLXB3SHBVNHg1OEZCZ0p4WmNUR2dvbnI2Y0dWSVplcWZBWXBINFRQdjJqNzlmSlVMVUlvVzZ0MVI0Z2Nv?oc=5"
   }
  ],
  "tes": {
