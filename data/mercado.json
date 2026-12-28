@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27",
+ "actualizado": "2026-12-28",
  "indicadores": [
   {
    "id": "trm",
@@ -26,7 +26,7 @@
    "nombre": "Tasa Fed",
    "valor": 4.125,
    "unidad": "rango",
-   "fecha": "2026-12-27",
+   "fecha": "2026-12-28",
    "detalle": "Rango objetivo de fondos federales",
    "fuente": "FRED (Fed de San Luis)",
    "url": "https://fred.stlouisfed.org/series/DFEDTARU",
@@ -75,70 +75,91 @@
   {
    "id": "usdcop",
    "nombre": "USD/COP spot",
-   "valor": 3381.76,
+   "valor": 3413.49,
    "unidad": "cop",
-   "fecha": "2026-12-27",
-   "detalle": "Precio del dólar en el mercado (último dato); −249,13 frente a la TRM",
+   "fecha": "2026-12-28",
+   "detalle": "Precio del dólar en el mercado (último dato); −217,40 frente a la TRM",
    "fuente": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/COP=X/"
   }
  ],
  "noticias": [
   {
-   "titulo": "Juan Daniel Oviedo alertó por la economía de Colombia en 2027 y pide moderar los gastos: “apretarnos el cinturón”",
+   "titulo": "El Banco de la República explicó cómo el aumento del salario mínimo de 2026 presionó la subida de precios en Colombia",
    "fuente": "Infobae",
    "fecha": "2026-12-28",
    "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPR3BIclRQdTFFQXRaUDVEQ1BHWEFDc1NJSkJZb0RDQm5kZFcxM3JDRFpjczVqYzRFVHpuYVFCLW9ydlFZQzNaV3QtVjJyNVRJR2VJYXVpYWpTTVV3MVlHVndEUHEyb3pzVF9XUGJnellCOTdmS0FiTERISmlyOERtdnFiU2k5X3JKYThwU25jak9JVXpycW9xMWw3SmZnZ0NjVFpnd1JsRFhVQ2pMMnk0d1c5V2EzU2FYQnhYTFZWOEloYXRZVEtvU2otVDlzajYwaC15aHhHNlMxMk1JSXhaNDAybUJCN3NvLXFF0gGGAkFVX3lxTE5DejMtZE80SDd5N0p2MXlfUmFqcFNuZXFpeHhRVzY4d1NJUDM1NHhIYk84STRxTGJua0g2bzUxMFl0UEw0bTJrX1pyQ3pzZ2V0UHl3MlBONDgzbXlvNmN2VXFzRllfUWxFbnhybDlhNFIxWW5PNmNaUFdJbVF6QkluQm1CTU5aTWN1OFQ2X0lCdUtVU2hPMHgwQ0pibkFhRElKR2JCZlZZMEdLd3p3azJqMVFxNS1tX1NEcVlUWE44QTY2Q3JYNFYzN3U1aVp4NHpZaTVadVpvLUFOam0zUE14bjAxbHN0aTdZeFpyQ0U1M2JHTDJ4c05lOGFfXzVGMWVIZWFvNkE?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPcGxHVmpOTU9HLWd2Vm5PMlZKcUVDWEhzblpCUFE0VktjdDR4UDVQeTNab04yeXY2Q1F5YUh6UEdLRUNPX0hRaVlGYjdDSTFLamEzcWhMS1JxM1d3NjBTVy0zLTI5YTRQUmt1OUpSUnZHM0drell3bnNhZWlJZUdLM1VLMlo2VVROcWhjSHNvMU1TcDlRMWU2X2Z3QjZ2OWlIT1BiZ183XzJoM0RJY3V5Y2ViMmJ0cHBEZ3dTY2MtRmlCTHQxX0MxSDZYR0VRUndDQkxuT205YzFSakQzZVFYblhQXy1wSEUyUmttc3Y5QnM3VHN20gGPAkFVX3lxTE1fRlNXdmVOdDJvODZQOXlxODE0UE40OVhVZmFsQUJSSzNnb3BSWU1Fb1lYY0Y1RTRuU3VxbkJpQXRxWEpqd0NXcUVEXzFLRGo3SEdxMFBnX1dBUHFsdUc4SDhlVU9va2RrbGZBWHd4eVM3eVkwYlBadUwyV29USHlEV1RwVGNzckp4TGptV0NHM0FsWEcxVllkd2RWZl9FQzZnazdXT3kteklYTmVuUXhiY3lyeDJoUWl1d0tfVV9kRzlxZkU2bFAwT3I2ZXFjZEFod01HdXZfd0hWLWRiRmN4aG56WDFQeWZMN0JhMVJmWE9hNFJGcnhtdUo5UGF0TE0wNVVTcFJiWVdvNk1ELWc?oc=5"
   },
   {
-   "titulo": "Impuestos de la Ley de Rescate del Gobierno encarecerán el costo de vida de los colombianos: alertan por el precio de la gasolina, cerveza y celulares",
-   "fuente": "Infobae",
-   "fecha": "2026-12-28",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQTElvNWl2Z0lIdWRNYjNrbWRSZmhCNDlTbjFzT3pOLTgyQWtxcVZOV3pZYzRBcVZwWkpuT1NLUnI2UFVOcFU2QVJqaXA4VU5CQXNSMUNNYy00RzFhdk0tWTVJY2l3MlFyX2J0a0dscVAyTnFoUU1SeGk0OFpjNW85LWZaSWFMd2VQNnlTSlpXQkNROHh3NDE0bjJJb1E5bGZMZ0x5SU9Qd1R1TmR1WFBEdmdHUEpFck81aV9RMTdkbl9DdGVvMVNKakdJUG9hMWpTSTNjUnkyY1EzOGdBTHc0OG1LMnlmOEdwRXRvMi13ZllRcWk3UElqdXhZYzNndWhPaGg2T0pqVkYtVW95QTU3Z3l4TVZvS2F5QTI5Xzln0gG4AkFVX3lxTFAzZkZkOUdxZGhlX3JGNHo2UWhTMEJDbGN1aVZqNmc0c2lEaDZ2MXFFc295NERhWE8ydTRMRjNXS19vRlNDRFBUaG95WW12RFA5MG1Ec19GX0VkVjJzazVXVmlDanNsWEJYZVNXbU9FUUlfRWF4Zkl3bV9PWWdjRUNYc1NabWNYN1Blcm1icmhqc1JjUHQxS0J0YzIxcXJNalFMdFNSRU5ycjlfQjFhaWRRVU5FUVZ2YzFldEhZcWZoYjUtdUFOdDZSN1lVZ1otR0lWdDJBX3VuRXEyaDk1M0drZk00RzE4WnZlTU9sTGM3MS1WV1E4V1BXNVdia3RCVWFzWWZ6NHlaVWRyWV9aNGIwTUF1WjhMRjBXTEFoVnpMQXBlY0Vfb0JHZnlMNUpiS2ZBSE9XQjJxeA?oc=5"
-  },
-  {
-   "titulo": "Precio del dólar en Colombia: así cerrará diciembre de 2026 ante los efectos de la Ley de Rescate del Gobierno De la Espriella",
-   "fuente": "Infobae",
-   "fecha": "2026-12-27",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNVktrYlRwaDlVN2ZCb1RTWDNmRC14ck4zRlJnQTd5ZzFNWUVZUzlWMVI4ZHdmSnVyd2VQSVJReXp1cXZpMU84RmVqVFNycG00M0lfaDhXcGg3azZja0xSTGlGdmRONVM4Z2xSLXNMa0hIYnlUZnFwdU5wSjdsNE9rU2xINzlORmJvbWpQaVpxZXl1SHBmU2YtWnk4c0cxWThWaUJfTVFTT3FGc21mQmxheE5CTkFrWlAwVmI1NWQ1QjVGX0llQkpNOFo4Tll3SzRRVTl5QXdPU0JMOVA3VUNjT0h3VXgwWHo3bHBUVjViVWR4YVVsY3ZGV2JXa21EV0XSAZoCQVVfeXFMTjZxdk5MZ0xRWGxnY1o0b2F4ZnFKc1Z0eEJob2hMRDAycFFsN0VqTldRMHlKR3dPTENqWlctOC1CUGZPU29pTzlQb3lwdnpvbmNwWl82Y0lPd1ZWVFRMRFZRTXlsYS1BM2YyZWtoeHRUSVlZdm9IdkRyWEVQYmtWOGhEQXprUTB4V0podDd2SXlMNk1jbGNncDJGQXp2Y0xLaEliRzQzaXozN1dhTVYyNW16U2tXRUZHQmN5YVo0TlBfd256WXRvU2hsRlpmQmFpejJ1bXJlUk5XblZKZHhfYk5SWVp1QmphV3FLODBrUUJYdE81SEJCNkFJUzRwdzMzOXVINTNsZzRiU2EzT3QtcW45R0dtOXh2dkNB?oc=5"
-  },
-  {
-   "titulo": "Primicia | Carolina Escobar vuelve a Fiducentral tras su paso por Hidroituango",
+   "titulo": "Atención | Canacol no podrá terminar dos contratos de gas clave en Colombia; recibe aval para acuerdos ya",
    "fuente": "Valora Analitik",
-   "fecha": "2026-12-27",
+   "fecha": "2026-12-28",
    "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSkFwdmIyQUJQSEZmTUdIXzllbXQ0X1p1OTI0a0YzbWNta21FLUdDNy1FUVNFVU5nalBxME1uSGdOQzRtNzVzaTJEejlMUUtlSXVvLWUyNXVfc0plLXJVVzdRei1adGlPb0l6dXRRRUhncEhFX21yZDBhRGN6MzVYN2oyaGxQQWhxU0NNRDlRNlbSAZYBQVVfeXFMTnFYeVd1WUE1bnVjYmJKZ1JpXy1HbFR5S0tDU0RCYjFIdDFDVGtCLVd5TEVxeU1Ga0hWTklCR21GeHQxcmc5dUNXZmtrTF80ekIwRmJOZU12d2hFY1ZGdDhPaXdrRHVza1VLeUhRYkYxNzk4TjR0aGk2WmpzcXlFUzdkY0dEelAzUGpEUzBNUm0wWHJrMlVR?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQzE5UzRIRTk4b2F1OEhqcE1jUGJrTVJQVjdpN3pwWjVIc295ZWExdlFuYkRLRzVQd08wa2NoenBVV3JDOXhvd2JXUWFGOC1lbFdrZmYzSnJUblFNTjV1RG91d2EtanNRc2wwdV8yeTJmN2Z5QTlpTk95VnNqMnJoaFVYdDZqRFZuZ1p2aGxvTXBHdk9RMlhBVjljeWJsZ9IBowFBVV95cUxNOUgzLWo3Z19wYWZZRlNuelRNblVadzdWR1FUWk9WUnVfQnlBWmdiVGNFcHBoWkpOZ2hoMFV3ZG9wOHdDS25veFVEV3YyZ0QzSTltaHZVM0F5YWpOV2YwRlJrb3J4RkxhV2JsNFkxdFpOQlowYWJUQzZFVWk0blJ3Sy1RZXQtLXQ5dXFlOTRTXzUzb2NPcHduekJaVENtSGp5Tzhv?oc=5"
   },
   {
-   "titulo": "ABC de la reforma del Estado de De La Espriella: fusión de ministerios y recorte de contratos",
-   "fuente": "Caracol Radio",
-   "fecha": "2026-12-27",
+   "titulo": "Inflación en Colombia seguiría subiendo durante el primer trimestre de 2027: estas son las razones y las proyecciones",
+   "fuente": "El Tiempo",
+   "fecha": "2026-12-28",
    "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWmVQZW56bjlaeHAydXVzWGM1RDFxN3hJcllzUHVtdGJzdm4wd0JaZElIXy01SUJ5WnE4ODdWUHhfNEFibUQ5aFp2aTU3RjZYRjRQelJQTFhpUXc0VlBKWjExdWVicDR4aS11NHpMQkw5VVRjNW5sVmVyX21DZ1Rpd1oycG1HX0VWa25VWmlDWWVUbmhWWHBuWjJ2cndVaFBSUHZRNVFDSTBETE1lVExtaGVqTk8wQUc0MmV1VC1aRWgyV0FzUnfSAdoBQVVfeXFMUDR3amsxR0c3LWhETFRabVpOc0tUc1hISnlYdWttMU5IblZzRlNwMTdLcmlXRS1nSDdsTElyNllOS1RnNmFUS3FoRmhxSXhORXV1b1hCQmdZYTFFV1duM2FoZ0JId1FCbjc3S0Q5SnkwVGthcVkwaVdJSUVoUmt6cmk2dTRtYkl5YkVtU1diUDlTS3dPcVQ5WDJpUVFabk9MYnVjbU1SeVIxeXFXTDYtR3RwS0ZmQzV0NktSTjJpZW1tOU5ZTDVRUnVfZDNXSGtOSHFRWFVzSnoyZFE?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOdk9qUTZZY0hFLVZ1Ul92TEVRb2l5bWVQeC1ma1FEY2QzRnJhNE5fSThSY0RSaU4zdkFfMjhscnIwem1MM3EwTGM4cW93aTA3NS1pTzlaNDBIZFVTWWRnZ0FQZW1WZW41RHFScURVaGVtM3c5QlJZdlNNdTZVbWVhZmFvWWFpQzA2QnRBYlUyeXhrNHlrdGVyNXN2b0o0czZTTnJudmh2cUJiZ1lzRnRRME5aNTd0dGtuaFpSOVNCWlFhdVpVajE1WnhuYno4V0tOVGF0dkM3VGt3Wm1GbEhJVzNMWnhWNTlRX1l1X0VhSmljdU5CNDFLelBETQ?oc=5"
   },
   {
-   "titulo": "Corte Constitucional puso freno parcial a la emergencia declarada por Abelardo de la Espriella tras terremoto del 10 de agosto: anuló varios decretos",
+   "titulo": "¿Tiene oportunidad América Latina de superar el reto de la baja productividad?",
+   "fuente": "Periódico elDinero",
+   "fecha": "2026-12-28",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWmJGVnJnUmNNLVJvWTFZdWI0YS02dDFrRUFyWTAzUVQ5eHhtTE5hRUNqdnR1eXJLZ2hTd2FFR3NDVDdBMWt4X3UzRTBQTk5iaFM3OG9SQ2VaajBqUl9odXNEMjVjaFZQa0VxYU9OUktxRnRuVWxBZTdZRXN1bDhOVGVHcm1PRG1ydG5sMmc5V0c2eHhvWEhsVzc1U0M3ajdacW9DSGg4aE0yUngx?oc=5"
+  },
+  {
+   "titulo": "Alimentos en Colombia cerrarían el año con importantes alzas: estos son los productos que más encarecen la canasta familiar",
    "fuente": "Infobae",
-   "fecha": "2026-12-27",
+   "fecha": "2026-12-28",
    "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxON3V5RURUNjdvU1BPNkh3eW9QYVJHTGFoREhGMDV4alZFZ0xaSml0YzdRY0dmeDgwdUxfa2dPUWhIX3BLcFlJZkIzSlJ4T2taTm9uUEtJQmhrQ19MUTI1S1FISXRNMy1pZGFxVTYxY0FXeDBZMkxZZmR4QUpGX3BGdHdHOTVvdm16cU52V0dsaXhNMTFNakI4QjA4U3ZlNmFvRW9SOUtXR3dybHFZSTcyUGc0eEpLWlVlRXhTOHlTaENyaUlUMVQzOXlHaWptcE9pNFp1TllHU1Nma1BCRWw4cHE2VDlVdDItb0ZUby1ZMUpleGJ0SkJTazdkSXFtVHdwQnJxcl9vSkpZSzJBd0hzblFWeEZBM1FFZmdCMm1n0gG4AkFVX3lxTE9qOWxPeDhmVEJReXRjel9qLUdPR2tTdXlQZ1NzZV9Dei1yeWtGbkRjd1FvZ0k2M0NwQTByRXViRTJDeVQyUW4tbXUxd0lVVjc4MERVX0gzYnNTR1JqMUVsaWZJRnhobGo2VWRxcWFpYVVtTjlHZ0JsOEYwRUI3VEliNlNrWHdUNnF5a2pLei0zczg5c21vdGoyZjJFcjJJZjlHTzZBanZkVzBSYWNsM2tkRzEwTEVpRHh4Y0gxRlViS1BnajA5Y1lTRjVYZm81emllUTE5WHJoUmN4YXBIdGxsVzFTMERlMFJ5MFFwM2ppXzVkRWNlWmpOZ3JDYjJBRnJVS2lra3FGWF90ME01YXdYcE8zZHBvZlcta3lJWkV2Zks3QVo3LUhPOVc1T2tFYU9xeWZ4RXdDQg?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQa2pDa0hYdVlsLVNMWEZ4TktJUjl1UHhacFhLdVc3aFJSWS1TMWZzTm03c3hlcC1jRmN2ajlKWWNaeE5jbGJJTzNZNml1MnpPeWdaZXhjc0NYUDZMWVZaeVRubEEwTzR3UzdXQXFENTR6dWtVUXBYcmhwVUNhNkJvQl9WUjhNSFRsZkYxZV9CRkx5THpUeENrNVVBQUFmQWlxWHNHQkNVdHFxQTVmQndkV3ZWRnQ4el9uTTB4ams0TmZ5WWszZ2J6ZTJIVHNvNFpfX1I1RjFTXy1vV1hiNVlGeGl2WkZTZDJOMERRbzZPTUowMEVJcEhRT216Z9IBlgJBVV95cUxOUGxVVjJ1NmNrZXF3enhVdXNyVU1UXzN0MGh5a3V1T2UwRWFHd0lueVM5ZHNEU2FEdFA3UWhSSGp4Qk9tWUpaaVA4dUNadzl2WXZZWEJWMWoyT1hoZ3Z2Rnd0ZHR2MDVINXcybW15ZExRek5VcXp1VGxmOVl0ODczYW1VYThVVjlqcGVkYTFVNmxVWldvSWhVOW9wSkV6dkxtM1J6Q3BEMXJTSGVhS0VEanFNWnZud1ZDN0VaTExuQTV5Qkk0Z1YyVkFCX1ltaWwzYnBfUGo0RFZfTEN4UG1IRm4zcVp3VTY1MW9GVGZIM1RMbFRIWE9xSlJ1N3Vud0pONzNxeDBhVjVWTno5OWZPN2xZQnBZZw?oc=5"
   },
   {
-   "titulo": "Divisas asiáticas: El yen toca mínimo de 5 meses por riesgos inflacionarios",
-   "fuente": "Investing.com México - Finanzas, Bolsa y Forex",
+   "titulo": "Precio del dólar en Colombia repuntó hoy, 28 de diciembre, en medio de las tensiones entre EE. UU. y Cuba",
+   "fuente": "Noticias RCN",
    "fecha": "2026-12-28",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcEROaW93cWNKa0FYMy1KUjZEeUZKbDNzVUdQVkVmcFcyY1VSdmNFNkQ4MENObUttdUhmcVdodmZybTB6ZkdBem5HVnYyMloyT2xtTFIyc1ZIWFpRTUp1NnpMbk8xME5QM0FkZUt3REZKZkxsR1dwU1d6Vmd1YlZmbm0zVDVjWDlJMHczX040SUxoRTNEeTFqb056aXdxaFlQN1lFckJnS0lzLV9sSXRDb1VxbDVYY1J0djJSQmVMdEU?oc=5"
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeWRMR1ViQnZwLV9FZmJLcGxUd2k0MGgzSjhvQ0o0WFBoQUN2RElyTlpEN044M0FIMVlFbVRwX0FTY3J5RzJUd214U1d5VEU4SDdpWkx3aTA1Nm4zVDFPQURhZmNPSlRKWDhmd1JDSTZ1RXBrZGFkelZISkt6Ml9tb1laUzhfY2c1SmRUOXFKY2NmZV9NaXBIS0RIRVdpZnRMSy1JcXFtRdIBpwFBVV95cUxPQW1wNkRGbHZsaDF4Y25uRTFSemxXVWQwTG84R3RoUUZoX1ZtRUxKY1U4X0lVREd6eG1QSDRtbmNnV05IaTZVc0IyWHhBaVc3OGlIYUFtT0o4a040LVVpUmZMNHREN3ZrTFp2Y3RVTkpBc19xZWttUnlvSTc4MmNaSnlERTA3bHh2YVI3dUc5OVVhRFBmUWRORjlxQ3JoVFRfNVdMQ0kxWQ?oc=5"
   },
   {
-   "titulo": "Inversionistas esperan las minutas de la Reserva Federal",
-   "fuente": "El Economista",
+   "titulo": "Trump ‘golpea’ a Wall Street tras ordenar ataque contra Cuba: ¿Cuánto caen las acciones HOY?",
+   "fuente": "El Financiero",
    "fecha": "2026-12-28",
    "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZ25TX0hhYW1GRzNEVFhjUkd1dzJfeE9CRm4xUDRCUUdfaWl0U2dxSDYxZUl5Vm5VdjczaWRWaVNMTkVuNzFoUDdtQ21MZXMwVzZZbWZHMjBvS2o2amx0RHdUY0ZPMHUwX1RweU9IR2I0THBUdl9MR3ZJWXM0TTBsM2dJand4bE9wakpfWFdsNkEzWXV5NWlkcXB2SWtmZHhTOVl4N0pDY0NHenFP0gGyAUFVX3lxTE0tOG1UNGM0UHkxdExRUExzaXczeXZvQmxGTzQxWFVzTUlRRGl4VFpaOG9VUGJNeFhTYjRvcy1ISlFIR1dfTUp4VkFmdHlnVndfS0haZUMtc2hTeVFPQVUxNDZtM1NZVDY2SjRKVjRya1JwUDVqckpOQzhabUU4VDVrQTdFYlNsR3NobTJJR2o3RjBUcFdTdzBORTVVUTJMdnpobFluMDJ1d0RkSWFrdHRkRGc?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaERQS2l4OFBEMVowLUlhaWRiZE1icDVjNmdyNERIaHF1cFAwc2c3eF8wVThLUTEtZHYwMlVCWmo3WkxLOE5UclhyLWcxOU5LRHAyYU4xazZXSUctc0pJdUJKZDBBRW9qQkIybFVnRUI5eXd2N2Jxd3JObmdiYjdUeDVsamVYc2VfQ3d0NERmRXJETzlSRXVCWmdPcDk?oc=5"
+  },
+  {
+   "titulo": "¿Qué le trae Papá Noel a Wall Street? Su repunte podría determinar cómo la historia verá el mercado de valores en 2026",
+   "fuente": "Forbes Colombia",
+   "fecha": "2026-12-28",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOTZ6OXNSVi12WHpOVVd4dkppQmVrUVRibWFndktQRDlYTDN2b3JEQjcyUVlUMkgxcWhRMTZhR0FJakZ6bmtHWlVPNkEyZXlTdGRCNmV5aEdhZXhuVnNXWVQ2YkM4MXZzX0tzdTdydkRZbGpVSG1EX0VWV0pYLWZTLUNmLTlSWGlxTEtTNHBRLVg4eFRWZklsZ1hkQ2NPZmQ0OVRSU1ZPTU80N09IS3NEU0NISW9aRWVv?oc=5"
+  },
+  {
+   "titulo": "Premercado | Bolsas arrancan última semana de 2026 con cautela: futuros de Wall Street retroceden tras",
+   "fuente": "Valora Analitik",
+   "fecha": "2026-12-28",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOODd2akJ1eWRRYUNZYXlaeUUwb1VnUG5CakhJQXl0YUZWVWxON3dBSXIxR2xCUzcxRnZHbGdkbjEzeDlQdUt6aERqdy1KbFRpZDdiaEhINF9PRWQ2Y2JkbGI1OGpRSmN6TEhHRlJyd0hYaWZKNlNSOG1SOC1BSFA4YkxqRE5ldG8zV3ZZbW85aFFlNWZJT29pUnFFdXlrZk9fY2Y5bHYtbkpCR3NtV2hrakZUV2lpUFFTV3FaYkxpT096aXg0YVZ3Z0VWdlgtZFZzZ3VrU1B2RFlpdjFqc1HSAeMBQVVfeXFMTmlZTUlBc3lyN1JjTXYwSDdPMDhzc0hrV29iSV9zaDJoRTB3cV9hbk9yYy1TOERQVk96NVJvZmx5dldmVkpLTEhGRXM0azdQb0IzVko5QjJabjhYQXdKTk1FeVh5RXdpMkVPb0U2NTcxZExwZ2dVaHR1eDVuaV9US2o3bEtzdHFmdTdMVEtHczVZSS1DNlVUdTNRYlhMOWx1LV9KWnNEdXBwTnZvV0pILWpEbkZkbkJsaXZCSDBfVUV2R244eDlCdnYwS2F5WEc5YmlTZ3Jla1BPdFpzeElkbUUyZGs?oc=5"
+  },
+  {
+   "titulo": "Trump arremete contra la Fed y la cataloga como el “enemigo más grande y peligroso” de EE UU",
+   "fuente": "EL PAÍS",
+   "fecha": "2026-12-28",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTmxJVEdEUGNKY0NiVzNvb05oZ1V0ZGtwdmxnZHJEWUtCdzcwUHRucWR6YXZubGJpS2ZrM1FGVTZET19vdF9OZ2RrdHVOQzB6cFFha3dZZGZPOVBZanFRMzY5TC1udjJERXc1b1lDSDJqOTRUakFSQTlPZW5lZzJKMzhwZUZjQlBPR2pVb3hVZGZRYVMwLWk5VTVpSDZLQVhSUzA4U3dRYWkzZmhyY1hlcGtVZFJOSG5rQkFaRlhSc2VKZ2VNQXlOM0MwQ1ZyWkJrS3NlRHZwY0HSAewBQVVfeXFMT2ZZUUJzdkFHaGZvRlhvUzRxclFsenUtWWc2cHBNZ1JGVmI5ZVJRQ05MeDdIUGxGYkZ3ZS1DM1p4UEVkM2dsb3pEdmNTVmRvZWhDbndtU1VmR3A1R0lfY2JWT0dxZWE0aTJKRzZ3M0RENllHV1BGQ09DZ01Ua2VWOEYzNGVJY2diUk4yby1WV3Y0Tjk1WmJqM0t5OXJDSlR6RHNsbUVHRHFMU3J3TmYyYjRMbkltUmRnc1gxc2NjQ1FQSlQ1QUo2VG1tZTAxRTRLQmx1RmE4RGF0UUdRMkRGZXRxMGZndzlEOThkUzI?oc=5"
+  },
+  {
+   "titulo": "Decisiones de los Bancos Centrales en diciembre de 2026: Perspectivas de Fortrade",
+   "fuente": "investingLive",
+   "fecha": "2026-12-28",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOV1ZURkZwWDVvQ3VWNWdScXNWRDE1aThsbE9wYmNPU2l4NnBzTUt0RXI0emJJTzI5bDhOdmhzRUlfYTdEdWNIVVptM0R0amR4VUxYQVcwX0pRQXFzWkVaa2RuTXFqQU9RZS0wTk1ja0VoUVM1YWMwWFFJN3plbXFndWlySTRrZE9uMGdiQ0RiMmVJTHNGbFNKNnpMQkxZZ1F5SmpCUlMySld5eFc0M3VPVV94N0ZxVkF0b0dSag?oc=5"
   },
   {
    "titulo": "Precios del oro caen por apuestas a alza de tasas Fed y dólar firme",
@@ -146,27 +167,6 @@
    "fecha": "2026-12-28",
    "ambito": "Mundo",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSF9qTFBWRWJjZU14blFuSU03NTd0NU5FejhQakdqSXVtdHdud2FoXzRCM1pIQzdMb0Via0lmUTVYelVPWTA3VEd0TGRtSVVnc1hIaEFRYVBmUEpPalVlSkVMb0NqcUxQMmFxTlAtNnc1bFV5YWViN0FDcXo1d0x1dDQ4ZDVWNXVFTmNTQmtjU0FFbVV0X2gweDFyNDJTM1pKM2tlZGRsbEtBYldaS25ueFZfbkVFRjB5aEhxcFlBTQ?oc=5"
-  },
-  {
-   "titulo": "Ferrovial agita Wall Street al relevar a Goldman Sachs por BofA como bróker",
-   "fuente": "Expansión",
-   "fecha": "2026-12-27",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeDlycGN4VExSRFRzaTZuOTlLV1FlbjEyVU1EQkUtd0RjTkd1X0dhX1hnZnZEYUdLTlJwdUlld29QYlU0MDhvZkFLanVsb3hvaFFFcXB6SFY3TkEzUzduZ21RVVhaZml2dGM1RDhIbmhVc0JmNHR3ZkZPVWNwZHBXbWZMbWhCRE9iSVZwMHdmQTFyX1NrOHRKRU1Hc2U3QlBtWHlkMlM2R2stcURoc2NyeWNn0gGyAUFVX3lxTE9oNEx5Z2lWV3pJVkNEM0ExVHU0Q3JUM2xYMkFmaER4cTZoRGdTX2o1WDh1WmNVUnc1bkdXRzBQbmF3X1hxaG8xbTJpVDc1Mlo2YW9qMzFvMzhHWjRtcm5IRG1RX3F3OUVLbjQyaDJXMVpGXzVRZk1PMXprckpRWUhETmQ5WE9UZU5Gc3lENTBkallwaXhocHFzQ2FDcVZqb2U0YnF5NDlxZmxQNXlpcTV0cFE?oc=5"
-  },
-  {
-   "titulo": "La Fed será más agresiva que el BCE con la subida de tipos en 2027, pero asoma la posibilidad de un recorte en el precio del dinero",
-   "fuente": "El Economista",
-   "fecha": "2026-12-27",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQUzNkUVNRa3BYX2N3TW9QXzVMWUUwck9EYlJCZ1RabFhTMFh5Z2l4aEd3WDlVZGhxTEJYbzZOWVFRQ1A1c1Ixejhhdi14X2hfaDd6VXE5Q2cxd1doX1Fxb1d2T2psTm82YzRhSngxOHJ3eVJUcElJcUJVYnU0Vkp1QzRVUWJuRUk5N3c5bW5wWTlXYjlpVFA1dDJidnNPdXUzRUozYnRUTjVIR0tLdmVDdFhlQmg4RW5aUEpORXlXRVBlRm41R0hnb2VHTXJDbVd3U0VHX241RThDRG15RzVHeFdYbFBiZlBDZFZHd190WnM1WW11NGlXZE5kLW9Pc0N2eWFkaDJtV185ZnlCeU9mX1FpV3FXNkgxYW80MmIxS0p6cmlzN05UVG82VGd4UWNNVFB30gGeAkFVX3lxTE90b3BwRWgwanBaSDB2RjRLejhDUjNFanpUbVMwclVIUHFUY2FqcmliV196LW1GWlRlYmxqaGtmdE9UM0dpTWF5Q1lHWVFvelJrN0pRcy13eVhaSmtuU0Mxc1BVTDVnWHlmanNaVHdwMzhTRzlkNVIzeVJYYy0tTTRvdFVrN1Y5a1NNNE1PbDlkN1Q2WGMwQ1FpQ0hxWERySnpBTlV3Y295ZDZkb1JhQXYwRERNUnF3V2d0c1BiOVJlVGEzZ1BpZTF5TTdyRGt1enpCUEJTd29BNzhCbk5iamZkNkhzNUViVFNlYi1ieUtJMUNNUDNQQ3IxX0pDSHNIX2QwZHd3S3VXVTRkaEF4NjJuVFBFTm9pNm5mellXWUE?oc=5"
-  },
-  {
-   "titulo": "Un curso de altibajos para el petróleo y el gas",
-   "fuente": "EL PAÍS",
-   "fecha": "2026-12-27",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNalU1bnRGOXN4NXFWS0JRYUFaVTM2dnlPU3JRMDZYVVNXR1g1SWxqQUZ4cTFFQnhnTUpIRnJncU5NOVNrbTdZY09pSWxBTGVSQnJ1TkZxcWxxblN1TXNNamszanBJOFpvTFA2VDdrQ1FzYzlxWVZsdzNJYXFsT2pJbzhON040N1lVZHBBVExwMnUzOW5YNWt1aXVLNEpIQW9adEHSAbYBQVVfeXFMUENVMTM5dzdUSlo2NHZQNGxQbWFkMnNyRVBrLWJrT082QWh1WkdVU0FSWUo1MEJ0eUxrQm9ZeV9QSy1OV2JLdG51Z2tvbUp6aDQ5dmozRHhORU5OSVdXa2dFT3FFbVZyTjlISWRQbjhCdFNIamZ1RkxZSnlocjlIVjI5OElLdXZzT3otWWtTNWdWWFlSRWlRZzRSWjdjUFZwMjlDakdWN01wVkM5LTdabnBfZEJ4S2c?oc=5"
   }
  ],
  "tes": {
@@ -517,9 +517,9 @@
   "fuente": "Banco de la República",
   "url": "https://suameca.banrep.gov.co/estadisticas-economicas/informacionSerie/640001/deuda_publica_tasas_cero_cupon_tes",
   "bidask": {
-   "fecha": "2026-12-18",
-   "pesos": 13.23,
-   "uvr": 11.6,
+   "fecha": "2026-12-24",
+   "pesos": 15.88,
+   "uvr": 14.14,
    "url": "https://suameca.banrep.gov.co/estadisticas-economicas/informacionSerie/640002/deuda_publica_bid-ask_spread"
   }
  }
