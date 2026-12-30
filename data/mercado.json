@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29",
+ "actualizado": "2026-12-30",
  "indicadores": [
   {
    "id": "trm",
@@ -26,7 +26,7 @@
    "nombre": "Tasa Fed",
    "valor": 4.125,
    "unidad": "rango",
-   "fecha": "2026-12-29",
+   "fecha": "2026-12-30",
    "detalle": "Rango objetivo de fondos federales",
    "fuente": "FRED (Fed de San Luis)",
    "url": "https://fred.stlouisfed.org/series/DFEDTARU",
@@ -75,98 +75,98 @@
   {
    "id": "usdcop",
    "nombre": "USD/COP spot",
-   "valor": 3408.49,
+   "valor": 3488.21,
    "unidad": "cop",
-   "fecha": "2026-12-29",
-   "detalle": "Precio del dólar en el mercado (último dato); −222,40 frente a la TRM",
+   "fecha": "2026-12-30",
+   "detalle": "Precio del dólar en el mercado (último dato); −142,68 frente a la TRM",
    "fuente": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/COP=X/"
   }
  ],
  "noticias": [
   {
-   "titulo": "De la Espriella busca abaratar la importación de fertilizantes y maquinaria agrícola en Colombia",
+   "titulo": "El Gobierno autoriza emitir TES por $150,88 billones para financiar el Presupuesto General de la Nación de 2027",
+   "fuente": "Portafolio.co",
+   "fecha": "2026-12-30",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQS0xXdGJjSFB2VHB4MjVDTlBKUVpTa1VCTHJBVTFORlBGd015TXZQb2p0bWY5dlNoRzRPSFZBWHhmaHN6RkdKMjREdE1yZVhhNVlWZVRoX2w3djdFSmktYXhCMlhST2JMM2lZZHFzMFdZa3k4aWdTbkMtX096clYxdjZmdHlFY0tienh5MjFGSzdhLW5scW9aQk01b3hPcWxpLXM3Y01GMWoyUDMwVURfdmZrQVhXQUNKRk1zSlNrMHRjd0FEZ1Y5VnlPVm5wX3R6aHdRYnRpMGluNUkwNFNPONIB5gFBVV95cUxQcTFWbU5oSVA3MEU2YUI4TDB3ZjdHaUdZZDFxYVVDX0wzekpyVXZweXlsX2FPeHhvU1FoUmVuY2NRWDN5cTQxdkJlTkhPMUROdE9FSEE2WHk0bk5BR1pDOXpSa29QcVd5X0RWN3dQenU2LXZxc3V5Y1FIYkZhaV9mcXRUQXZ5eXFIaW5wc0h2Z1d4YVE2RzkzSmtJb3h2Ml9HdTVJRmlVVU9mQmRkX21uR01oaEhLcmx4UTNIMUlFTEpjS29oQjlpbFpmUlBTcHRadTZITDJCOC1fRjROUkFKdDFrMG1mdw?oc=5"
+  },
+  {
+   "titulo": "Gobierno de la Espriella prepara cambios en colocación de deuda y programa de creadores de mercado",
    "fuente": "Valora Analitik",
    "fecha": "2026-12-30",
    "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPemcxM0VQY0RxcmNfWGxlLVVQWk9jdG5EMlJMR3RTZWhnUWw4VUJIRWREVGVGNkY3aFlFajNQeGMtbS1ZRVJNTHEydVJuaW1rMC1JNGhXZ28ydlA3Qk43NnUySC1IMkNZVkdTSHA2MlhEUTQzeDdYZjd2UmdCTmxKd2FHcU5NOGNlS1RZOTRWN2FGYUh4Slp4d25kMW8zblpmbEtaUzJpNTBiU1lzT0pxeG9nYTRWLTQtT05WQnlMbHFFSFB3enAw0gHMAUFVX3lxTE1rLVJxXzRvN2FfWmxJRE9rS2FFUGczWk11bXRpWFJFVHE0VzRGUkNfc1NKUW56X0VMcWRHYzdLRGROWk5LcGQyQ1Ezb21vV2FQZ2UzVk1rNE1zdU1OWWFPZWI2dlhJbFFXenNIcjBmdXp5SFRDZGx0dVdrTlVENTE3ckI0SFV3WUhhVU95SzFPaDgtNFlvekFjVHUxX0toUk5XNzZrcmNfc0tlRHE3RGs1ZndCakVLeE05UFRzT21LRnVUdkk4aVVwbWJZeQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbzYzSWRhR3BIYlVjQ1NRdDB2cV81UzdqZG9GYzVwX2tLMkNuRFVlbzZfZmk1QzBPeDBDVnR0OUllaGp0d3hPNGlQaUViR0lEa3A4U3A4SjVuS094LW41T2VqckpPWF9ZRDgtdmN6bm9VdG5qNnZ6ZnNCbmtRU3g0aDF2VmJyS3FmM1dMZ1FyaDZlM3RXQU5WeDk4Yy0zYVQ5QlV4aVBoMnowZWktV1lXMmk0aWVjczFrcDRyTHZob3F6NWtYZTliWmtn0gHPAUFVX3lxTE5RTEhZWEx4SkdNLVEzRFNXdW9KRTlBWUtGVXpYcEtuNGdRb1VOc1NpSEs1c0dyN0FCZWxXcFdNaTMyckFlbXRhTE5YcURaQkhvV09SUUI0UkRLaUxwTTZjcDlKb1hGVTJKWFFYNG96a2NnNVF4VnpRTHJ0Ql9mRUFoeXRXTXc1ZmJLTVVDZVRTR0huMGo3N3R3TUlOT3dlTHFMV0R2SjJrcjhaRGVOVFhCT05iZk90NTR4M3BlV1p1WmdZaER4X2p5Wm5NSHhuZw?oc=5"
   },
   {
-   "titulo": "Tarjetas de crédito en Colombia arrancan 2027 con un tope de interés más bajo, del 28,40 %",
+   "titulo": "Salario mínimo 2027: aumento del 10,1 % hará más caros servicios y productos",
+   "fuente": "CAMBIO Colombia",
+   "fecha": "2026-12-30",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOV3ZoU3ZmelNEY2FobGJmVzUzbEFYVGF4c2Y4S2hIQ0tDS0ZHNUZQelNyS1cyeE5zcTRCa2FTVm5ncFlQanJxQ1h4dWdyM0JraTZVQ3RzVHh2SThLR08weWg3amMzOHpkbFZPWjdmbjcwTldHZ3d0Z1RnRWk0ZFZrMEhGOG5JaDA2dFNQSl9WS0lsQlc0VVViWWlnbjBzbklhMkdfSlJkaXdLNXhaZk50MjRQQkdBZUtwYzM1eHhoWmctWU9GZHMtbm1fTEpndHlJVnFKcm51QnRaLTdCRThqX0p5N2FaQjhp?oc=5"
+  },
+  {
+   "titulo": "“Ningún colombiano perderá el dinero”: MinHacienda se pronuncia frente a las nuevas reglas de los CDT sin reclamar",
+   "fuente": "Revista Semana",
+   "fecha": "2026-12-30",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQUWhrd1lFbGFyMVNsNTIxdjNuWjNuNndmaDlvNU1MT19QUmQwUTlTOFN2b0FONGJUT1NndnRNVVB4cjJZUHFBR21hY2VWQzBFX0FPWE5mQkdrWFpzUjVkNmhPbG9QcFZRc2h6VmVHbThlNVU2aktmeGVZcnNUclBPNzE3ZmVuNEZQNDdlRENjeURCNDhVNTRreENwR1VmdVlLOEpjNXZQX1BNdkRPelFQZHQ4TnQzWkpqWVhpOGp4TlFJQkdRbWhES09UYW9ockJ6b3BlMTdRWlJyLU9HX252MEh3bHZoVkZ5cElwZHhteUhueGI0ZExZUFNqNDg5NFkzTlVuX9IBigJBVV95cUxNYmhQLU51QkNwVWVvQzk1LVVCc21RQTB0Vl9hclZ4eWJGVy1ic3JxYzZjWnlvalBzMFlNREIyempYWVhhOGM3MVpvVTlNS25MUUlLNGw2TGI5TjAtTnpkOURRNFdIMVU5ZTdDTXhGY0dBOXJ0M3NyY19VWF9CWlVRNHZtWEtocFpoSDd4M1VrbUE0VW9hNExvT243NzBwYW1fenNwQlVZaWY3ZFREQ0pxdGNIY0V0ZnRZcV9aRUFVY0ZLZjA3cENpVXJ3M3VZb3pxY1A0SkVqb3YxaWsxbFh4Qzg1aDJGc0Nqby1VbG1aWEVqckhOc1pyeTBCVnM3aFZvMGFXLWE3RFAzdw?oc=5"
+  },
+  {
+   "titulo": "La tasa de interés DTF se despide tras cuatro décadas y será reemplazada por el IBR desde enero de 2027",
+   "fuente": "Portafolio.co",
+   "fecha": "2026-12-30",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWENiMFdNNHljZ1BXUHU2VEtYZHVJQUdkZnh5dDhuRV9mejlmVHBFVzlSYkFCcWp3WmFHdnpqWWU5TGtpNnlIWEtDeFlZOEpSTnRjT0VGUWh0SkxMZmxYbzYxSTRKX3I4UzdjX0NpcDdIaWo4Y3d0dDFLa0s5b0R1c2VtbTdoRG9HcWFDWkJlSHRZdTdMVU5hUllmWGkxZk5uMnM4TDBybExlTWJVS1Z0aGFMc0h5Uk9oZmlsNWVyd2dkWTNITDFHX0ZNMC15YXlLYUNQUWtib2RPZnE3b0J0N1Blb9IB6AFBVV95cUxNcTFPbldGWGFUX2loT3UyNlJqX0hjeU45ckhfQk8wTGI4WkdYQnhzd0ZJRDh2NU1PODhpcG1sWXk0emVIVC1mbWN0aEcwZmdUZnhyWXpocTE2emNlYWFBVVY2enEzd1kxZ2s4T0JlQkx6VWladEx0YnlrcDkxQnRWUkJoZjBwYVZRaTZVaGxaU1VlWm1rbHZhTjhlM1R0YWZ3dzRFMVMwNVJoVmh3bkRlam9PSnJabEM1RWFYMlpNeDY2R3I3dXU4dkZVS1ZWaHBjX2YySGVxTDE3Uk9QQWdiaUt1LU5KMGpP?oc=5"
+  },
+  {
+   "titulo": "MinHacienda expide decreto de emisión de TES por monto récord de $150 billones para tapar hueco fiscal",
    "fuente": "Valora Analitik",
    "fecha": "2026-12-30",
    "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbUxPR2hjemNvU3A3a0NPOHIwaThTamdfS3hOaG5xNFJ6NU00OFhaRXQ0ckhVRjJSVkNGN3NQWVU2ZjhwWXlxYUc4ME9NZlZDRGExNGVwTS1EOEJSWElidlpiakZCMjZfTC1IUXRPazR2TDM1bDhYc2VmRkZMd19ZQVVRSnVyTUJhSWhObXF1T1JYNjhvVmo5cW0zMzh6VHgwa21GTF82ZTEzWnpyeGwyeC05enYwUFpFeXfSAb8BQVVfeXFMUFpTd3JEX3c1ZmlwdVdyc3pZeHVNUnpIQTczckRTYWdxXzBEekxtcmxUdjI5bjZ2SElMQXJyV0E3NGVFZ19mWFpKVUUxMWxwVGRfdXBfS3VyRGNZRVhoS3lLUDVyLW9xbTQ4b3FCbXlLcmVMRUFpUG9LRWpLbzVab1pRWHhLRjBRNGM1TlVhekFidURNWEJWMDZhT2FkUE16UlhyZGpyajhfTGJ1OU4zaXktVC1vY0lhMmZoSHAyLWM?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONEJwbFZkdDdnS2lHcl9kR3ZpbUxULTVUVzk5a0hUYWNyQ1VaM0NFSC1jY3dHbEdWNWdKb3lZRHVjb2ZVRnNSUzV0RmZITjBXMFRiaHhHbGMwQmFfSlZaWDZyMjY4Mzk2akFUdFNFZVRZNV9mXzJaMVdFakxoSTFWb09DNlQxR1gxMGd3TVloanhiZlRRNFFGZlZuQl9XV0RMQ3hmTHh4Q19EQUtsTWNiZnl3Nm5haE9EdU8zd25Bemd0S3UtRnBkZEc4cklobFpzYzF6N3ZGRjhBajkycUE3Z2VoTmlOZ9IB6wFBVV95cUxNTHd1TnRQU2VFUjVOcW5SR2FtOE12RzhwZlFYZEVaVXVrSUYtMWE3bnR5TlE2UENLSmJkRjZ0cU4yUklmQ0tCc2tXc0swVXlIQllFZU96RjVjb3c4V3BkN0NKV1pobDlNck4wLWhxSDFKQWNXdVltblVtOTBJNUNjN195cjBZTjRTS0l6QnAzYm8zRDlrMU1yTHNvSmFNcmpXWU15ZERYaHRhQTVQUkhod1dvczduLW9uZVB6aVRmVTZpaWlPUGkwZlJVQXJfYTE4ZUE5NWpTWmRSQ0xwNHd6VVZIYXhDWUNfenZB?oc=5"
   },
   {
-   "titulo": "El fin de la DTF en Colombia: claves, razones y lo que debe saber el sobre su paso al IBR",
-   "fuente": "Valora Analitik",
-   "fecha": "2026-12-29",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNekRHdm5PSEdiT2w0RWl4SlIxcXUxdTNYdVdibzlEVFpvR1VvWF9ZYUl6RnRvT2d1NllnRlRXOUpxaEJ5cDBuQ2M0UkMtRGJBWFB6QzVrM1JNREZDbzF4d29aVjdzV1ZGbVJZLWRZSWd6QVJ2cDZEdmFMTWwyUlFxRUNNaVlhN3E5TXFXLVhZRGJobU1zWjhfSFFsWlJybXlxVGJZNVh1WDZ5LUhuampZS0hpTTdIbmJ4RUpF0gHAAUFVX3lxTE42WnItbVpJZkFGM21oMXZVRmFxR0sxeXIyOXN3VlNIdmtsdldjaWdTQXJQbnZOUUVJZEJDT3ZWdG1EUU05S0x4UmM4cHNtY3RoTm91U1FiSTBQNEQ5OWhFcEZmNWh2eDBaODBGS2VzLThtM1FadGNVSDVJLUJiZk05OUtTWDNfVVFrTjNyVHZlaFBXcmNqNVN1RlAwQkNvZTgzM05fbFBSUnh4XzlxTGg5eHVuUndBYmV3WW0yLTMxdQ?oc=5"
-  },
-  {
-   "titulo": "La deuda pública de Colombia aumentó en noviembre de 2026: obligaciones internas llegaron al 76,8% del total",
-   "fuente": "Infobae",
-   "fecha": "2026-12-29",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQ0djdUFQeVNTdTBDdWJ3VjNKYUItYktxNml1clZMbzl4dHNiTGZGMlMzR21RQ1VSSmNTX0NnTDBsNXcwZnpXY3RjT3VzZzVqUkJWV3RzOUFhNUZrNFlaZXk0elc2bHloSE9fWFNPRkpJekR4bGE3ZWpsRXdpcE9Hc3NjQnRMcUlZeUs0WU1KTXU2b0phbWJPR3gwcGlKNlRRRXVjd2J3UjMwQWp5RjlnQmZyXzlodVJwcnI1bWZnRzVHTjRqdDl5S3RicVd5VFJQUFBRdU1GNXJJVlhVWHBZNUg5d1DSAf8BQVVfeXFMTS1zNTI2TlBWTVdnbFRvcTctcHNQUXBtalRZVWVha1lHZXFnN3RfcFk5TFJveU5tOXhEQUVVYzNmbVRuaDZKbUhJa3J4cWVxTHFfN1V3VjBkVTZUTHRYR0ZscUUxR0V1TUNYOEdNSjBEYXdJM1p6MUJabnBiQXJOYTdLRnRwZEZPRDB5SVpiaFh0QTBHM2R5cW8yOUh2Q0tFLXFNV0hDNmJYbVE2VEktempwYUtGVEpyRUZZOEpZYzQwZl9hU29xQm1hdFp4MDI4anJON1laMUlzc0R0UFVuQU9HMGdBa1dPMEhwNnE0T3RXNC1rTGFhS0tRalVxUEFr?oc=5"
-  },
-  {
-   "titulo": "Gobierno recortó $17 billones del presupuesto en 2026, pero tuvo que destinar recursos a la crisis energética",
-   "fuente": "Portafolio.co",
-   "fecha": "2026-12-29",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQWThkRHZKY29uWFNQUV9kTlA4R1p3TXJiQmhlOVNnUnNGdkwyZmZnbW4yTU1GM0xpZHdtZmgxaFVtSE5hUkJ2YjB0RW9rcW0tM2hyMHk2VDhCWjAyOVppcF9VMHBlQXpKaTZmb2t1LUNDUjREU242bGhMeVloUThXb09jX3MyMUtoSFVOcy1zNTdjd0RjbGZHUFpGY1BVbTctYlNaQzRqQ2tZMmtQQ2Z2NG5RM3BrSXBOdktZUUlXNGJkbC03azdZd0d5d003YTB1S0dLT3RHX1RZOEllWEpQOXhYVdIB6AFBVV95cUxNUzZ3ZmlERHBnRGZaamR0V2hFRjJqUF9RQ2xGMER0ZVN5UXpBbFBVYWN0VmZ4VlZpdDFESVozUmFvZmJmMHhVaUxqN0VHVmhfQ0JQdXVJX3hwRWxydWlLUnFLRzN6ak5GNkZkMHpwbDRTMjVjQmpzTXJhWC1fSWNvVnIxVm9NUXJEQXJaNVp0RmJrU0kwSGNQaThtaTRiV0hlRnJ4czhzSUdray10NHQ0WUVheHZ1NGVkQXRDMzlLX3hWbUNtc3QyTHVkNVlaQ1J3NkNSb192TWNzQnUwSklYem1Kc2lwSjBC?oc=5"
-  },
-  {
-   "titulo": "Inflación en Colombia podría alcanzar el 7,5% en 2027: ¿qué presionaría los precios?",
-   "fuente": "Portafolio.co",
-   "fecha": "2026-12-29",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdWV5YTlDVGtXTk9pN1dQSE1ONnBZd0dVTnVFcnZ1OFUyRjRNck5FS0xnekVBSno4YlRETmFBM3ZnMXdvSUJXWjNLSDZhS3Btbmt0LUFZSEJqLUZSdEpHbjF6cFJLRWZTc0lzY1h6RlAwbVQ1TzJwNndDN0NTQ1lCTGNFU0Y4QnR3R2EtcjBsaDhUanJNbmxqMC1wOENEME1PeHI0Z3M1Z3hodjB1YnZtSDNaT1c5Y0ZKTkdOS2NWVVZwdXZGMy02OEZtc9IB0AFBVV95cUxPQ1JyUThKdmF3RnFMdW00dmk0cVZpdko4bGRXeGFtZzR5QVJKVzItTWJiT3AwWnZzVVZyQmpEV1BVN0o3Z0E1dnBaVlJnZE1uZ2xfVWNwQl8xM1hSNjV0NGNUNkE3cjlONkptY2htbTBqQUhwUjdrQURLNXAxdGVvTXBFYy15X1BDS0FVNHhLMk5mcExZUlF2NG5UdWR1UVRHdXRuYXJLS01YY19tNlE3OHdLeTZmaU5QZlN0TnRHUVdhbzRSZE8tSEVwblBNVkJD?oc=5"
-  },
-  {
-   "titulo": "Los fondos de cobertura apuestan fuerte contra el euro. No asuma un rebote inminente",
-   "fuente": "investingLive",
+   "titulo": "El año en que la IA conquistó Wall Street: de los históricos debuts de SpaceX y Anthropic a los retos que le espera al sector para 2027",
+   "fuente": "El Economista",
    "fecha": "2026-12-30",
    "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdEFoSU1INFA1YUlCSnFNd1E2TlVvYUlhc0JjZFFhOERLSHc5TloxNXF6Um5xNjlLTTFNc3JJeVFHQi1sMVlnRThJalBMV05oZ2JHNnZCc1p2U29naTAxUXpldk8xbDBEUGlRS0FnRmdmS2VJa2doSlk1UzZZNGlIQ2pNeklYU0NMVHFQNC1weUVVSkZVUXlqRUpoRll6bXRXZ21GZlhvQjJnT253ME9IeHo4UzNxM0VQYUlxMWFBVG8?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNS19jRlBjdGtmeElZMnNqaTNMV2haVlRwWV9WUTdHOXZCU1NBTEk5V0IxQTlBQVNQbHlHZ3pIM3VPMVBMdmRLOWlEMzBRSFBBUUhuWUtxVWg0eHpadTVvZWMtX0VzSVJaVjE5OHZkZEJkdHJ6TUR6cTJERHpaYk5peUJyOUNTWl9zbFhyX29NUHdrWTZnNGhiSGVaT0hEX0V2TDB6S2tIWkZvSVQyb0VqTnVYNmpaM2JJWlA1cFg0LUhuRFVHVTJ5WFhQYUxpUUF6b1dtalEwVFlISUM2bkg1VllScGxqaFplMWRtcHJsc3NLUVBnVGdIbnU4eklSdkR2VTJueUVHS0xBV0YzOE55NTNZWl9Ua2t3enN1UV9zQUM5Wi1wZ2diSjRR0gGUAkFVX3lxTE5ka05wVDlPODdWTVpVaTZxclN0d3BXTG1pQ1daY3lLT25VYXppbEkwb2sxMl9fNVpnNGtiUlhDRWdTUDExaEcwWl9mX0tUUFlxNDhUOU9VQTU5dGotejY3S3d2VEdHY1lzVFhWaTQ0NXRzd2tYeEk5NjNnMlFuRkFYTE9yUmNQc01oM3VRdmVPX3dBcldBNmwzRXhLWmdJcm9LSXE3cjFESkNMVHdmWUZ5M0ZJWnRmQ25zZ005aG1NNGlJU2tvRm4zNm0tRXRwNjB5ZlNCdGdtQ0kyaGJ6ZkpSUmJUVlFlOXBTR0FWZXRPWVFiSnZmUXNUSG9YSHg3cGRTM0VST2RkN3ZaNmpOWllqcFduOQ?oc=5"
   },
   {
-   "titulo": "Dólar se encamina a cerrar su mejor año desde 2024 y los inversores apuestan por nuevas alzas de tasas",
+   "titulo": "WALL STREET SUMA DOS JORNADAS A LA BAJA; NASDAQ PIERDE 0.62%",
+   "fuente": "El Heraldo de San Luis Potosí.",
+   "fecha": "2026-12-30",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPV3drbmx3cWxnN0xuOGdWOG8xUGxrRlpBTFExQ3J5amdCYkJjR3dybXdvdFIwbklWZjZzSzNIb1p4YXU3QmtxT2VOUVZDWU41blVIUm51dFlLT2htQ2Rtd1Y4SzJib0hIYTRjZjJuU2ZmM3g3cEZyQ1U3VTR0c0c3OFB1Sko1XzdpakRFRkZSUWhQYk9PR3hQRWNKc3I0cHRJZnRySw?oc=5"
+  },
+  {
+   "titulo": "¿Abre Wall Street el 31 de diciembre y el 1 de enero? Estos son los horarios del S&P 500, Nasdaq y Dow Jones",
    "fuente": "Bloomberg Línea",
    "fecha": "2026-12-30",
    "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQM29YOF9tbEFKZ1BWTF9ZQ3QwZktFcFh4eEVzakY1SDREQ3BGaDNEOEEwZUpHbkF6amRKRDNzM2NvVTZReDJrbHpXbXZTdWFtaC1YT0ZNb1dzOHFBQ01JZi1iNmw2RnU3MnVyNktlZGJtU1FHdFVyZHFtcTRXLU1PLUdpalhkTTlhNGZTcVRIMXhIZjRIdnB2SC1BMnRlT1hBajZ4NUZrUmlaSUF1Vnl4VGpCWWtFQVhhZFkxSDNpMDhxQXpiNEJKNm9tNWN5N2pFeW9qbXdXUm90OEHSAe8BQVVfeXFMTmsyUkxRbzBsck5VZTlqWXJBR0ZjU0tQamJEOE5ReldiNWVmWDU0STJlZHZreFIyVHlnWUFscWpwdkJud0Rac3MxOTd4LXJNMXBCdnQtVWF1TGZfeUV6TVktLTZoNVBKN2RnNkNHdE9qZWtNV3hxbWtUUjB5Si1BaFcya2RBRkFseGl1ZjdERDNwdURVRUN3UE9ibm9OdjA0YnF2VklScDU0MXo0U1NQLWtXYzZzRURrbF9VSmNzeTJyRWpLYjRLMEhSYjVScFVHX0RnWl9DMV83V2lBVTA4RWRvdFpYMlo0cG1EbmxqQVE?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNTRWQUVJTnFaeDlISGgzcE4tMnZIQjI0MjBzQ3JrUGRaRnV6czBTVzhLM2V0WHVtT1JoSWI4aDJGbkU4U2F2UUVKZ3F2Z3gtVzBzSkJPdThHekc0SFEyQXJJTEhrVzZabEtCNE1vem9HMzVuaE9fNjh0Y3FXZk1MdktlajRETlJMZGYzREJBb2JnZ3JsX2wzbjg4WDVrOWhlUlRkbXdsdEJGVzNSQi13WXBQQnIzeUJaRlV3bHhGd1paNVlfNTFJempWLXZOZnhETUgyYjFHY19QTFBvN1HSAfIBQVVfeXFMT1RxemUtTFRHQ2ZqZ0dyNmZCUmlpMXAzMEcxcVlWcUpxOHZJOWY0b2lDNUx2M1lUeVk5bEc1b3FwbGdpSmRFVHNha19rN1JDbmpFTkxJZHV1Tm9ZNk1nelZEM3lGUXdzQXpzbk1pNXBKMlpnc2xfMXRCUHc3aXhTb3M2YmtMZGFNbk1JcU9uT1JlcUpMU0lKN1dFUWhkTjlvOGdIcFBZWVFXeVlyZWxKVUw5NGtKRWgxd280aXJwWkV1dzI3QmJrbFRZcTFqajVIcG9Vb0k4Q3hvMVRtNFBZeFNtdEFKb2FBcGNuTndreUp3VHc?oc=5"
   },
   {
-   "titulo": "Wall Street cierra a la baja ante preocupaciones por la IA y el aumento de los rendimientos de los bonos",
-   "fuente": "Forbes México",
-   "fecha": "2026-12-29",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaEdRbno1TkEzenJEbnJtMjhJUlFoSWpHRTVkTWNJakt6TzhUbU5ocEVRN0puUFdDN2l3WVZrMlpwNzNmcVp6YTdua1RBWm5Sa2YwUHhmd2ZoZEc3N0VwRXRJdUNucV9ESzR0dVlwTVl5TjBxZV9FQ2RiWFV6UVNQUjNXeVMwcFFqVkxUYk9GOFY3VlNMN3h3UFlDaDJYOGpLZm51U3ZIOEd1X2FoazlNZG1Sc0NHNUwwQ3FtMTkzaC1uSzZReUE?oc=5"
-  },
-  {
-   "titulo": "Precios del petróleo amplían su caída ante tensión en el estrecho de Ormuz",
+   "titulo": "Precio del petróleo cae más de un 2% ante el aumento de las reservas de EU",
    "fuente": "El Economista",
-   "fecha": "2026-12-29",
+   "fecha": "2026-12-30",
    "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOR1d0RXo2aGVNeU1jbFRsdHJXVnJxSUV5Nkgtc29vUHZaREZVUG9QM1MteVVyRDR3SEtXVFZTTjE5c3ZlZ0R3UG9JSXBnTXZvbi1mQVk1X2c5SzhRNHR3UDNrVVo3SGJEbmdrUEhEV09val9qenAzT0ViSFlEdmFCVGRWMUlNOWdabklRalg0RUphazcwbHRfWmtFc3h5cmpuR0pENXAwM1k1a2pfWGI1aGVrNm5lUdIBuwFBVV95cUxOUHp6OTZlMFZMLVhqQzhDdEdKbm9CVWdaQXFrTWJGYmFVd3hsRWdjdVgwaEFMQlQ4cHVUaTJ2N1ZEYWNPVURHTnVpUFpSQkJEVjRheGZaTDRPa19mV1dxZFU2RE5hWjNQb1lVSHpkR2pzM1dGaE1HTm4zbU9MTUdodkZlOVpFSTRYalZqOFVGRXU5bTFmQzg5Szd0dG42NW9HekxGOENvYktNRnNYUmRfUFRESUhuMjBkVDh3?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUF9KUHVWTjdYYU00cTZSRGRfNHQ1ZlQ4T0J0ek9fbEJIWC1oWFZGRjFvX3FveUNfcm16Q2tfODRtSm9wMVI0UUNzS202NVhEbk9jeFA3QXJTOFJjWG9BeldpUzZPbDBiTXdYUGdVenRtckFEbGZ2VFlsTWNwcUVwNVhPVWJhVzlwWlBwMGxTeExsWmVXTnA5ekxreUJPRXBhMkFqWEdn0gGrAUFVX3lxTE9nUEZtM2pxOURac0dXNFgweGk2aWs1ei1kR2toWHZGQUNzanp5M0hrMVUza1FVRVp6T1ktS0tFREE1R0RVS0U5LVkwUThQWUkxUE5Rek9weTZVRUtRaGM4UHBHY0NOMXZPcEl6UnU2Y2NqTmRyR0lUUV9PM2Z5SDhiRzJrSmRuVXQzcjBObi1EamRCN2tkbENpZk1mQVFxT1pqUHNsaU9wdkkybw?oc=5"
   },
   {
-   "titulo": "Nasdaq cede 0.61% por los chips y el hackeo a Alphabet; S&P 500 baja 0.34% y Dow Jones apenas 0.05%",
-   "fuente": "El Tiempo Latino",
-   "fecha": "2026-12-29",
+   "titulo": "La libra toca mínimo de 52 semanas ante alza del dólar por Fed",
+   "fuente": "Investing.com México - Finanzas, Bolsa y Forex",
+   "fecha": "2026-12-30",
    "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSHljbmMwWTBXR0NqRjk5M3Zsa2gwemNGa1hPNXVfd3NnUTlEV0xlSDUwUnhKS2FfUVh3YUdNRWJvTVp5OUlMLTV5SmpTZ3JXNERQcF9wbWpWcUtMMXVoWkVaR1ZwanlWSnpsMXg5TlhmWEM4azZVRmg0d1I5dkZ0TVk2TTA4Z1JBeU1Takd4dUE4bndNMEtiV3NFeUJWR3dVVVhqOVJqaG5jN19Qa3hqR29sekZIc1hWYnZOdElBVlMyT0wzcW9iTDlGb0Zxa3BJTk1LWjFfZk8xRkU?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQd3BkcHRwUDNoYzZHQzJoWmgtVDVqWTZHUElvSVBYYS1jaWRJRF8yNE9tZ2F2WHo3Tzl0X0lPZk8zUnF1Y192Tkl4Mmh0U3VRYVNHWmtWVVlrc21NUUI5cm1TTF9nZGd6Vl9sa2p3UXNKbXZGdDFPMGVxd0pTNUxyeUVyOHBxRFhuSWtNY1NGMlhraFJaSXp3SkE3dF9iOHNYVnVDcjJzbWVTNW8wN1V1cQ?oc=5"
   },
   {
-   "titulo": "Wall Street cierra en rojo tras bajar las tecnológicas y subir el rendimiento de los bonos",
-   "fuente": "Infobae",
-   "fecha": "2026-12-29",
+   "titulo": "Dólar cerca de un máximo en 22 meses antes de minutas de la Fed",
+   "fuente": "Investing.com México - Finanzas, Bolsa y Forex",
+   "fecha": "2026-12-30",
    "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOeFpIQ19nWW1QWmFBczJjWHJCRWo3c0tZN3d4dzZKdXRKRWRfeHZVVDJveUtNS2pYeEpTMDdsS0JWakdsdjRKUEpFaFlOdVJNaFpwV1BJNG53Z0pVLXMtTEY2YjAyZHpKczRxY19jUE8yUXZMS1V0bzJEZ1BQSURSMnpPb0dpU3gxNVZqdmFlamRuYTBmbmpKZFhaQVhTOVYzdjB4NnNrVkRtV1lGbzU1WEpxUm1VUTJ1eWpDMEZJdnhOU0x3WUdYaUU4YVNCMTVGbGlaRFdsNk9QcknSAfYBQVVfeXFMT0xud1UzQmFSWHZFSEczTW9PZjF6UnNQcllObW5DSlctX0M5UzVnTTh4Q05CQ3J0QVFXZFd2ZzltQlFfMTk5QkdwZVFGLVd0bFdSaXVnNi1VLTk2U1dXdjVWQmFWZkVqeXpWM1hiZjg1Y1BDQmw3OWJPVTR5bWlSQnpqald3YzJIOWluMkFjMlRQUHR1cThPTGVTZ25ZTmhGcE1BZWxkRDd5cXNHYklTdWVMMWEtYWxQZFNsSTBTaS12QmltR2pFcTZkWWtJRm5KZTN5dlo3S0ZjeFVZbUxqZUVPczBvQmY0M3A1WnZZaGRlVVFrR3NB?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWlp0QjdjMHlId3FsVW5ES0ZSQ1h3a0QxUlBXeVh0OXZXc191SURvYTg0M0owZzFCS1MyWktmMFoxaEluLUNkeTRRQVJnYmQwcm9EU0U1R0YxN0U3Ry1zTU9JTXdwZi1xT25nNjdTU243VXpHWnNJTDJ6eWoxemRqRjVaNm5iNE5TUUlxZHFuSVlJSUNZc2UzaWIwT0g5Y29uUm94NlNIWHh2bi1CMkE?oc=5"
   }
  ],
  "tes": {
