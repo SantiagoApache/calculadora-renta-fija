@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30",
+ "actualizado": "2026-12-31",
  "indicadores": [
   {
    "id": "trm",
@@ -26,7 +26,7 @@
    "nombre": "Tasa Fed",
    "valor": 4.125,
    "unidad": "rango",
-   "fecha": "2026-12-30",
+   "fecha": "2026-12-31",
    "detalle": "Rango objetivo de fondos federales",
    "fuente": "FRED (Fed de San Luis)",
    "url": "https://fred.stlouisfed.org/series/DFEDTARU",
@@ -75,10 +75,10 @@
   {
    "id": "usdcop",
    "nombre": "USD/COP spot",
-   "valor": 3465.89,
+   "valor": 3466.33,
    "unidad": "cop",
-   "fecha": "2026-12-30",
-   "detalle": "Precio del dólar en el mercado (último dato); −165,00 frente a la TRM",
+   "fecha": "2026-12-31",
+   "detalle": "Precio del dólar en el mercado (último dato); −164,56 frente a la TRM",
    "fuente": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/COP=X/"
   }
