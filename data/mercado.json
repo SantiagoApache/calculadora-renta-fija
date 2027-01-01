@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31",
+ "actualizado": "2027-01-01",
  "indicadores": [
   {
    "id": "trm",
@@ -26,7 +26,7 @@
    "nombre": "Tasa Fed",
    "valor": 4.125,
    "unidad": "rango",
-   "fecha": "2026-12-31",
+   "fecha": "2027-01-01",
    "detalle": "Rango objetivo de fondos federales",
    "fuente": "FRED (Fed de San Luis)",
    "url": "https://fred.stlouisfed.org/series/DFEDTARU",
@@ -85,88 +85,88 @@
  ],
  "noticias": [
   {
-   "titulo": "Minhacienda suspende algunas contrataciones con presupuesto de 2027: ¿de cuáles se trata?",
-   "fuente": "El Espectador",
-   "fecha": "2026-12-31",
+   "titulo": "El dólar perdió casi $1.000 en Colombia en dos años: estos son los escenarios que podrían marcar su rumbo en 2027",
+   "fuente": "Portafolio.co",
+   "fecha": "2027-01-01",
    "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN09HMGpqNGNrdU1SaFh4N3ZnUlJqSzQ5b0s2aGFCNDQ0WnAwMmtuOTUzc1Uyald6MkxRZVJoNmlnaXdKY2dnTktFR0pXakhqWmxoOGt4cG8wRURzbnFvZjdhbDhBYm4wa1BPUnItSUctcHRYTE1aMGk4VUlESl9CeUFYOWQ3UlFaX3pfNnJlVnNyREV3NjQ4YWgzcEFfNFFfdE10b211YTAwMXp6SjRWbVdUR19DMXE4ZzZiWFpn0gG-AUFVX3lxTFA3T0cwamo0Y2t1TVJoWHg3dmdSUmpLNDlvSzZoYUI0NDRacDAya245NTNzVTJqV3oyTFFlUmg2aWdpd0pjZ2dOS0VHSldqSGpabGg4a3hwbzBFRHNucW9mN2FsOEFibjBrUE9Sci1JRy1wdFhMTVowaThVSURKX0J5QVg5ZDdSUVpfel82cmVWc3JERXc2NDhhaDNwQV80UV90TXRvbXVhMDAxenpKNFZtV1RHX0MxcThnNmJYWmc?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVUVwRG16Tm8tZGxJTVpIUDJ4SXpISVNCZXJjUzBuR040MjlFT2ljakpqOTVGUm5EZDk2MEN5YVFIS28ycHBldDNJOFlqYUpxcjVqTFBod0EwcFRnbFJha1E2eDZOdDhyTUs3dmVLUXp0MWlwYmJfOU9MeVB5VXpFQk1rWVY1X0NzbDY3ZUIxMUdqbHJldDB1OUkxSW1sdDEweVdxeUx6SUhWSzFER2daWXRoeTBERFR2TXdtd2NIR3dJLWs3VGdwUVJyN042akl5NXdnbnd6dHU3ME1OZFNvalhZQ3oyOURoZ3RpRnBR0gHzAUFVX3lxTE5NZnlVUDZsQU81UEdGNUZ4VUlhbUpTZzdLZ2JkY2xzTVRfN3BjSzJROC1EMW1qQVdrTjRBa0hya2o2T2NidG1wcHRTYkN1OVlrRmFaNWsycUNKNVJBV1dIYmtMS21CaWxEMzhacGhTa0k1Nk1meHdYSlFWY3JrYXZTcDN5cFVYUl9EeUd6MFlQMkx6N0ZJYVFYX2xLdDNFUldoYTlTcVctMHRaLUlvaUMwR09tbWxtRGlqTlVCOXZkaFlCWEQ2OG1zN2xSTTN5UVhlaGVmU3VlOGlwbG9ZX2hnVE9CblFuX3pnUWhuZVlsd0JaYw?oc=5"
   },
   {
-   "titulo": "Dólar en Colombia: este es el precio de compra y venta en casas de cambio tras el alza al cierre del 30 de diciembre de 2026",
-   "fuente": "Infobae",
-   "fecha": "2026-12-31",
+   "titulo": "Desde enero de 2027 aumentan las multas de tránsito en Colombia: estas son las sanciones que costarán más",
+   "fuente": "El País",
+   "fecha": "2027-01-01",
    "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMjdPMzV4QnNUSlhjN0QzdWQ4T3NCRTNkenQzb3E0UDVKZlZTNjJ6dFhmNmt5SHNQUTZBTXJVcnRQbzdpb1hxQk1MS2ZoUUd5cFRrYkdBd29uVFp1VzRZTy1SMVl3ejZwaFhLUmxyVHFRdWttaEtLRDFnQmVQS0RIX3lEVVN6VjNOQWZqZ3F5NHJVQzNmUkd6d0xpMmQ5RjdCSm5VTW02YkNkMGfSAcYBQVVfeXFMTXZfejMtdVM0SzY0TkZueGhmWGJOYWFsQjZNQTZZaWlmU1dmZkdOeXBhSnZwdXg3eWhwRUZlbnVydVpoUnpxZnRubWhuZWJLME10YU9pTUlOdGtJMGo1UmsydlM2MExtSmhxeExYT05QNUJIdVpDbDVxT3BnS0o2c0hjM3Fzdks3bDFUMWVfWVF0VHNLSUJDeTZOWWRzUjlQcUJHSmwzbGhyR285TkxEblI0TkRHVUdDWllMVGo4N3NCMkREdDRR?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQXRnc3ZwcWVYNEs5MGg1ZUFUN2xsZmtVeGczOHVPS2NpZ2E2MTdfWnlaYjdNU1pQSTAzOGktYlNSV1JSdU42ak5reGdlaS1veW5Kakpya3hENXZpem1KSUVrOWJ6T01aMU1md0twcEhsSWVoM2hfSFZiOWdadXhOMk5uektyaGdaVG1YWUxCVENpRFdyUlpoSXJrdklEbWRWa09XU0N5WXF0TE4tUG5Ya3lPTDN1Y19GNVhhcUxBTEVGWk91Qjk2b0dwb2JuNVVOeHlCMFA0dXBOTnMwWG1wSWNGUdIB6AFBVV95cUxPQVl3cjZQd2RqQXFTNG0tWU9laWFReHdpd18wVGxZcFo0NTVMYXhVX2RZbjNQbnUwYlNCY1gzSElISlAwTXR6b1hEZEtlbTNYU3czN19CVzVGV0tiQTJjOFlrYmMxYzVEeFdIaXVGX1ZVa3lGT2d1azl4RWFiV2s1Q1RXUE9iTlQzdm1Hc052R3ZiV0l5VUwyZktUZ0EycjY0WGhUbENLRmxYT0R1cW9kVG5zR3BJRzg3ODkzZlNjTnBDQ21EUHpuYVZtaXBTalo3TlpSUmN6Um1pRVpPZi10SEJwMTZoYWVp?oc=5"
   },
   {
-   "titulo": "Anatomía de una inflación que no cede: los precios de 2026 y qué puede esperar en 2027",
-   "fuente": "El Espectador",
-   "fecha": "2026-12-30",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVkRpLU12R0I2Wldza2FEU21fVTJIOV9WMkIxV1hpNFpFZVI4T1VpZFFORnZxVDVEc2RKUk9Cby1KS3lxTWVKSzZLeEx2NmxEeUpqM05GV1o2T3lORHkzaHc2MkFmT2k3d0Z5OXZ3elZGNW5BVGRMSkZyeDBFNTZCRmFHRVNnUGxVQ0E0R0lqaDhqcWpLdUpaMndtdjZ6NGFUSk5HR3Q4QURRd3RNY0pBdlpLSV9MdVlLemZWaDU3VUtYUdIB1gFBVV95cUxQUW41N3pYb3N5RGlDMTJST3gxNF9VLUNEMlpYZHp4Z3FEeFZIYXFTdHoxVEpVTFRDYmNZMkNwWEkwcmUxT2hKV0xqN3UzQVBjb0dDeUJMU0c0ZFREdDZkQ2Vlc29PRWxkcUNxbHp6TDVvaGpGeHpxaG9hcHZZNFlSSC1MYThRLTJXUVZaYnlBZGhUeHZQUXFzRTF2OS15R3lRMVZleGw2M3ZibjhpUy01Y2ZJeko3Wmw0bFliX2RkcHNreFZMb0d3NXlUckJybzZ4UzVZSGln?oc=5"
-  },
-  {
-   "titulo": "Gobierno De la Espriella liquida el presupuesto de 2027: $152,44 billones se destinarán al pago de la deuda",
-   "fuente": "Valora Analitik",
-   "fecha": "2026-12-30",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOSzd0QlMxdERXLU9mWEhuaG1aYk9yMmJOMTNOVEpySVZHaGlwdkVEWF84VkFOcm1BN1lGRmhYNzFVWDNJaFpqOHlYSUtYTHdldGtJUkJsdDRpMlhvR0tfUE9VLUc5MVhrVUxqN21ZbVhTTTM1WXBMZ21HS21zVzFmZl9icUF1VVBlV3BBTlExdXZvTHZsZmJraE9wV29RUkNUWWN0ZUJrYUJFSkdZRk5JbGh2Y1JCRmNWTFFsNHNDYW1waWdqOWRwbnA1T2N0bTNGa0RaV0VzMnRjc0VwQUHSAeMBQVVfeXFMUHpLbDZYODRxUGFuNHRUT1V0cTRxRFJ3emppVjlIZ2VfX3VzdlVlcVdORmsxWEpkeDVfUVhJT200N01RQl95ZEVuZ1h5bTdLeWRPUG8tYUNvaFAwWW9rY3Z0X0lUSmtQWWtoN0ZRTUF5NXdOakY2RUdjQkpwbGdqWFp4RC1SRVRUajg5YTJ2aVExLW9RSzh2S0hLZzkwUTZ6dUdSci1EdlQ3UXZpQ3NZVU9WenJjN0tWczBWX1pzcEdQWF94M0ZRVzdHd3V6YWJYN19zMUVPWVdsa3RzZHNCSFh2bVU?oc=5"
-  },
-  {
-   "titulo": "Colombia llega a 2027 con una economía desacelerada y nuevas presiones que amenazan el bolsillo de los hogares",
-   "fuente": "Revista Semana",
-   "fecha": "2026-12-30",
-   "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPVGtlMkJ1M1h3d29oUkU2NHJnNEhnX2VBaFdYV25NMXc1S0ZMR2RITnRJUmNyYW92bXFweWlzXzEyZ0JqdjJ2V2huS1d2Slp4dWJCdjctbkFYOXBKNmxuTkdvQ21DUzNMQjBfUVc0OTA0NWt4aVQwUDhiNzQySThBeWRLZ3VXUnY3bHdhZXpoZnNKTTVaM1lvNlppU3lyaDN6UUc5eGFBT3RldjBqLU13MVg0VEJwYklKeElYeDhIR19nQTZiNXEyd1RSLWhnV0swRUR4cDdsaUl3N1dsMmxJaGdRWlRJSlg4RFI2cVBfMGZvUFlTRmfSAfYBQVVfeXFMT1RrZTJCdTNYd3dvaFJFNjRyZzRIZ19lQWhXWFduTTF3NUtGTEdkSE50SVJjcmFvdm1xcHlpc18xMmdCanYydldobktXdkpaeHViQnY3LW5BWDlwSjZsbk5Hb0NtQ1MzTEIwX1FXNDkwNDVreGlUMFA4Yjc0Mkk4QXlkS2d1V1J2N2x3YWV6aGZzSk01WjNZbzZaaVN5cmgzelFHOXhhQU90ZXYwai1NdzFYNFRCcGJJSnhJWHg4SEdfZ0E2YjVxMndUUi1oZ1dLMEVEeHA3bGlJdzdXbDJsSWhnUVpUSUpYOERSNnFQXzBmb1BZU0Zn?oc=5"
-  },
-  {
-   "titulo": "Definida la UVB para 2027 en Colombia: así cambiará precio de multas de tránsito y tarifas estatales",
+   "titulo": "Sube el precio de la gasolina y el ACPM en Colombia en 2027: así quedaron los valores en principales ciudades",
    "fuente": "Pulzo",
-   "fecha": "2026-12-30",
+   "fecha": "2027-01-01",
    "ambito": "Colombia",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWEktLXZndTVSWEFKTzV3X3RTaFhrRVNlemFraHJYX0VfcHBtOU51VkozM2Z5THBMSlhvR1N1aDZ1aE5OTjY5ZkR2OVlzeFAtOFlROEl2R1FZaW5QUzQ2clJPUE1teDJ2b3lmanpzSjFqX3FOMG9DcHB6UHpFd0Z6UjUzdzQ4b3QxOVZab0NXbDU0OW5nal9LSmhOT3dTaUxp0gGmAUFVX3lxTE94YmxUNm5mTXVqT1VlSk84MXQtWUh0dXJ1T2NLMTJ6dkVsVHg0bXBmZHlnWjIwaWw5RExUVDNjaUdkLVdkX09fME5vMHBaZ2U4aXNIVkhScENUTkdSVEhDcjktbzF0SjFSZHJUVFMwY3ZZMkgwN0NHQWMxbFM0NGU4RDVuc0N2OFRFZTNPbG9JcFFySEg3amJ3a2FhWHFiLXhEbl8yY2c?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNHlzZlRDMFRWcE5XTlFNdXFHV0pVem1GRVRiaTl2aWNKR2pvSm8wT3otbXZoUHhndlRuUXlEb0RjN2xuSXVTVC1BbG9JaHFOVGg0Y0VWQ3N5QkdzNWRqNlZBeUJtSXFrY2wxWElCYUVUXzRNZnJmYUhITHVGWHdxZkp0QjVJa3pXZWdrMmNIQjBTS1R5RWVWRi1pY2hjMHh3eU1LTEJzWFdUN0Z2azNFbDhhZ2E3RWN5MV9CbUVSUlFpcHRadUNtNnBTQUJZVjTSAdQBQVVfeXFMUFN5dTVkWGdVYTUxdWpnVEU0cGxkQ29TdGE1YVVpNE4xcWFmdGpOWmZ5RkoySzFVazA2SHBieENRdmljdHpYdFBDNkJHOVdVTXJWV29naThRM3ZEWXBLLS1KTlNpWEs4UHZacDEycjZ5d0FBSGdfTzY5NzZCZnlHRUc4RGlYZDNmcWU3YWhaQnBEQlh5TnVCeS01TG5FMFM3ckhGb2RLbHRZMzVzQ2tRa1dnWGxXM3ZiS3ZtUFdIdndGSXlQSmhxcGNfLTEyYThucDVqUzk?oc=5"
   },
   {
-   "titulo": "Las estrategias de Wall Street para proteger las fortunas de los ricos ante posibles alzas de impuestos",
-   "fuente": "Bloomberg Línea",
+   "titulo": "Gustavo Petro arrancó el 2027 defendiéndose de quienes aseguran que su gobierno dejó a Colombia “en ruinas” y citó cifras del Dane: “La mentira más grande que le han dicho”",
+   "fuente": "Infobae",
+   "fecha": "2027-01-01",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPZkJxaFhnaXhhTmxWWDdtaTZzX0MxamI2amMtbUVxS1pzSWxzb2xZV1hoZGJvTkExYlFKc1dFd0txSHhCdXNJUDdVekxKM3R4cExlRkhKVlZqa080MkdvQThveVFFLTk0X0JoaUEwaEtxaG9Iak9ENlREeWVWU1EtMkIxSjJJazhqc0h1M3NvOFNHSV9SNjhnQTl1RGNSakFEdXZDa0hiS0xYSzVIWDBERV9QYjljbmRwbDdrRHAxUTk1MVNGTGhISWRKdXRiQzBfekVNdHNYVVMxUkhNYnp5TTdyUXVrSl95cHUtSncySVBJbUh2OW5lUTJ2aUZhaDk5YjBjdzJHVndvX0M3dWxqNXRVY0U2UVkyb29xV1BuX19HaFZKMHFjVWJNT3NTNXZCNkt3UzBnNNIB0gJBVV95cUxOdGJXM3VXeXp3akVlcENjXzVNYlFyN1VBanJwZFUwVWN5MFVtZTVFVTlJUENyeEx0QjlhUkY0a3l4c0p5YUJLMng3U1p2MkM2aXNBcmY4N2NJazIxT0tQeUh0YUpuZWdqUUZBSFZXRTQwODU1Nkg0WHVZWW8tQ0tnTVdVMVl4NTAwM1k5Rk9tNk9fRTVBMDE4WkpqUzJOQUVjX1NHYXdyS2cway13YXZXeWF5YnloU0VZcHpYM09qXzFPWTVUMnhMMS1UdGxjeDhNWUVBdVFLcGs2VkxJZ19PbTM4UVI2VlpXR2tLVGhJNE1HbzFCQ194MG0yV29sYVMyQy12RFhadDlfSGFDWEVHUlhxaTdlb0VqSTZYMXJEWDlLOUlCX3V2SF83UUdTYVB2OG5Bb1JYSmR1cWM2UGxtNUljbHdUeVdQVmM5Z0ZMYXB5dw?oc=5"
+  },
+  {
+   "titulo": "Petro difundió cifras de pobreza, empleo e inflación para responder a sus críticos",
+   "fuente": "Infobae",
+   "fecha": "2027-01-01",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQTNoSVo4MWllUjI5MlNDeW9saTZPajNTLUFZaGZ0MXdjc1MxMTlFdUZDbXBuRE1mczVTeERNM3FlTlZjVVJ4MEl0ZC1md0lyRlZQX3J0eUx6RWhhM1g2V1l0ODNwLXRfUktaLUxkRFczaE81b2NOcjVzM3BOcUphV2FndzVNb0kybndDRXpuaUx5QjhmcDdxN0JxV25zOVJ4bi1uMUdKS1pGV0stdmJySXN0VHdJeTM1SVdJMEluaE92b24xTnMwYXBn?oc=5"
+  },
+  {
+   "titulo": "Alza de gasolina y Acpm sumaría 0,30 puntos a la inflación de enero: Ley de Rescate aportaría hasta 0,70 en 2027",
+   "fuente": "Portafolio.co",
+   "fecha": "2027-01-01",
+   "ambito": "Colombia",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOV0I0RnN2UjkzUVdVVnBROFk2WUJsSDItaXBlTHBDWG5SYXdYdUhhb3lXMURzaERoV2tHZUw2eUdhUWRiekp3Zi1xbFdkVXFsT3ZJZW9uNlVueVUwWGZ0aktuRGJacENJSC0wdTdNQmdKOGxtOVFNRVFXVXdZdU01cFBBYU9mMXNmNnFNd2s0cVZpdGVCTHJuZUF5ZFI4OS1HWW5JT0VMZmZLZjZoOURITVF2RVBkSnRJdEhybnBDNmhfeVY0Vmx2endKeVpZTkszSWNwYUVzWGlkNS1kVy1pU3JobFJYd2RfYlhCZHVBMNIB9AFBVV95cUxPVVFaMlVzejFTSDRkT0RDdjIxdER4V0p2YzdwR0xGeVhiVFNwZEVQZlVSMnJFc0RpRU1xN21CbEZnWjktci1ENTNMMzRiWTFmYUx1b09GRTBXOGV4Q1oxbGlqMklLdTkwVklrWnZzcDhJQUlabXdFekd4SXJTdmxpMGFrN0xoSVRWeHVsZnlXd3N5amV4YUlGaUpzaVc0YnhDSFk0aV9tUHNaNlVneFJOMjBMa2NhSnZoU3o4Z0piTWtXLVV5OE9naDVvWGl2Xy1yaVgxTlcwNGxTQ0h5RDVBcTFMcUozLWRabUpxNi13TjRudFNf?oc=5"
+  },
+  {
+   "titulo": "De qué va a depender que suba o baje el precio de la gasolina en 2027: “Puede que haya exceso de oferta de petróleo, pero que no haya tanta oferta de combustibles”",
+   "fuente": "Infobae",
+   "fecha": "2027-01-01",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPSG5CaHdVV1JxN1pNMTBRcHFhRFpTMEo0ODhwM1RFWGZmejNISDJvazJxN1NMQTV6LWswaWtqTlZ4eTQ1bEpqWmhQTXlKbURrNTY5RWhQZ3VKWFJtRHRFV01JbXNkeWY1QVpOTlM3YnM2QUlMYmxnQVVqM1Q4T3VmMy1KWThHUGI1TjhYVFR4RE51bkU2XzZYYXRrOU5Oenl6aWliYkNPaVpGT2xGOUg1bTFNNWF2MTAwcWR0a3hZLTlaWUZGdmk1X3k0WVpSdjhxRVJ4b0FERXJ1UE5TSkxRZzdsci00QTJNSEdRV3RTdXpfRFNQZ3BPOV9QYi0wNUJJdTNSOXRONmdVb25vQ2Njb3ZEbUdrSnlFYzhvVEF6VlRqbHVYay1FSlNR0gHEAkFVX3lxTE9DNmVSQjlqczBhSGpxTF9WZ3dhSzdRN1VqVzFNUXJiV0lfQ3I1X1FlcmJicFlvcDNFaHA4QWQ3SC1hbEh2UHBWQ1lOR09OaWNJWjdYOVpGNHpmWU1kb3FYYnZyMXFyd1k3QURnR2pxQlZsRXVDMm5xQm1fOEdTc0lDSUItVnZNTm5EczdzNDNYTlJrYS1IQWpfVWE2N3dEbTUtMlIwOGUxcEFZSGNMdnJQaWFsdG9OSEFrbmdOWG1Rb3dfQV9KcFNySzVCUEE1U1c4X1ZkQ3N0OGFqYVJpSmNVenJKMmJKeG04X0tDZHJfV1h5SWZadUgyU2pNbjltSW0wQ0hrcjNQSmx0WFpQQzdpeEpKX0JhMkpnQmNoekRtcVF5ZG04TFpSNjFIYV9aSkJObHFRZkk0Vy1VeVdSNGdlTmtneQ?oc=5"
+  },
+  {
+   "titulo": "Cuántos euros me dan por un dólar este 1 de enero",
+   "fuente": "Infobae",
+   "fecha": "2027-01-01",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWVg1N0hUcjNvajRFc25MN2w0ZVJzMTh0eVMtbG5RUlB3R19KN1dReHVkWGg3TmNiNFpKeVhpbEJjWi0wY1hoMHpDaDdFMVUzblhoS05MRkFvWjRHRUdmUDhoVzd0WWVvV3RjVV9fTDh5ekcyc3ZXWDBtWnBIUXVqdUVJZFlPQ0tTVHBXSVhIbm9JaWYtQ2NB0gGyAUFVX3lxTE1idEIyd2dUSXZNZDRDaVlKQUZqU0NOZWFfSnJ3OTRCWndrMC1Vc0ZBNXQzTHhRM2RFTk92Y2pORXQzbzJVbTdJQ1dMZjFGaXJZNjItbFI5dF80eWs5QzdMTXFsMzBJUkJUd2hkRnN2UDYzSUtObDZteThpZTdhRXVrYzMzcHJHclJmaTFrTno1ZkdKNmZwODVvMC1DSV9rMG4yMUNhNkZZWk80LUc5dERRYVE?oc=5"
+  },
+  {
+   "titulo": "El IPC de la eurozona abre 2027 estancado en el 3,7% y da margen al BCE para más subidas de tipos",
+   "fuente": "El Economista",
+   "fecha": "2027-01-01",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNM2ZsOUo5aHVJQlVIbkVSa0NfX2ltX0cxODRsV0MxMEpzeWVjc2hCdzZ0QTlLSDNCcmYxdEMwc3EzdG1VakVZZDRnMmotWU5SM0VTdTlvMUhGZFFsVHgtSlFGcTJOTWlhVjljZ21XR2U5TnV4bUpPLXI3LUt6TEFjYU9sSEtoemZocENEeHkzc09oTU5Hbk5iS0xyY3ZwZzZweUtxYy1uSmQyYVB6U1ZENjVwSHdIcF9pN0kzcU9ySWdFZjdpcmY1NVgydEM1dm1iOV9UeWJrTEs3YXQ3c3A2cG1oOFRTNURXNDYzaHcwYkMweWhicUYyNVZYQzRPd2Jtb0UyNdIB7wFBVV95cUxPQ3hqbVU2ajYzdVFfbFhNcXhRZU14TVRfRnk0NVpZaDk2V1RaREdaU0ZVSWRKMFpLV3dJQktpWnpPN044Q3BPMVd3bHFjcFVQQ2E4UHI4T0lVNzl3bTQ4bHFxbHFVMGE1YUkxSHVxWVFjVHBIdUd0Zy1uM2R2Ymh1ckp3VHkyY0VDcGZoVURreVVHWnQ4cUFhaWRqaUJCQWFvQmJFWi1VZWhwTHJwQklVUGlfNzJDRUJXaUhpN0V0UzJseWZGcUEzTW9TclpSM05LTXdkek5vRDNKXzdtSm5TUjlUOEVORkdCU2huQ3Zraw?oc=5"
+  },
+  {
+   "titulo": "Petróleo, dólar y tasas: el cóctel que mantiene en tensión al mercado y que amenaza con golpear a la Argentina",
+   "fuente": "Infobae",
+   "fecha": "2027-01-01",
+   "ambito": "Mundo",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNOFFwME8xelZabEZrVUY2UWRhc210ZEktMFBraC1VdG9RU2hBRFdMWFBvQ0FZampURHFRSnZSVmU3aXNycE1HeUtuYno1QWVyLW1mQVVoYlRBRloxanc2bTZjZUhRS2dibVNFTTU5NEhlMzczUTBzaDZmTTZxMy1zRmIycXVjZzdsR2plVThzMkxBNmxTYXU5Tms5MlExVWJBTE5GUGtyR0cyTXV0Q3NZelZZSkNwSWpremZFUFBUM29IY2tRUlJiaHhEY01XTXlLQVBYNllRWjkzM3I3VFZnUHBJckF0MUN00gGDAkFVX3lxTE5zYVBPcXVNMkN3bExrdlBqT1YzSTdLUGM2NmNmTVM4TEFuWGhHWTFKZ0xyc1JlOW44MDNuMzI5WmkwejdSaUozb0VvZkt3UFpBTXp3bEhJOHYyZ01tOTVjUTR5S0hITmIzalk0ZFFkaHFfbVVEX3dRU0ZmOTJUaEN3QnZqUTRpeEk4NnNySzBsQVdZU3VCZ1RoNTlPSFZDMnFyNG0tNGdHdTRHRS1LN1JjcnpUZzBIZTdBNi1ZTjdCdllDU0FBaGFPYUphSEdxeXlYQURFN0lhN0JRSklkdVE5ek5FYnBaU01rNzZwYml3M1daUWJpc3FFS2JlZzMydVdlMWM?oc=5"
+  },
+  {
+   "titulo": "Bolsa mexicana cierra 2026 con una ganancia de 9.72%; supera a Wall Street",
+   "fuente": "El Economista",
    "fecha": "2026-12-31",
    "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNa18zNDh3WTBEZWhhS3oydnpjVmhrRTF2bUw1dXI1V0FuYUxmT0liaHl0eWNWaU96WGJ2U3drYTVORDhLbV9qOF9TeDhnSHBFSTc5d3NuZEV2MWp5Q0NFR01IRjl3dENfZURTdFE0Tl9BbEVKT01YSThnM3owSGhpOGxHWkpRbzRyTGlyWi1QQ0UyRXd1SHVNbGh4d05ycFExT2pOUnozUnRoQ3RvVER5MURGX0lvOTZrWkhBX2wzbHR2WU14RXBFOXVDRHJfc3RmaWJ6NGcwRUI4Mnky0gHwAUFVX3lxTE93UFdYZ2Yxazc2cWJ2WHUyazdGWU5SNjJUdW9TYmEzM3JsclhqeXJyMy1oZ2FwelNvYTFCc21wLVhySkQ3Uk90NWhiaHhhQXc0ZXphT0pPSnRNNWh2QmItNEFIcWEyc3E3YV9SbGpzT1ZxakVyek9STkJjdElkV2NNeXVPdHRxd01ydFpQRXVBV2RkMUVOWm9ocTcxMEg3VDA4a2F3X1d4ZjdhYmxoMURnS1hUMkdMbWtqMVdXVUl0UC1NZWNXLWRFSjVya1MzQ0J3dkk2bkN2S3BFOVhCMG5PaEVjZE9ySjlGekNHLS1oVg?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcWpsUnc1UEpMU2Q4Rk00aURiRV84TXFfYkdQTTJyRE4ydmFJRmUwejd6VjhpOG9GZnE0dVZQdGFBb2RnSmdDbE4xNjVnT0FBU1dJQi1DNFRPWDB2QVVacXE4YnVQcE5TUHJBNlNOcHB5UWRKenh3TXZDWWxmU0pwN2RaV3p5YXdybkFlSThTd2hEM1I5cDd1WEU5dnRmb1hDXzJsdVdFOTR4SE1vaVB3enVDZ1J1QVhiZnpZb0ZR0gHDAUFVX3lxTE5rNWRPWjZQR0t2YjZabVVGNzVOYUZMbFMwa1AtNHRyUGRjOUt5eF9ZVEQ0R3FxV3ZvQi1kYzdLZ0EyRWV1MGZOMnRzVG5yQmZYb0loR1E2WjNjQWNReHdLZldtOGJJblFCd2N0OUstMlpxZjVHSE8xWHBFelJULTVrTHZ5clBxVVgwY2FsTzNEUTN4VjI2SlcwWTlKeVFaM2JZNzNuZGVpaVhUTTVoX3lXN3hORkFob0lQTUZfMXZMdU51UQ?oc=5"
   },
   {
-   "titulo": "Petróleo tendría exceso de oferta en 2027, pero la tensión geopolítica amenaza con elevar los precios",
-   "fuente": "Bloomberg Línea",
+   "titulo": "Wall Street despide su peor año desde 2022 entre las dudas sobre la IA y el regreso de las subidas de tipos",
+   "fuente": "El Economista",
    "fecha": "2026-12-31",
    "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWkNLSEVVQ2Y4eGo1M0NaNmFhb0g0REFfTEpHNDBzRFRUdWZWNncyOVRJLWlWZ3JYWFNPR0xMaDlHSWdIdFBkYmJldnZyWm8zNDBlb05jNndOZjhid3BGODV5LUVpYTBvbm5YMnRoTjBzQllHa21aeEJLZlp2LUpYSGY0dVJTODVBQUd1eGdTZjY4Z1Rsb195S3FkOFRXWWd2a3EyX2NfeE1ycTlrZFBCOWs1bFdGSHFFU0lGVURJNXFRcUVlSHVyRkR1T3dfdUpCT2dXdnlwVjLSAewBQVVfeXFMTnlwMWNjWXQ4ZXlPRjU1OFdfMi1YNVBnaVNYYnQxUmJIZTZTOEtBRFJKLURvRTdMYUlQMElXamNqQmF2TXRyVVJiN1dtbzVMRHkySEh3UHJUNUxpcElvX2pWeloyTUNray1DTHpUZWtheS1IVl9wcTR1OVhGd0VZSVRydVlpSERvZlRYbHpsUF9YZzF4Ymo3eUQwUlVjMXZiX0RKSjNSYVlvNzVFVlRVd2VBTDFIUVM4YzZWSUJiZ1lYUW13NDMtOXppUDU5THBTWmxpOUhwRlc0NTNlbzNDMHBQcTUxdnNNU3ZyWVE?oc=5"
-  },
-  {
-   "titulo": "El euro cumple 25 años en circulación con una subida del 17% frente al dólar",
-   "fuente": "Expansión",
-   "fecha": "2026-12-31",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQVJIcnF2aFV6bkk1emo2UnRRakJOY1V4cFlRbUtkemFYcXc3NGpFc2pObGhkdGhIMW83NHVyaHlzZkR5b2VjdlBob3BmVVMzZ0dabTNwTXM4RVloSERLYVgydjUwWkx5QXk3ZUtJV296R2xwYjcxVTFocEtacGMxcUE3a0J2S1dOeUJaSjl5ajB2SDg3Vk92dTNBOG1TR2pkX2tNZVpERk1oTERXaF90a2VpQdIBswFBVV95cUxQdG5YS3RWZXZuaDNfaGxVT3FCSzZsQk1DUTdZb0FxUXVhSmt1M3lZME8zMEYtX21Ib2p6bk92Ui14SzNFdFpyNmpJVFBHSU5xbWN6RE9ROENsX2RTaFZ1cGFmaHRmT3lRQ0toS0lPRlFEUFMwbTVpX3dWQ1pLSVZXM0tKNWN1NUo5SUZxdmhYcmx2VDFnY085MFozbG9pOVRNNFgtenRwTWtPRWRZc195Y2Q5TQ?oc=5"
-  },
-  {
-   "titulo": "Wall Street cierra en rojo arrastrado por las tecnológicas • Mercados",
-   "fuente": "Forbes México",
-   "fecha": "2026-12-30",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdmVJeWNSbXRGYnpwQ0I1R2p6N2FKOFZ3ckFFZEx5T1JsdXZRd1Z1UkphRzQ5T096dVFmMmxpR0ZrRXpGc0JGSzVFaDhrSzZKSGs5LThTVW1TTGt2Wnl4a2dZV1pGeWZIWTBEUGx6b3owYXJ1bnRlcTFQSUFFS0IwM2JDZ3daUDhk?oc=5"
-  },
-  {
-   "titulo": "Wall Street cierra en negativo, tras las minutas de la Fed de diciembre",
-   "fuente": "El Financiero",
-   "fecha": "2026-12-30",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ21tMmpISUEtOGd2SDZ3dlkxN3JKbWQ0U1k2YnRDYmNNTVlMY1RjTTZIUzBZVDhyUTluSlFoaHAyQXU5RmptQ05IR2dINGYwU0h0aDctQ2dfaHRQck41SUNCaUIySFVBWW9kVXhnclB4eWJTVWFFaHIzenljeDFDbFRaSGZRVVYtX194aW42U2VPT2NybjR1Tm9lLXQ?oc=5"
-  },
-  {
-   "titulo": "Dow Jones pierde 494 puntos y cae debajo de 50,000; S&P 500 (-0.84%) y Nasdaq (-0.83%) retroceden tras las minutas de la Fed",
-   "fuente": "El Tiempo Latino",
-   "fecha": "2026-12-30",
-   "ambito": "Mundo",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxON2VZRzVXbDZkeGNPZGlHZmdJMXJ5MjVzLXJsSkh6Rm5ZQ0ZNRG1nenB3NEZKem1QbG1aVFpuS1U3aFFMMGprdmpGSDRuek9TdFU1VjRJMS1MX2d0Um5XU0RoZ1lBZlBIUGNRT1V3NFFDcDdMZHlZX3N5SF9kM1RLeTIyUkVoS01keDBYNnlkMU1nMGlPQ3VPS0h6dmJlcURVMFpCZ29oTGhyMXVvX2Fza2YyWGZ5U0hzQ3dkdWFaMTNfcnA0dlBfNjAybE5iYXBCNnd5VlRodUJ1eWIxWWNSVER1S20yVUJYNVQ1RWhBNUZPTFNsQmc?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQVDc4S2FEcGpNRTFFdnRaYXlLRnJCZFhYcDZRSXF6Rzdoa3NKOG92TEZUOHdOc2lRNjRMUlhJM2JIVS01MktkZE1QWFpCam5EQV9QSVdqWTIyckVVU1ZQbGlUb0RMaTllbnNKRkdfcFhvYm1Cc1FmTTdNSHJDbjhMM201Z2dkMTIyV0JVSnRESEQwT1JXZzVHdHcxRTU4VHBhaWVjY1A4RDFPUzUxVFhybzdZZDdZak1BNWYzT01ual9XZ3RRQjVpQTYtdng0d3FTVnlVSFBBbmt0Z0pxTk1uNGtHMFYzUjc3X2toMmhMLUdTdTVPWUJ1OFlxT1FOQmNPam51a0k1Y2dBaGdERzl4UnhfY0rSAf8BQVVfeXFMUGlHekU1MWZGNHNSWTYtSV9IWE1CcFk5RTV5ZDd1anU5N1QwLU5rMmkxelhhUGhZMG00akRVd20tZk9GT0tad0FyaFhrclo4cHZBWDAwZXdmTWNBdUs5WUVCT0lnUmhnamJ2c01PazRGQnE5UW9SWEZ5dkpuZXQ4X1RFSFpJMDVhaDZuRENMMjRfck9NQzNfejBsTVdaTTE4cDE1dk9hRG4wS2hVVjFnQmp5ZkIxMGVrVWVKNHlLZGktUXFDcnVTZGVIci0tdFBSU3NGUlFBUm5TR1lYVklZV280RnQxY1A2ZnhRalFnQXlZWWdhOFJHMzhMM1RJSEZR?oc=5"
   }
  ],
  "tes": {
